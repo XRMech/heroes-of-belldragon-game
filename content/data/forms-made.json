@@ -27,7 +27,7 @@
     "id": "katana-f1",
     "weaponId": "katana",
     "name": "River Edge",
-    "description": "A strong blade.",
+    "description": "Smoothed by the river. Each cut lands a little harder.",
     "requires": [
       "katana-f0"
     ],
@@ -57,7 +57,7 @@
     "id": "katana-f2",
     "weaponId": "katana",
     "name": "Leaf Cutter",
-    "description": "A quick, strong blade.",
+    "description": "Light as a leaf. You run faster, and it still cuts well.",
     "requires": [
       "katana-f0"
     ],
@@ -89,7 +89,7 @@
     "id": "katana-f3",
     "weaponId": "katana",
     "name": "Moonlit Edge",
-    "description": "A strong, quick blade.",
+    "description": "Shines at night. Harder cuts, quicker feet, and a fast Moon Cut.",
     "requires": [
       "katana-f1",
       "katana-f2"
@@ -124,7 +124,7 @@
     "id": "katana-f4",
     "weaponId": "katana",
     "name": "Frost Edge",
-    "description": "A strong blade.",
+    "description": "So cold it crackles. Big, hard cuts and the wide Crescent.",
     "requires": [
       "katana-f3"
     ],
@@ -155,7 +155,7 @@
     "id": "katana-f6",
     "weaponId": "katana",
     "name": "Still Water",
-    "description": "A sturdy, hearty blade.",
+    "description": "Calm and steady. More health, tougher, and powers back sooner.",
     "requires": [
       "katana-f3"
     ],
@@ -188,7 +188,7 @@
     "id": "katana-f5",
     "weaponId": "katana",
     "name": "Swallow Cut",
-    "description": "A quick, strong blade.",
+    "description": "Swoops like a swallow. Very quick feet and a wave you can throw.",
     "requires": [
       "katana-f3"
     ],
@@ -221,7 +221,7 @@
     "id": "katana-f7",
     "weaponId": "katana",
     "name": "First Light",
-    "description": "A strong, quick blade.",
+    "description": "The brightest blade. The hardest cuts of all and a huge sweep of light.",
     "requires": [
       "katana-f4",
       "katana-f5"
@@ -280,7 +280,7 @@
     "id": "sai-f1",
     "weaponId": "sai",
     "name": "Bronze Fangs",
-    "description": "A strong, nimble pair of sai.",
+    "description": "Bronze tips with a bite. Harder jabs, and powers back a bit sooner.",
     "requires": [
       "sai-f0"
     ],
@@ -311,7 +311,7 @@
     "id": "sai-f2",
     "weaponId": "sai",
     "name": "Catchers",
-    "description": "A sturdy, hearty pair of sai.",
+    "description": "Wide prongs that catch hits. Tougher, more health, and a catching power.",
     "requires": [
       "sai-f0"
     ],
@@ -342,7 +342,7 @@
     "id": "sai-f3",
     "weaponId": "sai",
     "name": "Viper Fangs",
-    "description": "A strong, nimble pair of sai.",
+    "description": "Quick as a snake. Much harder jabs and a very fast strike.",
     "requires": [
       "sai-f1"
     ],
@@ -374,7 +374,7 @@
     "id": "sai-f4",
     "weaponId": "sai",
     "name": "Hummingbirds",
-    "description": "A quick, sturdy pair of sai.",
+    "description": "They hum when you run. Very quick feet and a little tougher.",
     "requires": [
       "sai-f2"
     ],
@@ -408,7 +408,7 @@
     "id": "sai-f5",
     "weaponId": "sai",
     "name": "Thunder Prongs",
-    "description": "A strong, nimble pair of sai.",
+    "description": "Crackly prongs. Hard jabs and a clap that stops monsters near you.",
     "requires": [
       "sai-f3"
     ],
@@ -440,7 +440,7 @@
     "id": "sai-f6",
     "weaponId": "sai",
     "name": "Mist Needles",
-    "description": "A quick, sturdy pair of sai.",
+    "description": "Thin as mist. Quicker feet, tougher, and darts you can throw far.",
     "requires": [
       "sai-f4"
     ],
@@ -473,7 +473,7 @@
     "id": "sai-f7",
     "weaponId": "sai",
     "name": "Twin Comets",
-    "description": "A strong, quick pair of sai.",
+    "description": "Two shooting stars. The hardest jabs of all, and comets whirl around you.",
     "requires": [
       "sai-f5",
       "sai-f6"
@@ -533,7 +533,7 @@
     "id": "chain-f1",
     "weaponId": "chain",
     "name": "Iron Chain",
-    "description": "A strong, long chain.",
+    "description": "Heavy iron links. Hits harder and reaches a bit further.",
     "requires": [
       "chain-f0"
     ],
@@ -564,7 +564,7 @@
     "id": "chain-f2",
     "weaponId": "chain",
     "name": "Whisper Chain",
-    "description": "A quick, nimble chain.",
+    "description": "So quiet it whispers. Quicker feet and a spin that hits all around.",
     "requires": [
       "chain-f1"
     ],
@@ -596,7 +596,7 @@
     "id": "chain-f3",
     "weaponId": "chain",
     "name": "Magpie Chain",
-    "description": "A hearty, quick chain.",
+    "description": "Shiny links a magpie would love. More health and a long, thin flick.",
     "requires": [
       "chain-f2"
     ],
@@ -629,7 +629,7 @@
     "id": "chain-f4",
     "weaponId": "chain",
     "name": "Bramble Chain",
-    "description": "A strong, long chain.",
+    "description": "Thorny links. Harder hits from further away, and a far flick.",
     "requires": [
       "chain-f3"
     ],
@@ -661,7 +661,7 @@
     "id": "chain-f5",
     "weaponId": "chain",
     "name": "Ribbon Storm",
-    "description": "A strong, quick chain.",
+    "description": "Ribbons swirl like a storm. Quick feet and a twirl that stops monsters.",
     "requires": [
       "chain-f4"
     ],
@@ -695,7 +695,7 @@
     "id": "chain-f6",
     "weaponId": "chain",
     "name": "Anchor Chain",
-    "description": "A strong, sturdy chain.",
+    "description": "A real ship's anchor! Hard hits, tougher, and a slow, heavy drop.",
     "requires": [
       "chain-f5"
     ],
@@ -728,7 +728,7 @@
     "id": "chain-f7",
     "weaponId": "chain",
     "name": "Comet Tail",
-    "description": "A strong, long chain.",
+    "description": "A comet on a chain. The hardest hits, the longest reach, the biggest spin.",
     "requires": [
       "chain-f6"
     ],

@@ -2,6 +2,7 @@
   {
     "id": "sword",
     "name": "Short Sword",
+    "description": "A sword for close fights. Quick swings, fair reach, good at everything.",
     "style": "melee",
     "startFormId": "sword-f0",
     "basicAttack": { "kind": "arc", "damageMult": 1.0, "range": 48, "width": 120, "windupMs": 100, "recoverMs": 200, "knockback": 24 }
@@ -9,6 +10,7 @@
   {
     "id": "spear",
     "name": "Spear",
+    "description": "A long spear. Pokes monsters from a step further away, in a straight line.",
     "style": "melee",
     "startFormId": "spear-f0",
     "basicAttack": { "kind": "thrust", "damageMult": 1.2, "range": 72, "width": 20, "windupMs": 133, "recoverMs": 266, "knockback": 28 }
@@ -16,6 +18,7 @@
   {
     "id": "bow",
     "name": "Bow",
+    "description": "Shoots arrows from far away. Slower to draw, but monsters never get close.",
     "style": "ranged",
     "startFormId": "bow-f0",
     "basicAttack": { "kind": "projectile", "damageMult": 0.9, "range": 320, "width": 24, "windupMs": 200, "recoverMs": 200, "knockback": 8, "projectileSpeed": 420 }
@@ -23,6 +26,7 @@
   {
     "id": "shield",
     "name": "Shield",
+    "description": "A shield you bonk with. Short reach, a big push, and it makes you tough.",
     "style": "guard",
     "startFormId": "shield-f0",
     "basicAttack": { "kind": "thrust", "damageMult": 0.9, "range": 36, "width": 28, "windupMs": 100, "recoverMs": 233, "knockback": 48 }
@@ -30,6 +34,7 @@
   {
     "id": "katana",
     "name": "Katana",
+    "description": "A curved blade that cuts in a wide sweep, a little faster than a sword.",
     "style": "melee",
     "startFormId": "katana-f0",
     "basicAttack": { "kind": "arc", "damageMult": 0.9, "range": 48, "width": 130, "windupMs": 66, "recoverMs": 200, "knockback": 16 }
@@ -37,6 +42,7 @@
   {
     "id": "sai",
     "name": "Twin Sai",
+    "description": "Two little prongs. Tiny hits, but so fast you can jab again and again.",
     "style": "melee",
     "startFormId": "sai-f0",
     "basicAttack": { "kind": "thrust", "damageMult": 0.7, "range": 34, "width": 18, "windupMs": 33, "recoverMs": 133, "knockback": 8 }
@@ -44,6 +50,7 @@
   {
     "id": "chain",
     "name": "Chain Blade",
+    "description": "A blade on a chain. Swings slowly, but reaches far and hits a whole crowd.",
     "style": "melee",
     "startFormId": "chain-f0",
     "basicAttack": { "kind": "arc", "damageMult": 1.1, "range": 84, "width": 150, "windupMs": 166, "recoverMs": 266, "knockback": 24 }

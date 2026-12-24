@@ -27,7 +27,7 @@
     "id": "sword-f1",
     "weaponId": "sword",
     "name": "Iron Edge",
-    "description": "A strong blade.",
+    "description": "Good plain iron. Every hit lands a little harder.",
     "requires": [
       "sword-f0"
     ],
@@ -57,7 +57,7 @@
     "id": "sword-f2",
     "weaponId": "sword",
     "name": "Quick Blade",
-    "description": "A quick, strong blade.",
+    "description": "A light blade. You run faster, but it hits softer than Iron Edge.",
     "requires": [
       "sword-f0"
     ],
@@ -88,7 +88,7 @@
     "id": "sword-f3",
     "weaponId": "sword",
     "name": "Ember Edge",
-    "description": "A strong blade.",
+    "description": "Warm to hold. Harder hits and a hot, sweeping cut.",
     "requires": [
       "sword-f1"
     ],
@@ -119,7 +119,7 @@
     "id": "sword-f4",
     "weaponId": "sword",
     "name": "Gale Blade",
-    "description": "A quick, strong blade.",
+    "description": "Whooshes when you swing. Quick feet and a gust you can throw.",
     "requires": [
       "sword-f2"
     ],
@@ -153,7 +153,7 @@
     "id": "sword-f6",
     "weaponId": "sword",
     "name": "Hearth Blade",
-    "description": "A hearty, sturdy blade.",
+    "description": "Cozy as a fireplace. More health, tougher, and a power to stand firm.",
     "requires": [
       "sword-n1"
     ],
@@ -186,7 +186,7 @@
     "id": "sword-f5",
     "weaponId": "sword",
     "name": "Sunsteel Edge",
-    "description": "A strong blade.",
+    "description": "Made with sunlight. Very hard hits and a slow, heavy cleave.",
     "requires": [
       "sword-f3"
     ],
@@ -217,7 +217,7 @@
     "id": "sword-f7",
     "weaponId": "sword",
     "name": "Dawnbringer",
-    "description": "A strong, quick blade.",
+    "description": "The sword of morning. The hardest hits and a big burst of light.",
     "requires": [
       "sword-f5",
       "sword-f4"
@@ -276,7 +276,7 @@
     "id": "spear-f1",
     "weaponId": "spear",
     "name": "Iron Pike",
-    "description": "A strong, long spear.",
+    "description": "An iron tip. Hits harder and pokes from further away.",
     "requires": [
       "spear-f0"
     ],
@@ -307,7 +307,7 @@
     "id": "spear-f2",
     "weaponId": "spear",
     "name": "Reed Lance",
-    "description": "A quick, strong spear.",
+    "description": "Light as a reed. You run faster, and it still pokes well.",
     "requires": [
       "spear-f1"
     ],
@@ -338,7 +338,7 @@
     "id": "spear-f3",
     "weaponId": "spear",
     "name": "Thorn Pike",
-    "description": "A strong, long spear.",
+    "description": "Sharp as a thorn. Harder pokes, longer reach and a fast jab.",
     "requires": [
       "spear-f1"
     ],
@@ -370,7 +370,7 @@
     "id": "spear-f4",
     "weaponId": "spear",
     "name": "Heron Glaive",
-    "description": "A strong, quick spear.",
+    "description": "Long-legged like a heron. Quicker, more health, and a very wide sweep.",
     "requires": [
       "spear-f2"
     ],
@@ -403,7 +403,7 @@
     "id": "spear-f6",
     "weaponId": "spear",
     "name": "Skylark Javelin",
-    "description": "A strong, quick spear.",
+    "description": "Sings as it flies. Quicker feet, and you can throw it far.",
     "requires": [
       "spear-f3"
     ],
@@ -437,7 +437,7 @@
     "id": "spear-f5",
     "weaponId": "spear",
     "name": "Mountain Pike",
-    "description": "A strong, long spear.",
+    "description": "Tall as a mountain. Very long reach, hard pokes and a bit tougher.",
     "requires": [
       "spear-f3"
     ],
@@ -470,7 +470,7 @@
     "id": "spear-f7",
     "weaponId": "spear",
     "name": "Daybreak Spear",
-    "description": "A strong, long spear.",
+    "description": "The spear of sunrise. The longest reach and a huge thrust of light.",
     "requires": [
       "spear-f5"
     ],
@@ -528,7 +528,7 @@
     "id": "bow-f1",
     "weaponId": "bow",
     "name": "Hunter Bow",
-    "description": "A strong bow.",
+    "description": "A hunter's bow. Every arrow hits a little harder.",
     "requires": [
       "bow-f0"
     ],
@@ -558,7 +558,7 @@
     "id": "bow-f2",
     "weaponId": "bow",
     "name": "Quickstring",
-    "description": "A quick, nimble bow.",
+    "description": "A twangy string. Quicker feet and a ring of arrows all around you.",
     "requires": [
       "bow-f0"
     ],
@@ -590,7 +590,7 @@
     "id": "bow-f3",
     "weaponId": "bow",
     "name": "Burr Bow",
-    "description": "A strong, hearty bow.",
+    "description": "Covered in burrs. More health and a prickly arrow that softens monsters.",
     "requires": [
       "bow-f0"
     ],
@@ -622,7 +622,7 @@
     "id": "bow-f4",
     "weaponId": "bow",
     "name": "Whistler",
-    "description": "A strong, quick bow.",
+    "description": "Whistles when it shoots. A loud arrow that shoves monsters far back.",
     "requires": [
       "bow-f0"
     ],
@@ -654,7 +654,7 @@
     "id": "bow-f5",
     "weaponId": "bow",
     "name": "Longreach",
-    "description": "A strong, long bow.",
+    "description": "Very long arms. Hard arrows that fly right across the screen.",
     "requires": [
       "bow-f1"
     ],
@@ -686,7 +686,7 @@
     "id": "bow-f6",
     "weaponId": "bow",
     "name": "Swiftwind Bow",
-    "description": "A quick, strong bow.",
+    "description": "Light as the wind. Very quick feet and arrows that rain all around.",
     "requires": [
       "bow-f2"
     ],
@@ -720,7 +720,7 @@
     "id": "bow-f7",
     "weaponId": "bow",
     "name": "Starfall Bow",
-    "description": "A strong, quick bow.",
+    "description": "Made from a fallen star. The hardest arrows and one huge shooting star.",
     "requires": [
       "bow-f5",
       "bow-f6"
@@ -782,7 +782,7 @@
     "id": "shield-f1",
     "weaponId": "shield",
     "name": "Iron Round",
-    "description": "A sturdy, hearty shield.",
+    "description": "A round iron shield. Tougher than planks, and you can brace behind it.",
     "requires": [
       "shield-n1"
     ],
@@ -815,7 +815,7 @@
     "id": "shield-f2",
     "weaponId": "shield",
     "name": "Bumper",
-    "description": "A sturdy, hearty shield.",
+    "description": "Bouncy and bonky. Harder bonks and a rush forward behind it.",
     "requires": [
       "shield-n2"
     ],
@@ -848,7 +848,7 @@
     "id": "shield-f3",
     "weaponId": "shield",
     "name": "Hearth Shield",
-    "description": "A sturdy, hearty shield.",
+    "description": "Warm as home. Lots more health and a cheer that heals your friends.",
     "requires": [
       "shield-n3"
     ],
@@ -880,7 +880,7 @@
     "id": "shield-f4",
     "weaponId": "shield",
     "name": "Bastion",
-    "description": "A sturdy, hearty shield.",
+    "description": "A wall you can carry. Very tough, and hits hardly hurt when you stand firm.",
     "requires": [
       "shield-f1"
     ],
@@ -914,7 +914,7 @@
     "id": "shield-f5",
     "weaponId": "shield",
     "name": "Thornwall",
-    "description": "A sturdy, hearty shield.",
+    "description": "Spiky! Hard bonks, and a big bonk that stops a monster.",
     "requires": [
       "shield-f2"
     ],
@@ -947,7 +947,7 @@
     "id": "shield-f6",
     "weaponId": "shield",
     "name": "Lantern Guard",
-    "description": "A sturdy, hearty shield.",
+    "description": "Glows softly. More health, powers back sooner, and a hush for monsters.",
     "requires": [
       "shield-f3"
     ],
@@ -981,7 +981,7 @@
     "id": "shield-f7",
     "weaponId": "shield",
     "name": "Heartwall",
-    "description": "A sturdy, hearty shield.",
+    "description": "The toughest shield. The most health and a pulse that heals everyone.",
     "requires": [
       "shield-f4",
       "shield-f5",
