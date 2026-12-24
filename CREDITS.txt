@@ -36,7 +36,15 @@ In short:
   (bluecarrot16 and the authors named in credits-assets.json); LPC Cavern and Ruin Tiles
   (Tuomo Untinen and the authors named in credits-assets.json).
 - Icons: 496 pixel art icons for medieval/fantasy RPG, by Henrique Lazarini (7Soul1).
-- Sound effects: RPG Audio and Music Jingles, by Kenney (kenney.nl).
+- Sound effects: RPG Audio, Interface Sounds and Music Jingles, by Kenney (kenney.nl);
+  100 CC0 SFX, by rubberduck; Squeak toy sounds, by bart; Bicycle Sounds, by AntumDeluge.
+  All CC0, all from OpenGameArt.org:
+  https://opengameart.org/content/50-rpg-sound-effects
+  https://opengameart.org/content/interface-sounds
+  https://opengameart.org/content/85-short-music-jingles
+  https://opengameart.org/content/100-cc0-sfx
+  https://opengameart.org/content/squeak-toy-sounds
+  https://opengameart.org/content/bicycle-sounds
 - Music: JRPG Packs 1, 2 and 5, by Juhani Junkala (SubspaceAudio).
 - Everything else (companions, gather spots, small things, skill badges, maps, words, data and
   the home-screen icons): drawn or written by the family who made this game, CC0.
@@ -51,7 +59,10 @@ stacked into one picture (the villagers), mirrored, enlarged (the guards), tinte
 looks), and cut and arranged into one tileset (art/tiles/world.png) from which some small
 things were also cut. The changed files are the ones under content/art/lpc, content/art/npcs,
 content/art/weapons, content/art/monsters, content/art/tiles and the art/npcs folders of the
-packs. Sounds and music are not changed.
+packs. The sound effects under content/audio/sfx were cut shorter, made mono, made louder or
+softer so that they match, and three were played slower so that they sound lower (the Great
+Bell, the quack, and the second note of the Ding-Dong); the second note of the Ding-Dong is the
+first played again. The music is not changed.
 
 
 3. WHICH LICENCE THIS GAME USES WHERE AN ARTIST OFFERED A CHOICE

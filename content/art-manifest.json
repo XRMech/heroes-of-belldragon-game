@@ -1576,40 +1576,44 @@
     "source": "kenney-rpg-audio"
   },
   {
+    "path": "audio/sfx/bell.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
     "path": "audio/sfx/block.ogg",
     "source": "kenney-rpg-audio"
   },
   {
-    "path": "audio/sfx/bonk-boing.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/bonk-boing.ogg",
+    "source": "rubberduck-100-cc0"
   },
   {
     "path": "audio/sfx/bonk-clonk.ogg",
-    "source": "kenney-rpg-audio"
+    "source": "rubberduck-100-cc0"
   },
   {
-    "path": "audio/sfx/bonk-ding.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/bonk-ding.ogg",
+    "source": "kenney-interface"
   },
   {
-    "path": "audio/sfx/bonk-honk.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/bonk-honk.ogg",
+    "source": "antumdeluge-bicycle"
   },
   {
-    "path": "audio/sfx/bonk-pop.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/bonk-pop.ogg",
+    "source": "rubberduck-100-cc0"
   },
   {
-    "path": "audio/sfx/bonk-quack.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/bonk-quack.ogg",
+    "source": "bart-squeak-toy"
   },
   {
-    "path": "audio/sfx/bonk-splat.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/bonk-splat.ogg",
+    "source": "rubberduck-100-cc0"
   },
   {
-    "path": "audio/sfx/bonk-squeak.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/bonk-squeak.ogg",
+    "source": "bart-squeak-toy"
   },
   {
     "path": "audio/sfx/bossstep.ogg",
@@ -1628,8 +1632,12 @@
     "source": "kenney-rpg-audio"
   },
   {
-    "path": "audio/sfx/dingdong.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/dingdong.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
+    "path": "audio/sfx/dodge.ogg",
+    "source": "kenney-rpg-audio"
   },
   {
     "path": "audio/sfx/door.ogg",
@@ -1649,11 +1657,11 @@
   },
   {
     "path": "audio/sfx/heart.ogg",
-    "source": "kenney-rpg-audio"
+    "source": "kenney-interface"
   },
   {
-    "path": "audio/sfx/hello.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/hello.ogg",
+    "source": "antumdeluge-bicycle"
   },
   {
     "path": "audio/sfx/highfive.ogg",
@@ -1662,6 +1670,10 @@
   {
     "path": "audio/sfx/hit.ogg",
     "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/hurt.ogg",
+    "source": "kenney-interface"
   },
   {
     "path": "audio/sfx/mirror.ogg",
@@ -1678,6 +1690,10 @@
   {
     "path": "audio/sfx/nothing.ogg",
     "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/pal.ogg",
+    "source": "kenney-interface"
   },
   {
     "path": "audio/sfx/pickup.ogg",
@@ -1724,16 +1740,16 @@
     "source": "kenney-rpg-audio"
   },
   {
-    "path": "audio/sfx/spotless.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/spotless.ogg",
+    "source": "kenney-interface"
   },
   {
     "path": "audio/sfx/step.ogg",
     "source": "kenney-rpg-audio"
   },
   {
-    "path": "audio/sfx/sticker.wav",
-    "source": "family-tones"
+    "path": "audio/sfx/sticker.ogg",
+    "source": "kenney-interface"
   },
   {
     "path": "audio/sfx/swap.ogg",
@@ -1765,7 +1781,7 @@
   },
   {
     "path": "audio/sfx/windup.ogg",
-    "source": "kenney-rpg-audio"
+    "source": "kenney-interface"
   },
   {
     "path": "audio/sfx/wipe.ogg",

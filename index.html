@@ -6,7 +6,11 @@
       name="viewport"
       content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
     />
-    <!-- Only this site's own files may load. The two wss hosts are the room service. -->
+    <!-- Only this site's own files may load. The two wss hosts are the room service.
+         Voice between players goes straight from device to device; the one outside server
+         it uses is the STUN server stun.cloudflare.com (UDP 3478), which learns each talking
+         device's public address and when it asked, and nothing it says. No CSP directive
+         governs WebRTC, so it is named here and in voice/limits.ts instead. -->
     <meta
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob: data:; media-src 'self' blob: data:; font-src 'self'; connect-src 'self' wss://*.photonengine.io:* wss://*.exitgames.com:*; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
@@ -18,7 +22,7 @@
     <link rel="manifest" href="/heroes-of-belldragon-game/manifest.webmanifest" />
     <link rel="icon" type="image/png" sizes="192x192" href="/heroes-of-belldragon-game/icons/icon-192.png" />
     <title>Game</title>
-    <script type="module" crossorigin src="/heroes-of-belldragon-game/assets/index-CNyieLTY.js"></script>
+    <script type="module" crossorigin src="/heroes-of-belldragon-game/assets/index-3kXFCqhO.js"></script>
     <link rel="modulepreload" crossorigin href="/heroes-of-belldragon-game/assets/phaser-eL7LpAS9.js">
     <link rel="stylesheet" crossorigin href="/heroes-of-belldragon-game/assets/index-D3ALI_8e.css">
   </head>

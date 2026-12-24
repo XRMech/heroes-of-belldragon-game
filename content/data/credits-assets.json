@@ -1,9 +1,27 @@
 [
   {
+    "item": "[antumdeluge-bicycle] Bicycle Sounds (horn and bell)",
+    "author": "AntumDeluge",
+    "licence": "CC0",
+    "url": "https://opengameart.org/content/bicycle-sounds"
+  },
+  {
+    "item": "[bart-squeak-toy] Squeak toy sounds",
+    "author": "bart",
+    "licence": "CC0",
+    "url": "https://opengameart.org/content/squeak-toy-sounds"
+  },
+  {
     "item": "[icons-496] 496 pixel art icons for medieval/fantasy RPG",
     "author": "Henrique Lazarini (7Soul1)",
     "licence": "CC0",
     "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg"
+  },
+  {
+    "item": "[kenney-interface] Interface Sounds (100 interface sounds)",
+    "author": "Kenney (kenney.nl)",
+    "licence": "CC0",
+    "url": "https://opengameart.org/content/interface-sounds"
   },
   {
     "item": "[kenney-jingles] Music Jingles (85 short music jingles)",
@@ -40,6 +58,12 @@
     "author": "Juhani Junkala (SubspaceAudio)",
     "licence": "CC0",
     "url": "https://opengameart.org/content/jrpg-pack-5-action"
+  },
+  {
+    "item": "[rubberduck-100-cc0] 100 CC0 SFX (bells, springs, plops, splashes, wood)",
+    "author": "rubberduck",
+    "licence": "CC0",
+    "url": "https://opengameart.org/content/100-cc0-sfx"
   },
   {
     "item": "[ulpc] shield/round",
