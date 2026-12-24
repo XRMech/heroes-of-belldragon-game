@@ -1,0 +1,90 @@
+[
+  {
+    "id": "lanes-q-socks",
+    "title": "Lost Socks",
+    "giverNpcId": "lanes-peg",
+    "askText": "Every sock on the row has run off to the washing lines! Bring me three lost socks and I will find them pals.",
+    "thanksText": "Three socks! Not one of them matches. Lovely. They can all be odd together.",
+    "requires": ["q-woods"],
+    "objectives": [{ "kind": "collect", "materialId": "lanes-sock", "count": 3 }],
+    "reward": { "points": 1, "materials": { "herb": 2 }, "coins": 4 },
+    "remindText": "Socks hang on the washing lines: on the row, up on the roofs, down in the cellar."
+  },
+  {
+    "id": "lanes-q-lint",
+    "title": "Fluff Off",
+    "giverNpcId": "lanes-bram",
+    "askText": "The lint moths keep eating my soap flakes and sneezing bubbles. Bonk four of them clean for me?",
+    "thanksText": "No more bubble sneezes! Have some soap. It is the toast one. You will grow to love it.",
+    "requires": ["q-woods"],
+    "objectives": [{ "kind": "defeat", "monsterId": "lanes-lintmoth", "count": 4 }],
+    "reward": { "points": 1, "materials": { "silk": 2 }, "coins": 4 },
+    "remindText": "Lint moths flap about up here on the roofs. Four of them, please. Mind the gaps."
+  },
+  {
+    "id": "lanes-q-hamper",
+    "title": "Empty the Hamper",
+    "giverNpcId": "lanes-tansy",
+    "askText": "The Grand Hamper is so full it walks about shouting. Please bonk it clean before it eats my folding.",
+    "thanksText": "Look at it now, all empty and happy. It wants to go on a picnic. Heroes, you are very tidy.",
+    "requires": ["q-woods"],
+    "objectives": [{ "kind": "defeat", "monsterId": "lanes-hamper", "count": 1 }],
+    "reward": { "points": 2, "materials": { "wing": 2 }, "coins": 8 },
+    "remindText": "The big basket in the middle of the court. It grumbles. You cannot miss it."
+  },
+  {
+    "id": "lanes-q-falls",
+    "title": "Unstop the Falls",
+    "giverNpcId": "lanes-falls",
+    "askText": "Glug. Three drain wrigglers are sitting in my plughole. Bonk them out and I will flow up again.",
+    "thanksText": "Whoosh! Up I go, the right way, which is up. Step into my pool. Mind your heads at the top.",
+    "requires": ["q-woods"],
+    "objectives": [{ "kind": "defeat", "monsterId": "lanes-wriggler", "count": 3 }],
+    "reward": { "points": 1, "materials": { "gel": 2 }, "coins": 3 },
+    "remindText": "Glug. The wrigglers by my pool, please. Then hop in my plughole and up you go."
+  },
+  {
+    "id": "lanes-q-bolt",
+    "title": "Wake the Bolt",
+    "giverNpcId": "lanes-bolt",
+    "askText": "Zzz... Who found me? Nobody finds me. Fine, I will wake up. Shall I open the back gate to the row?",
+    "thanksText": "Clunk. The back gate is open, both ways. Now you can nip from the Row to the Court. I am going back to sleep.",
+    "requires": ["q-woods"],
+    "objectives": [{ "kind": "reach", "areaId": "lanes-court" }],
+    "reward": { "points": 1, "materials": {}, "coins": 2 },
+    "remindText": "Zzz. Already awake. Mostly."
+  },
+  {
+    "id": "lanes-q-stripes",
+    "title": "Stripes Apart",
+    "giverNpcId": "lanes-sock-stripe-a",
+    "askText": "My partner blew up to the Rooftops. Tell it I forgive it for being wrong about which foot is left.",
+    "thanksText": "Together again! I am LEFT. No, I am left! We are both left! We will stand on one foot then.",
+    "requires": ["q-woods"],
+    "objectives": [{ "kind": "talk", "npcId": "lanes-sock-stripe-b" }],
+    "reward": { "points": 1, "materials": { "silk": 1 }, "coins": 2 },
+    "remindText": "Up the ladder to the roofs. The stripy one on the chimney terrace, up north."
+  },
+  {
+    "id": "lanes-q-spots",
+    "title": "Spot the Difference",
+    "giverNpcId": "lanes-sock-spot-a",
+    "askText": "My partner is up in Mangle Court, hiding from a basket. Tell it the right sock says hello. That is me.",
+    "thanksText": "We are both the right sock! So we are both right! Which means... we agree? Oh no. How dull.",
+    "requires": ["q-woods"],
+    "objectives": [{ "kind": "talk", "npcId": "lanes-sock-spot-b" }],
+    "reward": { "points": 1, "materials": { "petal": 1 }, "coins": 2 },
+    "remindText": "Mangle Court is up the steps, east. Look by the baskets, on the south side."
+  },
+  {
+    "id": "lanes-q-wool",
+    "title": "Woolly Warmers",
+    "giverNpcId": "lanes-sock-wool-b",
+    "askText": "My partner went somewhere warm, where water goes the wrong way. Find it and say I miss it. A bit.",
+    "thanksText": "I miss you too. A bit. You are still itchy. You are still warm. That is what makes us a pair.",
+    "requires": ["q-woods"],
+    "objectives": [{ "kind": "talk", "npcId": "lanes-sock-wool-a" }],
+    "reward": { "points": 1, "materials": { "wood": 2 }, "coins": 2 },
+    "remindText": "Somewhere warm, with water running uphill. The cellar has a waterfall. Just saying."
+  }
+]

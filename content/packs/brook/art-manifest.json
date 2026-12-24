@@ -1,0 +1,42 @@
+[
+  {
+    "path": "art/companions/brook-otter.png",
+    "source": "family-brook"
+  },
+  {
+    "path": "art/fx/brook-fx-splash.png",
+    "source": "family-brook"
+  },
+  {
+    "path": "art/icons/brook-shell.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-brook-splash.png",
+    "source": "family-brook"
+  },
+  {
+    "path": "art/monsters/brook-crab.png",
+    "source": "family-brook"
+  },
+  {
+    "path": "art/npcs/brook-fisher.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/stickers/brook-bank-s.png",
+    "source": "family-brook"
+  },
+  {
+    "path": "art/things/brook-boot.png",
+    "source": "family-brook"
+  },
+  {
+    "path": "audio/music/brook.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/sfx/brook-splash.ogg",
+    "source": "kenney-rpg-audio"
+  }
+]

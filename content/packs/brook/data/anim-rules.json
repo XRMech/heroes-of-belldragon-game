@@ -1,0 +1,20 @@
+[
+  {
+    "id": "brook-cheer",
+    "actor": "companion",
+    "when": { "event": "questDone", "companionId": "brook-otter" },
+    "play": "cheer",
+    "fps": 6,
+    "loop": false
+  },
+  {
+    "id": "brook-splash",
+    "actor": "effect",
+    "when": { "event": "skillUsed", "skillId": "brook-splash" },
+    "sprite": "brook-fx-splash",
+    "play": "burst",
+    "fps": 12,
+    "loop": false,
+    "sound": "brook-splash"
+  }
+]

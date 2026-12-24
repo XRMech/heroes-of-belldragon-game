@@ -1,0 +1,81 @@
+[
+  {
+    "id": "inn-board",
+    "kind": "noticeboard",
+    "name": "Noticeboard",
+    "sprite": "furnishing-noticeboard",
+    "line": "Notes, drawings and one muddy pawprint. Also socks. So many socks. Who needs a hero today?"
+  },
+  {
+    "id": "inn-bed",
+    "kind": "bed",
+    "name": "Comfy Bed",
+    "sprite": "furnishing-bed",
+    "line": "Zzz... You nap. Healer Wren would be SO proud. All rested!"
+  },
+  {
+    "id": "inn-basket",
+    "kind": "basket",
+    "name": "Companion Basket",
+    "sprite": "furnishing-basket",
+    "line": "A heap of sleepy friends. One opens an eye. Want to swap?"
+  },
+  {
+    "id": "shop-shelf-potions",
+    "kind": "shelf",
+    "name": "Potion Shelf",
+    "sprite": "furnishing-shelf",
+    "line": "Fizz says potions are 'soap you drink'. Please do not drink soap.",
+    "shelf": { "shopId": "pedlar-pack", "goods": "item" }
+  },
+  {
+    "id": "shop-shelf-goods",
+    "kind": "shelf",
+    "name": "Bits and Bobs",
+    "sprite": "furnishing-shelf",
+    "line": "Ore, gel, petals, fangs. All sorted by smell.",
+    "shelf": { "shopId": "pedlar-pack", "goods": "material" }
+  },
+  {
+    "id": "workshop-bench",
+    "kind": "workbench",
+    "name": "Workbench",
+    "sprite": "furnishing-workbench",
+    "line": "*tap* Your weapon hums on the bench. It wants to grow."
+  },
+  {
+    "id": "loft-mirror",
+    "kind": "mirror",
+    "name": "Mirror",
+    "sprite": "furnishing-mirror",
+    "line": "Looking good! New hair? New clothes? Your weapon stays the same."
+  },
+  {
+    "id": "loft-trophies",
+    "kind": "trophies",
+    "name": "Trophy Shelf",
+    "sprite": "furnishing-trophy-shelf",
+    "line": "The label says 'BIG TROPHIES GO HERE'. It is very hopeful. Bonk a grumpy giant clean!"
+  },
+  {
+    "id": "loft-bed",
+    "kind": "bed",
+    "name": "Lumpy Bed",
+    "sprite": "furnishing-bed",
+    "line": "The lump in the quilt snores politely. You nap around it. All rested!"
+  },
+  {
+    "id": "loft-stickers",
+    "kind": "stickers",
+    "name": "Sticker Book",
+    "sprite": "furnishing-stickers",
+    "line": "Every sticker is something you did. Some are a bit sticky."
+  },
+  {
+    "id": "pals-bench",
+    "kind": "bench",
+    "name": "Pals' Bench",
+    "sprite": "furnishing-bench",
+    "line": "Somebody here would love to come along."
+  }
+]

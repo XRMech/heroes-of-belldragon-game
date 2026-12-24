@@ -1,0 +1,1778 @@
+[
+  {
+    "path": "art/companions/bat.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/companions/bunny.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/companions/dragonfly.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/companions/duck.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/companions/firefly.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/companions/gecko.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/companions/hedgehog.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/companions/kitten.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/companions/owlet.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/companions/turtle.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/ending/bell-clean.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/ending/bell-dirty.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/ending/evil-home.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/ending/props.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/ending/stage.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/basket.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/bed.png",
+    "source": "world-tiles"
+  },
+  {
+    "path": "art/furnishings/mirror.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/noticeboard.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/pals-bench.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/shelf.png",
+    "source": "world-tiles"
+  },
+  {
+    "path": "art/furnishings/sign-inn.png",
+    "source": "world-tiles"
+  },
+  {
+    "path": "art/furnishings/sign-loft.png",
+    "source": "world-tiles"
+  },
+  {
+    "path": "art/furnishings/sign-shop.png",
+    "source": "world-tiles"
+  },
+  {
+    "path": "art/furnishings/sign-workshop.png",
+    "source": "world-tiles"
+  },
+  {
+    "path": "art/furnishings/sticker-book.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/thing-dust-bunny.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/thing-nothing-jar.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/thing-odd-chair.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/thing-quench-bucket.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/thing-soap.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/thing-stew-pot.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/thing-tired-anvil.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/trophy-shelf.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/furnishings/workbench.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/gathers/branch-pile.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/gathers/clay-pot.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/gathers/crystal-node.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/gathers/glow-crystal.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/gathers/herb-patch.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/gathers/odd-socks.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/gathers/ore-rock.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/gathers/rustle-bush.png",
+    "source": "world-tiles"
+  },
+  {
+    "path": "art/icons/bellheart.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/crystal.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/fang.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/gel.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/herb.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/kingseed.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/ore.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/petal.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/potion.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/silk.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-anchor-drop.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-arrow-ring.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-bonk.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-brace.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-burr-shot.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-chain-sweep.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-comet-spin.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-crescent.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-dart-throw.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-dart.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/icons/skill-dawn-burst.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-daybreak.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-deep-breath.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-ember-slash.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-far-flick.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-first-light.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-flurry.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-gale-wave.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-heart-pulse.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-heavy-cleave.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-hold-fast.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-hum.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-hush.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-light-burst.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/icons/skill-long-shot.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-long-thrust.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-loud-quack.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/icons/skill-lunge.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-moon-cut.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-pin.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-pounce.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/icons/skill-power-shot.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-prickly-point.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-prong-catch.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-quick-draw.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-quick-feet.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/icons/skill-quick-step.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-rally.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-rallying-shout.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-reel-in.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-screech.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/icons/skill-shell-up.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/icons/skill-shield-rush.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-shove.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-sky-volley.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-slip.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-snag.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-spear-throw.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-spike-ball.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/icons/skill-spin-cycle.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-stand-firm.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-starfall.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-startle-shot.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-step-through.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-still-water.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-swallow-wave.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-tangle-prongs.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-tangle-shot.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-tangle-twirl.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-thorn-jab.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-thunderclap.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-tongue-grab.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/icons/skill-twin-comets.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-vault.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-viper-strike.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-whirl-cut.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-wide-sweep.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-wind-at-your-back.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/skill-wise-hoot.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/icons/skill-wrap-up.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/stinger.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/wing.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/wisp.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/icons/wood.png",
+    "source": "icons-496"
+  },
+  {
+    "path": "art/kinds/cat-tail-rings-back.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/kinds/cat-tail-rings.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/kinds/fox-ear-inside.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/kinds/fox-tail-tip-back.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/kinds/fox-tail-tip.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/kinds/lizard-back-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/kinds/lizard-back-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/kinds/lizard-tail-edge-back-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/kinds/lizard-tail-edge-back-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/body-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/body-l1-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/body-l1-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/body-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/body-plain-female.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/lpc/body-plain-male.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/lpc/bottom-leggings-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-leggings-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-pants-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-pants-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-shorts-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-shorts-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-skirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-skirt-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-bat-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-bat.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-bird.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-cat-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-cat.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-fox-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-fox.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-lizard-l1-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-lizard-l1-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-lizard-l2-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-lizard-l2-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-lizard.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-wolf-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/ears-wolf.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/extra-bandana.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/extra-cape-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/extra-cape.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/extra-glasses.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/eyes-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/eyes-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hair-bob.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hair-braid-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hair-braid.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hair-curly.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hair-long.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hair-messy.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hair-pigtails.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hair-pixie.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hair-ponytail-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hair-ponytail.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/horns-dragon-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/horns-dragon.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/shoes-boots-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/shoes-boots-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/shoes-sandals-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/shoes-sandals-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/shoes-shoes-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/shoes-shoes-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/tail-cat-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/tail-cat.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/tail-fox-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/tail-fox.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/tail-lizard-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/tail-lizard.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/tail-wolf-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/tail-wolf.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-longsleeve-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-longsleeve-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-shortsleeve-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-shortsleeve-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-sleeveless-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-sleeveless-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-tshirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-tshirt-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-vneck-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-vneck-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/wings-bat-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/wings-bat.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/wings-bird-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/wings-bird.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/wings-dragon-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/wings-dragon-l2.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/wings-dragon-l3.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/wings-dragon.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/monsters/burrower.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/buzzer.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/deepmaw.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/duskwing.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/glimmer-guard.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/glimmer.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/gourdking.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/grubling.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/knotscale-guard.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/knotscale.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/mossblob-guard.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/mossblob.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/neverbeast-clean.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/monsters/neverbeast.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/monsters/peeper-guard.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/peeper.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/snapbloom-guard.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/snapbloom.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/npcs/baker.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/bellkeeper.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/child.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/cook.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/elder.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/farmer.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/healer.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/innkeeper.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/pedlar.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/scout.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/smith.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/props/chest.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/props/gate.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/stickers/cave-s.png",
+    "source": "family-stickers"
+  },
+  {
+    "path": "art/stickers/fields-s.png",
+    "source": "family-stickers"
+  },
+  {
+    "path": "art/stickers/glimmer-guard-c.png",
+    "source": "family-stickers"
+  },
+  {
+    "path": "art/stickers/knotscale-guard-c.png",
+    "source": "family-stickers"
+  },
+  {
+    "path": "art/stickers/meadow-s.png",
+    "source": "family-stickers"
+  },
+  {
+    "path": "art/stickers/mossblob-guard-c.png",
+    "source": "family-stickers"
+  },
+  {
+    "path": "art/stickers/peeper-guard-c.png",
+    "source": "family-stickers"
+  },
+  {
+    "path": "art/stickers/snapbloom-guard-c.png",
+    "source": "family-stickers"
+  },
+  {
+    "path": "art/stickers/tower-s.png",
+    "source": "family-stickers"
+  },
+  {
+    "path": "art/stickers/woods-s.png",
+    "source": "family-stickers"
+  },
+  {
+    "path": "art/things/thing-basket.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-card.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-chute.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-drip.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-echo.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-gerald.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-puddle.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-scarecrow.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-signpost.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-sock.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-stone.png",
+    "source": "world-tiles"
+  },
+  {
+    "path": "art/things/thing-turnip.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-washing-line.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-well.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-window.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/tiles/world.png",
+    "source": "world-tiles"
+  },
+  {
+    "path": "art/weapons/bow-brass.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-brass.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-bronze.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-bronze.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-copper.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-copper.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-gold.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-gold.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-iron.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-iron.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/bow-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-brass.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-brass.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-bronze.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-bronze.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-copper.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-copper.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-gold.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-gold.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-iron.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-iron.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/chain-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/fx/chain.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/weapons/fx/katana.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/weapons/fx/sai.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/weapons/fx/shield.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/weapons/fx/spear.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/weapons/fx/sword.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/weapons/katana-brass.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-brass.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-bronze.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-bronze.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-copper.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-copper.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-gold.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-gold.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-iron.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-iron.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/katana-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-brass.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-brass.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-bronze.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-bronze.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-copper.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-copper.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-gold.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-gold.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-iron.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-iron.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sai-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-brass.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-brass.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-bronze.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-bronze.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-copper.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-copper.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-gold.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-gold.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-iron.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-iron.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/shield-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-brass.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-brass.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-bronze.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-bronze.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-copper.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-copper.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-gold.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-gold.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-iron.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-iron.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/spear-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-brass.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-brass.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-bronze.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-bronze.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-copper.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-copper.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-gold.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-gold.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-iron.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-iron.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/sword-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "audio/music/boss.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/dungeon.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/outdoor.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/village.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/sfx/aid.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/block.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/bonk-boing.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/bonk-clonk.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/bonk-ding.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/bonk-honk.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/bonk-pop.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/bonk-quack.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/bonk-splat.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/bonk-squeak.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/bossstep.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/chest.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/defeat.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/deny.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/dingdong.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/door.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/down.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/grow.ogg",
+    "source": "kenney-jingles"
+  },
+  {
+    "path": "audio/sfx/heal.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/heart.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/hello.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/highfive.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/hit.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/mirror.ogg",
+    "source": "kenney-jingles"
+  },
+  {
+    "path": "audio/sfx/miss.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/nap.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/nothing.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/pickup.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/plane.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/points.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/potion.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/protectdone.ogg",
+    "source": "kenney-jingles"
+  },
+  {
+    "path": "audio/sfx/protectfail.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/quest.ogg",
+    "source": "kenney-jingles"
+  },
+  {
+    "path": "audio/sfx/questdone.ogg",
+    "source": "kenney-jingles"
+  },
+  {
+    "path": "audio/sfx/rest.ogg",
+    "source": "kenney-jingles"
+  },
+  {
+    "path": "audio/sfx/shoot.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/skill.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/spotless.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/step.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/sticker.wav",
+    "source": "family-tones"
+  },
+  {
+    "path": "audio/sfx/swap.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/swing.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/talk.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/travel.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/unlock.ogg",
+    "source": "kenney-jingles"
+  },
+  {
+    "path": "audio/sfx/up.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/wave.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/windup.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/wipe.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/workbench.ogg",
+    "source": "kenney-rpg-audio"
+  }
+]

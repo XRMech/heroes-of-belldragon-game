@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cat",
+    "name": "Cat",
+    "earsPartId": "ears-cat",
+    "tailPartId": "tail-cat"
+  },
+  {
+    "id": "wolf",
+    "name": "Wolf",
+    "earsPartId": "ears-wolf",
+    "tailPartId": "tail-wolf"
+  },
+  {
+    "id": "fox",
+    "name": "Fox",
+    "earsPartId": "ears-fox",
+    "tailPartId": "tail-fox"
+  },
+  {
+    "id": "lizard",
+    "name": "Lizard",
+    "earsPartId": "ears-lizard",
+    "tailPartId": "tail-lizard"
+  },
+  {
+    "id": "bird",
+    "name": "Bird",
+    "earsPartId": "ears-bird",
+    "tailPartId": "wings-bird"
+  },
+  {
+    "id": "bat",
+    "name": "Bat",
+    "earsPartId": "ears-bat",
+    "tailPartId": "wings-bat"
+  },
+  {
+    "id": "dragon",
+    "name": "Dragon",
+    "earsPartId": "horns-dragon",
+    "tailPartId": "wings-dragon"
+  }
+]

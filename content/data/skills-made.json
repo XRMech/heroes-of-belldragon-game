@@ -1,0 +1,396 @@
+[
+  {
+    "id": "quick-draw",
+    "name": "Quick Draw",
+    "description": "A very fast, wide cut.",
+    "icon": "art/icons/skill-quick-draw.png",
+    "cooldownMs": 4000,
+    "effect": {
+      "kind": "arc",
+      "damageMult": 1.7,
+      "range": 56,
+      "width": 120,
+      "windupMs": 66,
+      "recoverMs": 250,
+      "knockback": 30
+    }
+  },
+  {
+    "id": "deep-breath",
+    "name": "Deep Breath",
+    "description": "A deep breath that gives you some health back.",
+    "icon": "art/icons/skill-deep-breath.png",
+    "cooldownMs": 12000,
+    "effect": {
+      "kind": "heal",
+      "amount": 15,
+      "radius": 1
+    }
+  },
+  {
+    "id": "step-through",
+    "name": "Step Through",
+    "description": "Step right through the gap: a quick, longer dash the way you face.",
+    "icon": "art/icons/skill-step-through.png",
+    "cooldownMs": 3500,
+    "effect": {
+      "kind": "dash",
+      "distance": 110
+    }
+  },
+  {
+    "id": "moon-cut",
+    "name": "Moon Cut",
+    "description": "A fast curved cut. Hits every monster in front of you.",
+    "icon": "art/icons/skill-moon-cut.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "arc",
+      "damageMult": 1.9,
+      "range": 60,
+      "width": 130,
+      "windupMs": 100,
+      "recoverMs": 250,
+      "knockback": 40
+    }
+  },
+  {
+    "id": "crescent",
+    "name": "Crescent",
+    "description": "A big, slower curved cut. Wider than Moon Cut and hits harder.",
+    "icon": "art/icons/skill-crescent.png",
+    "cooldownMs": 7000,
+    "effect": {
+      "kind": "arc",
+      "damageMult": 2.4,
+      "range": 64,
+      "width": 160,
+      "windupMs": 250,
+      "recoverMs": 350,
+      "knockback": 60
+    }
+  },
+  {
+    "id": "still-water",
+    "name": "Still Water",
+    "description": "Be still for one second: hits hardly hurt at all. Time it well!",
+    "icon": "art/icons/skill-still-water.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "guard",
+      "durationMs": 1000,
+      "reductionPct": 90
+    }
+  },
+  {
+    "id": "swallow-wave",
+    "name": "Swallow Wave",
+    "description": "Sends a wide, swooping wave a short way ahead.",
+    "icon": "art/icons/skill-swallow-wave.png",
+    "cooldownMs": 5500,
+    "effect": {
+      "kind": "projectile",
+      "damageMult": 1.3,
+      "range": 220,
+      "width": 28,
+      "windupMs": 150,
+      "recoverMs": 250,
+      "knockback": 30,
+      "projectileSpeed": 400
+    }
+  },
+  {
+    "id": "wind-at-your-back",
+    "name": "Wind at Your Back",
+    "description": "You run a bit faster for 4 seconds.",
+    "icon": "art/icons/skill-wind-at-your-back.png",
+    "cooldownMs": 10000,
+    "effect": {
+      "kind": "buff",
+      "what": "speed",
+      "pct": 30,
+      "durationMs": 4000
+    }
+  },
+  {
+    "id": "first-light",
+    "name": "First Light",
+    "description": "A huge, slow cut of light. Hits very hard, very wide, and knocks monsters back.",
+    "icon": "art/icons/skill-first-light.png",
+    "cooldownMs": 12000,
+    "effect": {
+      "kind": "arc",
+      "damageMult": 3,
+      "range": 80,
+      "width": 200,
+      "windupMs": 300,
+      "recoverMs": 450,
+      "knockback": 100
+    }
+  },
+  {
+    "id": "flurry",
+    "name": "Flurry",
+    "description": "A quick, sharp jab you can use again and again.",
+    "icon": "art/icons/skill-flurry.png",
+    "cooldownMs": 2500,
+    "effect": {
+      "kind": "thrust",
+      "damageMult": 1.5,
+      "range": 36,
+      "width": 20,
+      "windupMs": 33,
+      "recoverMs": 133,
+      "knockback": 10
+    }
+  },
+  {
+    "id": "prong-catch",
+    "name": "Prong Catch",
+    "description": "Catch a hit in your prongs: for one second hits hurt far less.",
+    "icon": "art/icons/skill-prong-catch.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "guard",
+      "durationMs": 1000,
+      "reductionPct": 80
+    }
+  },
+  {
+    "id": "viper-strike",
+    "name": "Viper Strike",
+    "description": "A very fast, hard jab at a monster right in front of you.",
+    "icon": "art/icons/skill-viper-strike.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "thrust",
+      "damageMult": 2.2,
+      "range": 40,
+      "width": 18,
+      "windupMs": 100,
+      "recoverMs": 200,
+      "knockback": 30
+    }
+  },
+  {
+    "id": "hum",
+    "name": "Hum",
+    "description": "Hum a tune: you run much faster for 4 seconds.",
+    "icon": "art/icons/skill-hum.png",
+    "cooldownMs": 9000,
+    "effect": {
+      "kind": "buff",
+      "what": "speed",
+      "pct": 40,
+      "durationMs": 4000
+    }
+  },
+  {
+    "id": "slip",
+    "name": "Slip",
+    "description": "Slip aside: a very short dash, ready again very soon.",
+    "icon": "art/icons/skill-slip.png",
+    "cooldownMs": 3000,
+    "effect": {
+      "kind": "dash",
+      "distance": 90
+    }
+  },
+  {
+    "id": "tangle-prongs",
+    "name": "Tangle Prongs",
+    "description": "Monsters right in front of you hit much softer for 4 seconds.",
+    "icon": "art/icons/skill-tangle-prongs.png",
+    "cooldownMs": 8000,
+    "effect": {
+      "kind": "weaken",
+      "range": 44,
+      "arcDeg": 120,
+      "pct": 40,
+      "durationMs": 4000
+    }
+  },
+  {
+    "id": "thunderclap",
+    "name": "Thunderclap",
+    "description": "A loud clap. Every monster right beside you is hit and stops for a moment.",
+    "icon": "art/icons/skill-thunderclap.png",
+    "cooldownMs": 9000,
+    "effect": {
+      "kind": "stun",
+      "radius": 70,
+      "durationMs": 1500,
+      "nearestOnly": false,
+      "damageMult": 1
+    }
+  },
+  {
+    "id": "dart-throw",
+    "name": "Dart Throw",
+    "description": "A quick, thin dart straight ahead. Ready again soon.",
+    "icon": "art/icons/skill-dart-throw.png",
+    "cooldownMs": 4000,
+    "effect": {
+      "kind": "projectile",
+      "damageMult": 1.2,
+      "range": 220,
+      "width": 8,
+      "windupMs": 100,
+      "recoverMs": 200,
+      "knockback": 10,
+      "projectileSpeed": 500
+    }
+  },
+  {
+    "id": "twin-comets",
+    "name": "Twin Comets",
+    "description": "Two comets whirl close around you. Hits hard and knocks monsters back.",
+    "icon": "art/icons/skill-twin-comets.png",
+    "cooldownMs": 11000,
+    "effect": {
+      "kind": "burst",
+      "damageMult": 2.6,
+      "range": 70,
+      "width": 70,
+      "windupMs": 200,
+      "recoverMs": 350,
+      "knockback": 80
+    }
+  },
+  {
+    "id": "chain-sweep",
+    "name": "Chain Sweep",
+    "description": "Swing the chain in a huge arc and hit a whole crowd.",
+    "icon": "art/icons/skill-chain-sweep.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "arc",
+      "damageMult": 1.3,
+      "range": 100,
+      "width": 220,
+      "windupMs": 250,
+      "recoverMs": 400,
+      "knockback": 60
+    }
+  },
+  {
+    "id": "reel-in",
+    "name": "Reel In",
+    "description": "Reel yourself along the chain: the longest dash, the way you face.",
+    "icon": "art/icons/skill-reel-in.png",
+    "cooldownMs": 4500,
+    "effect": {
+      "kind": "dash",
+      "distance": 120
+    }
+  },
+  {
+    "id": "spin-cycle",
+    "name": "Spin Cycle",
+    "description": "Spin the chain all around you. A wide, light hit that knocks monsters back.",
+    "icon": "art/icons/skill-spin-cycle.png",
+    "cooldownMs": 8000,
+    "effect": {
+      "kind": "burst",
+      "damageMult": 1.6,
+      "range": 96,
+      "width": 96,
+      "windupMs": 300,
+      "recoverMs": 450,
+      "knockback": 80
+    }
+  },
+  {
+    "id": "snag",
+    "name": "Snag",
+    "description": "A long, light flick of the chain. Hits every monster in a long line.",
+    "icon": "art/icons/skill-snag.png",
+    "cooldownMs": 4000,
+    "effect": {
+      "kind": "thrust",
+      "damageMult": 1.2,
+      "range": 150,
+      "width": 20,
+      "windupMs": 150,
+      "recoverMs": 300,
+      "knockback": 0
+    }
+  },
+  {
+    "id": "far-flick",
+    "name": "Far Flick",
+    "description": "Flick the chain's weight far ahead. It pushes the monster it hits.",
+    "icon": "art/icons/skill-far-flick.png",
+    "cooldownMs": 5500,
+    "effect": {
+      "kind": "projectile",
+      "damageMult": 1.4,
+      "range": 260,
+      "width": 16,
+      "windupMs": 200,
+      "recoverMs": 300,
+      "knockback": 50,
+      "projectileSpeed": 440
+    }
+  },
+  {
+    "id": "wrap-up",
+    "name": "Wrap Up",
+    "description": "Wrap the monsters ahead of you, even a few steps off. They hit softer for 4 seconds.",
+    "icon": "art/icons/skill-wrap-up.png",
+    "cooldownMs": 10000,
+    "effect": {
+      "kind": "weaken",
+      "range": 110,
+      "arcDeg": 150,
+      "pct": 30,
+      "durationMs": 4000
+    }
+  },
+  {
+    "id": "tangle-twirl",
+    "name": "Tangle Twirl",
+    "description": "Twirl the chain. Every monster near you takes a light hit and stops for a moment.",
+    "icon": "art/icons/skill-tangle-twirl.png",
+    "cooldownMs": 10000,
+    "effect": {
+      "kind": "stun",
+      "radius": 96,
+      "durationMs": 1500,
+      "nearestOnly": false,
+      "damageMult": 0.8
+    }
+  },
+  {
+    "id": "anchor-drop",
+    "name": "Anchor Drop",
+    "description": "Drop the weight a long way ahead. A slow, heavy hit that knocks monsters back.",
+    "icon": "art/icons/skill-anchor-drop.png",
+    "cooldownMs": 8000,
+    "effect": {
+      "kind": "arc",
+      "damageMult": 2.2,
+      "range": 110,
+      "width": 60,
+      "windupMs": 400,
+      "recoverMs": 450,
+      "knockback": 120
+    }
+  },
+  {
+    "id": "comet-spin",
+    "name": "Comet Spin",
+    "description": "The biggest spin. Hits hard all around you, far out, and flings monsters away.",
+    "icon": "art/icons/skill-comet-spin.png",
+    "cooldownMs": 12000,
+    "effect": {
+      "kind": "burst",
+      "damageMult": 2.8,
+      "range": 120,
+      "width": 120,
+      "windupMs": 400,
+      "recoverMs": 500,
+      "knockback": 110
+    }
+  }
+]

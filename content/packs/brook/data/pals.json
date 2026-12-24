@@ -1,0 +1,45 @@
+[
+  {
+    "id": "brook-pebble",
+    "name": "Pebble Skimwell",
+    "appearance": {
+      "body": "female",
+      "kind": "human",
+      "animalId": null,
+      "parts": {
+        "body": "body",
+        "eyes": "eyes",
+        "hair": "hair-pigtails",
+        "top": "top-tshirt",
+        "bottom": "bottom-shorts",
+        "shoes": "shoes-sandals"
+      },
+      "colours": {
+        "body": "brown",
+        "eyes": "blue",
+        "hair": "black",
+        "top": "yellow",
+        "bottom": "blue",
+        "shoes": "brown"
+      }
+    },
+    "weaponId": "chain",
+    "companionId": "brook-otter",
+    "power": { "kind": "heal", "pct": 20 },
+    "powerName": "Sip of Brook",
+    "card": "Skims stones. Counts the bounces. Always says eleven.",
+    "sharePct": 30,
+    "lines": {
+      "hello": [
+        "Ooh, off we go! Mind the puddles. I won't.",
+        "Hello! I got eleven bounces this morning. Probably."
+      ],
+      "realHero": ["Your friend's here! I'll go and skim some stones."],
+      "cheer": ["Here, a sip of brook. It's mostly clean!"],
+      "idle": [
+        "Eleven bounces! Well. Nine. Seven. Lots, anyway.",
+        "That pebble looks just like a duck. Hello, pebble."
+      ]
+    }
+  }
+]

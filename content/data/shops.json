@@ -1,0 +1,8 @@
+[
+  {
+    "id": "pedlar-pack",
+    "npcId": "pedlar",
+    "name": "The Pedlar's Pack",
+    "greeting": "Hello, hero! Got anything spare? I have potions and bits and bobs. Still no takers for soap."
+  }
+]

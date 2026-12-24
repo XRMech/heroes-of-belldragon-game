@@ -1,0 +1,5 @@
+{
+  "lanes-peg": { "body": "female", "kind": "human" },
+  "lanes-bram": { "body": "male", "kind": "hybrid", "animalId": "wolf" },
+  "lanes-tansy": { "body": "female", "kind": "human" }
+}

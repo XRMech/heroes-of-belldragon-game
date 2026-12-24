@@ -1,0 +1,125 @@
+[
+  {
+    "id": "lanes-smudge",
+    "name": "Smudge",
+    "sprite": "lanes-smudge",
+    "maxHealth": 36,
+    "attack": 6,
+    "defense": 0,
+    "speed": 0,
+    "behavior": "shoot",
+    "attackSpec": {
+      "kind": "projectile",
+      "damageMult": 1,
+      "range": 180,
+      "width": 10,
+      "windupMs": 800,
+      "recoverMs": 1100,
+      "knockback": 12,
+      "projectileSpeed": 180
+    },
+    "sightRange": 200,
+    "points": 1,
+    "drops": [
+      { "materialId": "gel", "chance": 1, "min": 1, "max": 2 }
+    ],
+    "description": "Soot that sat on a painted wall so long it grew eyes. Bonk it to see.",
+    "sightText": "This wall is MINE. Nobody needs to see a silly painting."
+  },
+  {
+    "id": "lanes-lintmoth",
+    "name": "Lint Moth",
+    "sprite": "lanes-lintmoth",
+    "maxHealth": 22,
+    "attack": 6,
+    "defense": 0,
+    "speed": 90,
+    "behavior": "chase",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 22,
+      "width": 20,
+      "windupMs": 450,
+      "recoverMs": 700,
+      "knockback": 8
+    },
+    "sightRange": 180,
+    "points": 1,
+    "drops": [
+      { "materialId": "silk", "chance": 0.8, "min": 1, "max": 2 },
+      { "materialId": "wing", "chance": 0.4, "min": 1, "max": 1 }
+    ],
+    "description": "Fluff from a thousand pockets, flapping. Once clean, it smells of spring."
+  },
+  {
+    "id": "lanes-wriggler",
+    "name": "Drain Wriggler",
+    "sprite": "lanes-wriggler",
+    "maxHealth": 40,
+    "attack": 7,
+    "defense": 0,
+    "speed": 50,
+    "behavior": "charge",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 110,
+      "width": 28,
+      "windupMs": 750,
+      "recoverMs": 1000,
+      "knockback": 32
+    },
+    "sightRange": 150,
+    "points": 1,
+    "drops": [
+      { "materialId": "silk", "chance": 0.6, "min": 1, "max": 2 },
+      { "materialId": "fang", "chance": 0.3, "min": 1, "max": 1 }
+    ],
+    "description": "Lives in plugholes. Charges in a straight, soapy line. Step aside."
+  },
+  {
+    "id": "lanes-hamper",
+    "name": "The Grand Hamper",
+    "sprite": "lanes-hamper",
+    "maxHealth": 1350,
+    "attack": 8,
+    "defense": 2,
+    "speed": 45,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "arc",
+      "damageMult": 1,
+      "range": 56,
+      "width": 120,
+      "windupMs": 750,
+      "recoverMs": 600,
+      "knockback": 40
+    },
+    "sightRange": 220,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": {
+          "kind": "burst",
+          "damageMult": 1.1,
+          "range": 80,
+          "width": 80,
+          "windupMs": 850,
+          "recoverMs": 700,
+          "knockback": 56
+        },
+        "summon": { "monsterId": "lanes-lintmoth", "count": 2 },
+        "text": "Lint! Out of my pockets! Go on, shoo!"
+      }
+    ],
+    "points": 10,
+    "drops": [
+      { "materialId": "lanes-sock", "chance": 1, "min": 1, "max": 2 },
+      { "materialId": "silk", "chance": 1, "min": 2, "max": 3 }
+    ],
+    "description": "A laundry basket so full it learned to walk. Never been emptied. Not once.",
+    "sightText": "Nobody empties ME. I am FULL, thank you.",
+    "cleanText": "Oh! I am a picnic basket! I always wanted to be one."
+  }
+]

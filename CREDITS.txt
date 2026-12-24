@@ -1,0 +1,123 @@
+HEROES OF BELLDRAGON: CREDITS AND LICENCES
+==========================================
+
+This game was made by a family, with free art, sound and music shared by many artists.
+Thank you to every one of them. This file ships with the game; it is the place where the
+web address of each piece and the licence of each piece can be found.
+
+
+1. WHO MADE WHAT
+----------------
+
+The full list, piece by piece, is shown in the game (title screen, then Credits), and is kept
+in these files beside this one:
+
+  content/data/credits.json          notices, and the family's own work
+  content/data/credits-lpc.json      every character layer: author, licence, source page
+  content/data/credits-assets.json   monsters, weapons, map tiles, icons, sounds, music
+  content/packs/<pack>/data/credits.json   one for each expansion pack
+
+  content/art-manifest.json and content/packs/<pack>/art-manifest.json name the credit that
+  each picture and sound file belongs to (the word in square brackets at the start of each
+  credit, such as [ulpc]).
+
+In short:
+
+- Character layers (bodies, heads, eyes, hair, clothes, ears, tails, wings, weapons, shield)
+  and the villagers built from them: the Universal LPC Spritesheet Character Generator and the
+  Liberated Pixel Cup artists named in credits-lpc.json and credits-assets.json.
+  https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator
+  Sprites contributed as part of the Liberated Pixel Cup project from OpenGameArt.org:
+  https://opengameart.org/content/lpc-collection
+- Monsters: [LPC] Monsters by Charles Sanchez (CharlesGabriel); attack animations by
+  bluecarrot16, commissioned by Pierre Vigier (pvigier).
+  https://opengameart.org/content/lpc-monsters
+- Map tiles: Liberated Pixel Cup base assets (Lanea Zimmerman (Sharm)); LPC Terrains
+  (bluecarrot16 and the authors named in credits-assets.json); LPC Cavern and Ruin Tiles
+  (Tuomo Untinen and the authors named in credits-assets.json).
+- Icons: 496 pixel art icons for medieval/fantasy RPG, by Henrique Lazarini (7Soul1).
+- Sound effects: RPG Audio and Music Jingles, by Kenney (kenney.nl).
+- Music: JRPG Packs 1, 2 and 5, by Juhani Junkala (SubspaceAudio).
+- Everything else (companions, gather spots, small things, skill badges, maps, words, data and
+  the home-screen icons): drawn or written by the family who made this game, CC0.
+
+
+2. WHAT THIS GAME CHANGED
+-------------------------
+
+Much of the art above was changed to fit the game: pieces were cut out of larger sheets,
+recoloured (each colour swapped for another), laid out again in the game's own sheet layout,
+stacked into one picture (the villagers), mirrored, enlarged (the guards), tinted (weapon
+looks), and cut and arranged into one tileset (art/tiles/world.png) from which some small
+things were also cut. The changed files are the ones under content/art/lpc, content/art/npcs,
+content/art/weapons, content/art/monsters, content/art/tiles and the art/npcs folders of the
+packs. Sounds and music are not changed.
+
+
+3. WHICH LICENCE THIS GAME USES WHERE AN ARTIST OFFERED A CHOICE
+----------------------------------------------------------------
+
+Many pieces are offered under several licences, for example "OGA-BY 3.0, CC-BY-SA 3.0,
+GPL 3.0". This game takes each piece under the FIRST of these that the piece is offered under:
+
+  CC0, then OGA-BY 3.0 (or 4.0), then CC-BY 3.0 (or 4.0), then CC-BY-SA 3.0.
+
+This game never takes a piece under the GPL. Every piece in it that is offered under GPL 2.0
+or GPL 3.0 is also offered under CC-BY-SA 3.0 (LPC Terrains also under CC-BY-SA 4.0; this game
+uses 3.0).
+
+The changed art described in part 2 is shared under CC-BY-SA 3.0, credited to the authors of
+the art it came from (as listed in part 1) and to the family who changed it. Anyone may take
+any picture, sound or music file out of this game and use it under its licence, giving the
+credit listed for it. Nothing in this game is locked, encrypted or copy-protected, and no
+terms beyond these licences are placed on any of it.
+
+
+4. THE LICENCES
+---------------
+
+CC0 1.0 (public domain dedication)   https://creativecommons.org/publicdomain/zero/1.0/
+OGA-BY 3.0                           https://static.opengameart.org/OGA-BY-3.0.txt
+CC-BY 3.0                            https://creativecommons.org/licenses/by/3.0/
+CC-BY 4.0                            https://creativecommons.org/licenses/by/4.0/
+CC-BY-SA 3.0                         https://creativecommons.org/licenses/by-sa/3.0/
+CC-BY-SA 4.0                         https://creativecommons.org/licenses/by-sa/4.0/
+GPL 2.0                              https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+GPL 3.0                              https://www.gnu.org/licenses/gpl-3.0.html
+
+A "+" after a licence in the credits (such as "OGA-BY 3.0+") means that version or any later
+one. The GPL appears in the credits only because the artists offer it; see part 3.
+
+
+5. CODE THIS GAME IS BUILT ON
+-----------------------------
+
+phaser (Phaser 4.3.0), https://phaser.io
+--------------------------------------------------------------------------------
+The MIT License (MIT)
+
+Copyright (c) 2026 Richard Davey, Phaser Studio Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+--------------------------------------------------------------------------------
+
+@photonengine/realtime-core (Photon Realtime Core 6.1.0), for playing over the web
+--------------------------------------------------------------------------------
+"Photon Realtime" is proprietary software by Exit Games, used under the Photon license terms:
+https://dashboard.photonengine.com/en-us/Account/LicenseTerms
+--------------------------------------------------------------------------------

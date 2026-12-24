@@ -1,0 +1,9 @@
+[
+  {
+    "id": "lanes-sock",
+    "name": "Lost Sock",
+    "icon": "art/icons/lanes-sock.png",
+    "description": "A sock with no partner. It says it belongs on the other foot. Every sock says that.",
+    "sell": 2
+  }
+]

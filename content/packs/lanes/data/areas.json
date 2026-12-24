@@ -1,0 +1,76 @@
+[
+  {
+    "id": "lanes-row",
+    "name": "Washday Row",
+    "view": "topdown",
+    "mapFile": "maps/row.json",
+    "music": "audio/music/lanes.ogg",
+    "safe": false,
+    "mapPos": { "x": 0.7, "y": 0.4 },
+    "arriveText": "Washing lines everywhere, and not one clean sock. It smells of fluff.",
+    "hearts": {
+      "amount": 10,
+      "chancePct": 10,
+      "hurtChancePct": 35,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "lanes-roofs",
+    "name": "The Rooftops",
+    "view": "topdown",
+    "mapFile": "maps/roofs.json",
+    "music": "audio/music/lanes.ogg",
+    "safe": false,
+    "arriveText": "Up on the roofs. Walk the planks, not the gaps. The gaps are rude.",
+    "hearts": {
+      "amount": 10,
+      "chancePct": 10,
+      "hurtChancePct": 35,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "lanes-cellar",
+    "name": "The Suds Cellar",
+    "view": "topdown",
+    "mapFile": "maps/cellar.json",
+    "music": "audio/music/cellar.ogg",
+    "safe": false,
+    "arriveText": "Drip. Drip. Glug. Somewhere a waterfall is doing it wrong.",
+    "hearts": {
+      "amount": 10,
+      "chancePct": 10,
+      "hurtChancePct": 35,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "lanes-court",
+    "name": "Mangle Court",
+    "view": "topdown",
+    "mapFile": "maps/court.json",
+    "music": "audio/music/lanes.ogg",
+    "safe": false,
+    "arriveText": "Baskets everywhere. The big one grumbles.",
+    "hearts": {
+      "amount": 10,
+      "chancePct": 10,
+      "hurtChancePct": 35,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "lanes-bath",
+    "name": "Hidden Bathhouse",
+    "view": "topdown",
+    "mapFile": "maps/bath.json",
+    "music": "audio/music/bath.ogg",
+    "safe": true,
+    "arriveText": "Whoosh! The water ran uphill and dropped you in a warm, quiet bathhouse."
+  }
+]

@@ -1,0 +1,108 @@
+[
+  {
+    "id": "herb-patch",
+    "name": "Herb Patch",
+    "sprite": "herb-patch",
+    "materialId": "herb",
+    "min": 2,
+    "max": 3,
+    "respawnMs": 60000
+  },
+  {
+    "id": "branch-pile",
+    "name": "Fallen Branches",
+    "sprite": "branch-pile",
+    "materialId": "wood",
+    "min": 2,
+    "max": 3,
+    "respawnMs": 45000
+  },
+  {
+    "id": "ore-rock",
+    "name": "Ore Rock",
+    "sprite": "ore-rock",
+    "materialId": "ore",
+    "min": 2,
+    "max": 3,
+    "respawnMs": 60000
+  },
+  {
+    "id": "crystal-node",
+    "name": "Crystal Cluster",
+    "sprite": "crystal-node",
+    "materialId": "crystal",
+    "min": 1,
+    "max": 2,
+    "respawnMs": 120000
+  },
+  {
+    "id": "rustle-bush",
+    "name": "Rustly Bush",
+    "sprite": "rustle-bush",
+    "materialId": "wood",
+    "min": 1,
+    "max": 1,
+    "respawnMs": 90000,
+    "bonk": true,
+    "finds": [
+      { "weight": 14 },
+      { "weight": 3, "coins": 2 },
+      { "weight": 1, "coins": 5 },
+      { "weight": 1, "text": "Just leaves. And one very surprised beetle." },
+      { "weight": 1, "text": "A bird says this bush is taken. Fair enough." },
+      { "weight": 1, "text": "Nothing in here but a lost hat. Not your size." }
+    ]
+  },
+  {
+    "id": "clay-pot",
+    "name": "Clay Pot",
+    "sprite": "clay-pot",
+    "materialId": "herb",
+    "min": 1,
+    "max": 1,
+    "respawnMs": 120000,
+    "bonk": true,
+    "finds": [
+      { "weight": 12 },
+      { "weight": 4, "coins": 3 },
+      { "weight": 1, "coins": 8 },
+      { "weight": 1, "text": "Empty. A spider says hello and please shut the lid." },
+      { "weight": 1, "text": "Just dust. The dust waves at you." },
+      { "weight": 1, "text": "A note inside says 'NOT IN HERE.' (very evil)" }
+    ]
+  },
+  {
+    "id": "glow-crystal",
+    "name": "Glow Crystal",
+    "sprite": "glow-crystal",
+    "materialId": "crystal",
+    "min": 1,
+    "max": 1,
+    "respawnMs": 45000,
+    "bonk": true,
+    "finds": [
+      { "weight": 4, "text": "Ting! It lights up and hums a little tune." },
+      { "weight": 3, "text": "Tong! A deeper note. It glows like a nightlight." },
+      { "weight": 2, "text": "Tiiing! The whole wall sparkles. Show-off." },
+      { "weight": 1, "coins": 2 },
+      { "weight": 2 },
+      { "weight": 1, "text": "Bonk. It glows. Somewhere, a bat says 'turn that OFF'." }
+    ]
+  },
+  {
+    "id": "odd-socks",
+    "name": "Odd Socks",
+    "sprite": "odd-socks",
+    "materialId": "silk",
+    "min": 1,
+    "max": 1,
+    "respawnMs": 90000,
+    "bonk": true,
+    "finds": [
+      { "weight": 6, "text": "A sock. Another sock. They don't match. Neither is clean." },
+      { "weight": 3, "coins": 3 },
+      { "weight": 2, "text": "A sock with a label: 'MONDAY'. It is a Thursday sock now." },
+      { "weight": 1, "text": "You find a matching pair! ...No. One is a mitten." }
+    ]
+  }
+]

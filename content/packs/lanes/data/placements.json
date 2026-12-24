@@ -1,0 +1,24 @@
+[
+  {
+    "id": "lanes-way-in",
+    "areaId": "woods",
+    "kind": "exit",
+    "rect": { "x": 1696, "y": 32, "w": 64, "h": 32 },
+    "toAreaId": "lanes-row",
+    "toSpawn": "from-woods"
+  },
+  {
+    "id": "lanes-way-back",
+    "areaId": "woods",
+    "kind": "player-spawn",
+    "name": "from-lanes",
+    "pos": { "x": 1712, "y": 144 }
+  },
+  {
+    "id": "lanes-woods-sign",
+    "areaId": "woods",
+    "kind": "npc-spawn",
+    "npcId": "lanes-sign-woods",
+    "pos": { "x": 1648, "y": 176 }
+  }
+]

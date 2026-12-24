@@ -1,0 +1,386 @@
+[
+  {
+    "item": "[ulpc] Villager pictures (art/npcs): each is a stack of the body, head, hair and clothing layers credited in this list, recoloured and put together by this project",
+    "author": "The authors of the [ulpc] character layers named in this list",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": ""
+  },
+  {
+    "item": "[ulpc] body/bodies/child",
+    "author": "bluecarrot16, Benjamin K. Smith (BenCreating), ElizaWy, MuffinElZangano, Durrani, Nila122, kheftel, Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] body/bodies/female (authors 1 of 2)",
+    "author": "Benjamin K. Smith (BenCreating), bluecarrot16, TheraHedwig, Evert, MuffinElZangano, Durrani, Pierre Vigier (pvigier), ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] body/bodies/female (authors 2 of 2)",
+    "author": "Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] body/bodies/male",
+    "author": "bluecarrot16, JaidynReiman, Benjamin K. Smith (BenCreating), Evert, Eliza Wyatt (ElizaWy), TheraHedwig, MuffinElZangano, Durrani, Johannes Sjölund (wulax), Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] body/bodies/muscular",
+    "author": "bluecarrot16, JaidynReiman, Evert, TheraHedwig, MuffinElZangano, Durrani, Sander Frenken (castelonia), Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), dalonedrau, Stephen Challener (Redshrike)",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] body/bodies/pregnant (authors 1 of 2)",
+    "author": "bluecarrot16, JaidynReiman, Evert, TheraHedwig, MuffinElZangano, Durrani, Benjamin K. Smith (BenCreating), Pierre Vigier (pvigier), Eliza Wyatt (ElizaWy), Matthew Krohn (makrohn)",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] body/bodies/pregnant (authors 2 of 2)",
+    "author": "Johannes Sjölund (wulax), Stephen Challener (Redshrike)",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] body/bodies/teen (authors 1 of 2)",
+    "author": "bluecarrot16, Evert, TheraHedwig, Benjamin K. Smith (BenCreating), MuffinElZangano, Durrani, Pierre Vigier (pvigier), Eliza Wyatt (ElizaWy), Matthew Krohn (makrohn), Johannes Sjölund (wulax)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] body/bodies/teen (authors 2 of 2)",
+    "author": "Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] body/tail/cat",
+    "author": "JaidynReiman",
+    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
+  },
+  {
+    "item": "[ulpc] body/tail/fluffy",
+    "author": "JaidynReiman",
+    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
+  },
+  {
+    "item": "[ulpc] body/tail/lizard",
+    "author": "Nila122, bluecarrot16, JaidynReiman",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/drakes-and-lizardfolk"
+  },
+  {
+    "item": "[ulpc] body/tail/wolf",
+    "author": "JaidynReiman",
+    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
+  },
+  {
+    "item": "[ulpc] body/wings/bat",
+    "author": "ElizaWy, JaidynReiman",
+    "licence": "OGA-BY 3.0",
+    "url": "https://opengameart.org/content/lpc-wings-new-animations"
+  },
+  {
+    "item": "[ulpc] body/wings/feathered",
+    "author": "ElizaWy, Stephen Challener (Redshrike), JaidynReiman",
+    "licence": "OGA-BY 3.0",
+    "url": "https://opengameart.org/content/lpc-wings-new-animations"
+  },
+  {
+    "item": "[ulpc] body/wings/lizard",
+    "author": "JaidynReiman, Nila122, bluecarrot16",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/drakes-and-lizardfolk"
+  },
+  {
+    "item": "[ulpc] cape/solid/bg",
+    "author": "Nila122, JaidynReiman",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more"
+  },
+  {
+    "item": "[ulpc] cape/solid/fg",
+    "author": "bluecarrot16, JaidynReiman",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more"
+  },
+  {
+    "item": "[ulpc] facial/glasses/glasses",
+    "author": "ElizaWy",
+    "licence": "OGA-BY 3.0",
+    "url": "https://github.com/ElizaWy/LPC/tree/main/Characters/Head%20Accessories"
+  },
+  {
+    "item": "[ulpc] feet/boots/basic",
+    "author": "JaidynReiman, bluecarrot16, Nila122",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-clothes-and-hair"
+  },
+  {
+    "item": "[ulpc] feet/boots/basic/thin",
+    "author": "JaidynReiman, bluecarrot16, Nila122",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-clothes-and-hair"
+  },
+  {
+    "item": "[ulpc] feet/sandals",
+    "author": "Nila122, JaidynReiman, Matthew Krohn (makrohn), Johannes Sjölund (wulax)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-roman-armor"
+  },
+  {
+    "item": "[ulpc] feet/shoes",
+    "author": "JaidynReiman, bluecarrot16, Johannes Sjölund (wulax)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites"
+  },
+  {
+    "item": "[ulpc] feet/shoes/basic/thin",
+    "author": "JaidynReiman, Joe White, Johannes Sjölund (wulax)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites"
+  },
+  {
+    "item": "[ulpc] hair/bob",
+    "author": "ElizaWy, bluecarrot16",
+    "licence": "CC0",
+    "url": "https://opengameart.org/content/lpc-hair"
+  },
+  {
+    "item": "[ulpc] hair/braid",
+    "author": "Nila122, ElizaWy",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0, GPL 2.0",
+    "url": "https://opengameart.org/content/3-hairs-for-lpc"
+  },
+  {
+    "item": "[ulpc] hair/curly_long",
+    "author": "ElizaWy",
+    "licence": "OGA-BY 3.0",
+    "url": "https://opengameart.org/content/lpc-hair"
+  },
+  {
+    "item": "[ulpc] hair/long",
+    "author": "JaidynReiman, Manuel Riecke (MrBeast)",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] hair/messy1",
+    "author": "JaidynReiman, Manuel Riecke (MrBeast)",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] hair/pigtails",
+    "author": "Radomir Dopieralski, bluecarrot16",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/one-more-lpc-alternate-character"
+  },
+  {
+    "item": "[ulpc] hair/pixie",
+    "author": "JaidynReiman, Manuel Riecke (MrBeast)",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] hair/ponytail",
+    "author": "JaidynReiman, Manuel Riecke (MrBeast)",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] hat/cloth/bandana",
+    "author": "Matthew Krohn (makrohn), JaidynReiman, Marcel van de Steeg (MadMarcel), JaidynReiman",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0",
+    "url": "https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle"
+  },
+  {
+    "item": "[ulpc] head/ears/avyon",
+    "author": "JaidynReiman",
+    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
+  },
+  {
+    "item": "[ulpc] head/ears/cat",
+    "author": "JaidynReiman",
+    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
+  },
+  {
+    "item": "[ulpc] head/ears/dragon",
+    "author": "JaidynReiman",
+    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-new-elven-ear-variants"
+  },
+  {
+    "item": "[ulpc] head/ears/wolf",
+    "author": "JaidynReiman",
+    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
+  },
+  {
+    "item": "[ulpc] head/ears/zabos",
+    "author": "JaidynReiman",
+    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
+  },
+  {
+    "item": "[ulpc] head/fins",
+    "author": "bluecarrot16, Nila122",
+    "licence": "OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0",
+    "url": "https://opengameart.org/content/lpc-lizard-headgear"
+  },
+  {
+    "item": "[ulpc] head/heads/human/female",
+    "author": "bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-character-bases"
+  },
+  {
+    "item": "[ulpc] head/heads/human/male",
+    "author": "bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] head/horns/backwards",
+    "author": "Nila122",
+    "licence": "OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0",
+    "url": "https://opengameart.org/content/lpc-lizard-headgear"
+  },
+  {
+    "item": "[ulpc] head/horns/curled",
+    "author": "Nila122",
+    "licence": "OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0",
+    "url": "https://opengameart.org/content/lpc-lizard-headgear"
+  },
+  {
+    "item": "[ulpc] legs/leggings",
+    "author": "bluecarrot16, ElizaWy, JaidynReiman, Mandi Paugh, William.Thompsonj, Johannes Sjölund (wulax), Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0",
+    "url": "https://opengameart.org/content/lpc-sara"
+  },
+  {
+    "item": "[ulpc] legs/leggings/male",
+    "author": "bluecarrot16, ElizaWy, JaidynReiman, Mandi Paugh, William.Thompsonj, Johannes Sjölund (wulax), Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, GPL 3.0",
+    "url": "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing"
+  },
+  {
+    "item": "[ulpc] legs/pants/male",
+    "author": "bluecarrot16, JaidynReiman, ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] legs/pants/thin",
+    "author": "bluecarrot16, JaidynReiman, ElizaWy, Joe White, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] legs/shorts/shorts",
+    "author": "ElizaWy, JaidynReiman, Johannes Sjölund (wulax), Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0",
+    "url": "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing"
+  },
+  {
+    "item": "[ulpc] legs/shorts/shorts/male",
+    "author": "JaidynReiman, ElizaWy, Bluecarrot16, Johannes Sjölund (wulax), Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, GPL 3.0",
+    "url": "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing"
+  },
+  {
+    "item": "[ulpc] legs/skirts/plain",
+    "author": "bluecarrot16, Pierre Vigier (pvigier), Johannes Sjölund (wulax), Ahmad3366, JaidynReiman",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites"
+  },
+  {
+    "item": "[ulpc] torso/clothes/longsleeve/longsleeve/female",
+    "author": "bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] torso/clothes/longsleeve/longsleeve/male",
+    "author": "JaidynReiman, Johannes Sjölund (wulax)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites"
+  },
+  {
+    "item": "[ulpc] torso/clothes/longsleeve/longsleeve/pregnant",
+    "author": "bluecarrot16, ElizaWy, Stephen Challener (Redshrike), Johannes Sjölund (wulax)",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-7-womens-shirts"
+  },
+  {
+    "item": "[ulpc] torso/clothes/longsleeve/longsleeve/teen",
+    "author": "bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax)",
+    "licence": "OGA-BY 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] torso/clothes/longsleeve/longsleeve2_vneck",
+    "author": "ElizaWy, JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax)",
+    "licence": "OGA-BY 3.0",
+    "url": "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing"
+  },
+  {
+    "item": "[ulpc] torso/clothes/shortsleeve/shortsleeve/female",
+    "author": "bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] torso/clothes/shortsleeve/shortsleeve/male",
+    "author": "bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] torso/clothes/shortsleeve/shortsleeve/pregnant",
+    "author": "bluecarrot16, ElizaWy, Stephen Challener (Redshrike), Johannes Sjölund (wulax)",
+    "licence": "OGA-BY 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] torso/clothes/shortsleeve/shortsleeve/teen",
+    "author": "Nyom, bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] torso/clothes/shortsleeve/tshirt",
+    "author": "ElizaWy, JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax)",
+    "licence": "OGA-BY 3.0",
+    "url": "https://opengameart.org/content/lpc-revised-character-basics"
+  },
+  {
+    "item": "[ulpc] torso/clothes/sleeveless/sleeveless1/female",
+    "author": "bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] torso/clothes/sleeveless/sleeveless1/male",
+    "author": "bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] torso/clothes/sleeveless/sleeveless1/teen",
+    "author": "Nyom, bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)",
+    "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "pounce",
+    "name": "Pounce",
+    "description": "Your kitten leaps at the nearest monster and stops it for a moment.",
+    "icon": "art/icons/skill-pounce.png",
+    "cooldownMs": 8000,
+    "effect": { "kind": "stun", "radius": 120, "durationMs": 1000, "nearestOnly": true, "damageMult": 0.5 }
+  },
+  {
+    "id": "loud-quack",
+    "name": "Loud Quack",
+    "description": "A quack so loud that every monster close by stops.",
+    "icon": "art/icons/skill-loud-quack.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "stun", "radius": 100, "durationMs": 1500, "nearestOnly": false, "damageMult": 0 }
+  },
+  {
+    "id": "tongue-grab",
+    "name": "Tongue Grab",
+    "description": "Your gecko grabs every ready plant and rock nearby.",
+    "icon": "art/icons/skill-tongue-grab.png",
+    "cooldownMs": 5000,
+    "effect": { "kind": "collect", "range": 200 }
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "description": "Your dragonfly zips straight ahead through every monster in the way.",
+    "icon": "art/icons/skill-dart.png",
+    "cooldownMs": 7000,
+    "effect": { "kind": "thrust", "damageMult": 0.5, "range": 200, "width": 24, "windupMs": 66, "recoverMs": 200, "knockback": 0 }
+  },
+  {
+    "id": "wise-hoot",
+    "name": "Wise Hoot",
+    "description": "Your next attack in the next 5 seconds does double damage.",
+    "icon": "art/icons/skill-wise-hoot.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "buff", "what": "nextAttack", "pct": 100, "durationMs": 5000 }
+  },
+  {
+    "id": "spike-ball",
+    "name": "Spike Ball",
+    "description": "Your hedgehog rolls ahead and pricks each monster it touches.",
+    "icon": "art/icons/skill-spike-ball.png",
+    "cooldownMs": 8000,
+    "effect": { "kind": "thrust", "damageMult": 0.5, "range": 150, "width": 32, "windupMs": 100, "recoverMs": 233, "knockback": 16 }
+  },
+  {
+    "id": "quick-feet",
+    "name": "Quick Feet",
+    "description": "You run much faster for 4 seconds.",
+    "icon": "art/icons/skill-quick-feet.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "buff", "what": "speed", "pct": 40, "durationMs": 4000 }
+  },
+  {
+    "id": "shell-up",
+    "name": "Shell Up",
+    "description": "For 2 seconds, hits hurt far less.",
+    "icon": "art/icons/skill-shell-up.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "buff", "what": "damageTaken", "pct": 70, "durationMs": 2000 }
+  },
+  {
+    "id": "screech",
+    "name": "Screech",
+    "description": "Monsters in front of you hit softer for 4 seconds.",
+    "icon": "art/icons/skill-screech.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "weaken", "range": 140, "arcDeg": 120, "pct": 30, "durationMs": 4000 }
+  },
+  {
+    "id": "light-burst",
+    "name": "Light Burst",
+    "description": "You and every friend close by get a little health back.",
+    "icon": "art/icons/skill-light-burst.png",
+    "cooldownMs": 15000,
+    "effect": { "kind": "heal", "amount": 10, "radius": 120 }
+  }
+]

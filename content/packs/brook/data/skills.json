@@ -1,0 +1,16 @@
+[
+  {
+    "id": "brook-splash",
+    "name": "Splash",
+    "description": "Your otter splashes the nearest monster. It stops to shake itself dry.",
+    "icon": "art/icons/skill-brook-splash.png",
+    "cooldownMs": 8000,
+    "effect": {
+      "kind": "stun",
+      "radius": 120,
+      "durationMs": 1200,
+      "nearestOnly": true,
+      "damageMult": 0.5
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "muddle-q-paper",
+    "title": "Blobs in the Maze",
+    "giverNpcId": "muddle-villager",
+    "askText": "My maze is full of grimy Mossblobs! Bonk three clean, please. They keep eating the hedges.",
+    "thanksText": "The maze is spotless! Now, could somebody show me the way out of it?",
+    "requires": [
+      "q-pledge"
+    ],
+    "objectives": [
+      {
+        "kind": "reach",
+        "areaId": "muddle-place"
+      },
+      {
+        "kind": "defeat",
+        "monsterId": "mossblob",
+        "count": 3
+      }
+    ],
+    "reward": {
+      "points": 2,
+      "materials": {
+        "herb": 2
+      },
+      "coins": 4
+    }
+  }
+]

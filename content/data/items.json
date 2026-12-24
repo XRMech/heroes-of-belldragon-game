@@ -1,0 +1,11 @@
+[
+  {
+    "id": "potion",
+    "name": "Healing Potion",
+    "description": "Drinks itself when you are badly hurt. Gives back 40 health. Tastes of turnip. Sorry.",
+    "icon": "art/icons/potion.png",
+    "price": 20,
+    "carry": 3,
+    "effect": { "kind": "autoHeal", "amount": 40, "belowPct": 30, "cooldownMs": 20000 }
+  }
+]

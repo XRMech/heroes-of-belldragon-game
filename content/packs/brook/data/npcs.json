@@ -1,0 +1,60 @@
+[
+  {
+    "id": "brook-fisher",
+    "name": "Fisher Pim",
+    "sprite": "npc-brook-fisher",
+    "lines": [
+      "The brook used to sing me awake. Now it just goes glug. A grimy glug.",
+      "I have fished here forty years and caught one boot. It was a good boot.",
+      "An otter is a fish with opinions. That is what my gran said.",
+      "The way to the brook is the gap in the hedge, just south of me."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "The Great Bell rang and the brook sang along. La la DING. I caught a fish. I let it go. It sang too.",
+          "Forty years I have fished here. This is the best morning yet.",
+          "The way to the brook is the gap in the hedge, just south of me. It is a singing brook again."
+        ]
+      },
+      {
+        "when": { "questDone": "brook-q-shells" },
+        "lines": [
+          "Hear that? La la glug, la la glug. That is the tune. Thank you, hero.",
+          "The crabs come round for tea now. They pinch the biscuits. Politely.",
+          "The way to the brook is the gap in the hedge, just south of me."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brook-boot",
+    "name": "Very Old Boot",
+    "sprite": "brook-boot",
+    "lines": [
+      "I am a very old boot. Fisher Pim caught my brother. Say hello to him for me.",
+      "Squelch. That is all I have to say. Squelch.",
+      "I used to belong to somebody. Then to the brook. Now I belong to me.",
+      "Are my laces still on? I cannot look down. I have no neck."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "I heard a bell. A big one. Every bit of me went squelch with joy.",
+          "Somebody hung a clean sock on a line in the village. I hope it finds a boot like me.",
+          "I am a very old boot. Today I am a very old HAPPY boot."
+        ]
+      },
+      {
+        "when": { "questDone": "brook-q-shells" },
+        "lines": [
+          "The brook is singing again. I am tapping my toe. I am mostly toe.",
+          "Squelch. That means hooray in Boot.",
+          "Say hello to my brother at Pim's hut. He is the clean one now."
+        ]
+      }
+    ]
+  }
+]

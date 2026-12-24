@@ -1,0 +1,18 @@
+[
+  {
+    "id": "muddle-place",
+    "name": "Muddle Maze",
+    "view": "topdown",
+    "mapFile": "maps/place.json",
+    "music": "audio/music/outdoor.ogg",
+    "safe": false,
+    "arriveText": "Somebody planted a maze here, then got lost in it.",
+    "hearts": {
+      "amount": 10,
+      "chancePct": 10,
+      "hurtChancePct": 35,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  }
+]

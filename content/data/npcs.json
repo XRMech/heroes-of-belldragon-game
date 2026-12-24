@@ -1,0 +1,810 @@
+[
+  {
+    "id": "elder",
+    "name": "Elder Maren",
+    "sprite": "npc-elder",
+    "lines": [
+      "Need potions? Pedlar Fizz's shop is the house south-east of here. Walk in at the door.",
+      "No bell this morning. And what is that SMELL?",
+      "Dark Lord Evil stuffed our Great Bell with socks. HIS socks. Worn ones.",
+      "His note says: 'YOUR BELL WAS TOO JINGLY. I FIXED IT.' Signed, Dark Lord Evil (very evil).",
+      "The bell rang everything clean each morning. Nobody here has washed a sock in 300 years.",
+      "Belldragon. We have a bell and, somewhere, a dragon. We are not good at names.",
+      "A hero must never, ever... buy a goat on a Tuesday. Sorry. I nodded off. Where was I?"
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "The Great Bell rang this morning! DING! I cried a little. Then I nodded off. Then I cried again.",
+          "Dark Lord Evil lives in Belldragon now. Tuesdays, feet only. We wave. He grumbles. It is lovely.",
+          "Need potions? Fizz's shop is still the house south-east. He sold a bar of soap at last. He framed the coin.",
+          "A hero must always... remember to say thank you. Thank you. There. I stayed awake for all of it."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:deepmaw" },
+        "lines": [
+          "The Bell Heart is found! Only the tower is left. And him. And his socks.",
+          "The Old Bell Tower is past the cave. Mind the stairs. They are mostly socks now.",
+          "Need potions? Fizz's shop is the house south-east of here. Take plenty. Towers are tiring."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:gourdking" },
+        "lines": [
+          "A clean pumpkin king! I read his thank-you note aloud. It was very long. I slept through the middle.",
+          "The tower road is clear. The Glowcave is next. Something in there hiccups chimes, they say.",
+          "Need potions? Pedlar Fizz's shop is the house south-east of here. Walk in at the door."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smith",
+    "name": "Smith Orla",
+    "sprite": "npc-smith",
+    "lines": [
+      "*tap tap* Your Pledge Weapon is part bell. Every bonk rings a little grime off.",
+      "Monsters are only neighbors under grime. Bonk them clean. They say thanks. Mostly.",
+      "Bring your weapon what it needs and it grows. Like a puppy, but pointier.",
+      "*tap* Your hat is mostly hat. Good.",
+      "I tried to hammer a sock clean. Now I have a very flat sock."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "*tap* The Great Bell rings true again. Lovely note. I could listen to it all day. I do.",
+          "Dark Lord Evil asked me to hammer his socks flat. I said no. He said fine. We are friends now, I think.",
+          "*tap* Your weapon has grown so much. Like a puppy, but pointier. And a hero."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:gourdking" },
+        "lines": [
+          "*tap* A pumpkin that big would make a fine bell. Do not tell him I said so.",
+          "*tap* Bring your weapon what it needs and it grows. It is growing very well.",
+          "Kingseed? Shiny. Hard. Tastes of nothing. I checked. With my teeth. Do not do that."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "healer",
+    "name": "Healer Wren",
+    "sprite": "npc-healer",
+    "lines": [
+      "Hurt? Come home to Maplehollow. You will feel better at once. Then have a nap.",
+      "Stubbed toe? Nap. Hiccups? Nap. Giant pumpkin? Run. Then nap.",
+      "That smell gives everyone the sniffles. I prescribe herbs. And naps.",
+      "How DO you wash hands? Do you rub them? On what? The bell always did mine."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "Everyone is clean, and everyone is napping. This is the best day of my whole life.",
+          "Hurt? Come home to Maplehollow. You will feel better at once. Then nap. You have earned a big one.",
+          "Dark Lord Evil came in with a stubbed toe. I prescribed a nap. He took two. Very evil of him."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:deepmaw" },
+        "lines": [
+          "A cave that burps? I prescribe a nap. For the cave.",
+          "Hurt? Come home to Maplehollow. You will feel better at once. Then have a nap.",
+          "The Deepmaw swallowed a bell heart and felt poorly. Have you tried a nap? Ask the Deepmaw."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "baker",
+    "name": "Baker Pia",
+    "sprite": "npc-baker",
+    "lines": [
+      "This bun is called Gerald. Be gentle with Gerald.",
+      "I washed my socks the only way I know. I baked them. Do not try the loaf.",
+      "Best buns in Belldragon! Also the only buns in Belldragon. It still counts.",
+      "Fresh buns for brave helpers! Are your hands clean? ...How would any of us know?",
+      "Somebody ate Gerald. I am not cross. I am just going to look at Wren for a while."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "The bell rang and everything came up clean. Even my loaf of socks. It is still not a loaf.",
+          "Gerald sent a postcard! 'Seeing the world. Back for the feast. Do not save me a seat.'",
+          "Fresh buns for the heroes of Belldragon! Free today! Also tomorrow! Probably not Thursday."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:gourdking" },
+        "lines": [
+          "I baked a pumpkin bun for the Gourd King. He said it was 'a bit close to home'.",
+          "Have you seen Gerald on your travels? Tell him he is not in trouble. He is a bit in trouble.",
+          "Best buns in Belldragon! Now with a little crown on top. Very fancy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scout",
+    "name": "Scout Kip",
+    "sprite": "npc-scout",
+    "lines": [
+      "The way out is east. Everything is east. I checked. Twice.",
+      "I mapped every path in the Whisperwood. Twice. I lost count the first time.",
+      "Four hundred and six, four hundred and... oh, hello. One. Two.",
+      "I have mapped all of Belldragon. No dragon. I drew one on anyway. It looks nice."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "I climbed the tower and counted the steps. Nine hundred and... oh, hello. One. Two.",
+          "I mapped the whole tower. No dragon at the top either. I drew one anyway. It is waving.",
+          "Everything was east. Now everything is home. I checked. Twice."
+        ]
+      },
+      {
+        "when": { "flag": "guard:snapbloom-guard" },
+        "lines": [
+          "The Great Snapbloom shushed me while I was counting. Now it just hums. I lost count anyway.",
+          "The way out is east. Everything is east. Still checking.",
+          "Four hundred and... a hero! Hello! Everyone says you were very brave in the woods."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "child",
+    "name": "Little Juniper",
+    "sprite": "npc-child",
+    "lines": [
+      "Is it true the Neverbeast never brushes his teeth? Ever? Not even the front ones?",
+      "Why is he called Dark Lord Evil? ... Why? ... Why? Okay.",
+      "He wrote (very evil) after his name. In case we were not sure.",
+      "I am going to be a hero too. I already have the walk. Watch. See? Very heroic.",
+      "Everything here is named Bell or Dragon. My left boot is Bell. Guess the right one."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "He says he will wash on Tuesdays. Feet only. Why? ... Why? ... Why? Okay. Good enough.",
+          "I saw Dark Lord Evil! He is fluffy now! I did not laugh. Out loud.",
+          "When I grow up I will be a hero like you. I already have the walk AND the wave. Watch."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:gourdking" },
+        "lines": [
+          "A pumpkin was a king? Who made him king? ... Himself? ... Why? Okay.",
+          "My right boot is called Dragon. Did you guess? Everybody guesses.",
+          "I am practicing my hero walk. You go first. I will copy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "farmer",
+    "name": "Farmer Tobin",
+    "sprite": "npc-farmer",
+    "lines": [
+      "The turnips say you seem nice. The big one is not sure yet.",
+      "My field feeds half the village. The other half does not like turnips.",
+      "A note in my field: 'YOUR TURNIPS LOOK NICE. STOP IT.' Signed (still evil).",
+      "Shh. The big turnip is thinking. ...No. False alarm."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "The turnips held a parade for you. The big one led it. He says he has decided about you. He likes you.",
+          "A note in my field: 'YOUR TURNIPS ARE FINE. I SUPPOSE.' Signed (not very evil any more).",
+          "The turnips say thank you. All of them. At once. It is very loud, in a turnip way."
+        ]
+      },
+      {
+        "when": { "flag": "guard:mossblob-guard" },
+        "lines": [
+          "The Big Mossblob has gone back to the pond. The turnips waved. Well, they wobbled.",
+          "The turnips say you are officially a hero. The big one did not vote. Loudly.",
+          "My field feeds half the village. The other half is coming round to turnips."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bellkeeper",
+    "name": "Bellkeeper Sela",
+    "sprite": "npc-bellkeeper",
+    "lines": [
+      "Will the Road Bell ring again? Ding. Will it be quiet about it? Dong.",
+      "Ding means yes. Dong means no. Ding-dong means ask me after lunch.",
+      "A note on my bell: 'DO NOT RING. I AM NAPPING.' Signed (evil, but sleepy). Dong to that.",
+      "A Road Bell needs a good ring and a friend standing by. You look like a friend."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "Is the Great Bell ringing? Ding. Is it beautiful? Ding, ding. Will anyone stuff it again? DONG.",
+          "Dark Lord Evil rang the bell himself this morning. Badly. Ding. He is learning. Ding.",
+          "Every bell in Belldragon rings now. Even the little ones. Ding-dong means yes AND hooray."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:gourdking" },
+        "lines": [
+          "Is the tower road clear? Ding. Is the cave next? Ding. Is it scary? ...Dong. Just hiccups.",
+          "A new note on my bell: 'STOP RINGING. I AM STILL NAPPING.' Signed (evil, grumpy). Ding to that.",
+          "A Road Bell needs a good ring and a friend standing by. You were a very good friend."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pedlar",
+    "name": "Pedlar Fizz",
+    "sprite": "npc-pedlar",
+    "lines": [
+      "Look at all the grime you bonked off! Seven out of ten. Eight if you find me a clean sock.",
+      "I came to sell soap. Nobody here knows what soap is. Pia asked if it was cheese.",
+      "So now I sell potions. They fizz, like me. They taste of turnip. That part is not like me.",
+      "One day I will sell a bar of soap to Dark Lord Evil. A pedlar can dream."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "I SOLD A BAR OF SOAP! To Dark Lord Evil himself! He said 'fine' and walked off. Best day of my life.",
+          "Look at all that grime you bonked off. Ten out of ten. The scale only goes to ten. I checked.",
+          "Potions still fizz and still taste of turnip. Some things never change. Want one?"
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:gourdking" },
+        "lines": [
+          "A clean pumpkin king came in for crown polish. I offered him soap. He said 'one is already clean'.",
+          "Look at all the grime you bonked off! Nine out of ten. Ten if you find me a clean sock.",
+          "One day I will sell soap to Dark Lord Evil. It could happen any day now. I can feel it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "well",
+    "name": "The Old Well",
+    "sprite": "thing-well",
+    "lines": [
+      "...plop.",
+      "Hello down there? ...Oh, wait. I am the well. Hello UP there.",
+      "Hurt? Sit on a blanket out in the wild places, away from monsters. You feel better. A bucket told me.",
+      "People drop wishes in me. Nobody ever drops soap. I am just saying.",
+      "I have been a well for 300 years. I am very well, thank you for asking."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "...DING. Oh! The bell! I felt that right down in my bucket. I am a very happy well.",
+          "Hurt? Sit on a blanket out in the wild places, away from monsters. You feel better. A bucket told me.",
+          "Somebody dropped a bar of soap in me today. At last. I am a clean well now. Very well indeed."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "signpost",
+    "name": "Signpost",
+    "sprite": "thing-signpost",
+    "lines": [
+      "Potions: Fizz's shop, the house south-east, under the SHOP sign. Walk in. You are welcome.",
+      "East: adventure. West: more village. Down: my one foot.",
+      "I point the way. I do not GO the way. That would be silly.",
+      "Opinion: the meadow is too green. Second opinion: no, it is fine. Third opinion: lunch.",
+      "Everybody reads me and walks off. Not one thank you. ...Oh. You are welcome."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "East: the tower. It is fine now. West: home. Down: still my one foot.",
+          "Potions: Fizz's shop, the house south-east, under the SHOP sign. Walk in. You are welcome.",
+          "A hero read me and said thank you! I have waited my whole life for that. I may need a moment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "washing-line",
+    "name": "Washing Line",
+    "sprite": "thing-washing-line",
+    "lines": [
+      "I am a washing line. Nothing has hung on me in 300 years. I am very patient.",
+      "One day a clean sock will hang on me. Just one. I can dream.",
+      "Have you got anything to hang up? A sock? A hat? A small, damp otter?",
+      "Pegs! I have three pegs! Nobody here knows what pegs are for."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "A sock! A real clean sock is hanging on me! Dark Lord Evil pegged it up himself!",
+          "My three pegs are all busy now. A sock, a hat and a very small, very damp otter.",
+          "I am a washing line with washing on. This is what I was made for."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gerald",
+    "name": "Gerald",
+    "sprite": "thing-gerald",
+    "lines": [
+      "I am Gerald. I was not eaten. I simply left. A bun needs to see the world.",
+      "Please do not tell Pia you saw me. She will put me back on the shelf.",
+      "Hello again. Yes, it is Gerald. Buns get about. We are faster than we look.",
+      "Pedlar Fizz has a shop in Maplehollow now, south-east. Fizz once tried to sell me. I left.",
+      "Today I am a bun of mystery. Tomorrow, possibly a bun of adventure.",
+      "Somebody DID eat a bun. It was not me. I am still here. Mostly."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "I hear the bell rang. Good. Now I can go home. ...After one more adventure.",
+          "Tell Pia I will be back for the feast. As a guest. NOT as a snack.",
+          "I met Dark Lord Evil. He asked if I was a bun. I said I was a bun of mystery. He backed away slowly."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:gourdking" },
+        "lines": [
+          "I watched the pumpkin king get bonked clean. He waved at me. I waved back. Buns can wave.",
+          "Hello again. Yes, it is Gerald. Buns get about. We are faster than we look.",
+          "Pedlar Fizz has a shop in Maplehollow, south-east. Fizz once tried to sell me. I left."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stone",
+    "name": "Suspicious Stone",
+    "sprite": "thing-stone",
+    "lines": [
+      "I am a normal stone. Nothing to see here. Move along.",
+      "...You are still here. I am still a stone. Doing stone things. Very normal.",
+      "Press Jump while you move to hop sideways. Monsters miss. Not that a stone would know.",
+      "I did not see any Mossblobs. I was not looking. Stones do not look at things."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "The bell rang. I did not wobble. Stones do not wobble. ...Okay. A small wobble.",
+          "Press Jump while you move to hop sideways. Monsters miss. Not that a stone would know.",
+          "Normal stone. Normal day. Best day. Normal."
+        ]
+      },
+      {
+        "when": { "flag": "guard:mossblob-guard" },
+        "lines": [
+          "The big jelly went home to the pond. I did not see. Stones do not see. But it was lovely.",
+          "Press Jump while you move to hop sideways. Monsters miss. Not that a stone would know.",
+          "...I am still a normal stone. Very normal. I clapped a bit, though. On the inside."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "puddle",
+    "name": "Puddle",
+    "sprite": "thing-puddle",
+    "lines": [
+      "Splish. That is hello in Puddle.",
+      "When a monster winds up, hop sideways! It misses. I cannot hop. I am mostly flat.",
+      "Do not stand in me. Do not jump in me either. ...Okay. ONE jump.",
+      "I used to be a cloud. Then I let myself go."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "The bell rang and I rippled all over. Splish, splash, SPLOSH!",
+          "When a monster winds up, hop sideways! It misses. I cannot hop. I am mostly flat.",
+          "I used to be a cloud. I might go back up one day. Clean clouds are the best kind."
+        ]
+      },
+      {
+        "when": { "flag": "guard:snapbloom-guard" },
+        "lines": [
+          "The big flower stopped shushing. Now I can splash in peace. Splish!",
+          "When a monster winds up, hop sideways! It misses. I cannot hop. I am mostly flat.",
+          "Splish. That is hello in Puddle. Splosh means hooray."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "big-turnip",
+    "name": "The Big Turnip",
+    "sprite": "thing-turnip",
+    "lines": [
+      "...!",
+      "I have not decided about you yet. Keep doing hero things. I am watching.",
+      "The little turnips voted you a hero. I did not vote. Loudly.",
+      "You may call me Sir Turnip. You may not pull."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "Parade! I am leading it. Heroes may march behind. Not too close. I am very important.",
+          "I have decided about you. You are a hero. I am saying it once. Loudly.",
+          "You may call me Sir Turnip. You may now pull. Gently. ...No. That was a joke. Do not pull."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:gourdking" },
+        "lines": [
+          "I have decided about you. You are acceptable. That is the highest turnip praise there is.",
+          "The pumpkin is clean. I owe the little turnips an apology. I will think about it. Slowly.",
+          "You may call me Sir Turnip. You may still not pull."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scarecrow",
+    "name": "Scarecrow",
+    "sprite": "thing-scarecrow",
+    "lines": [
+      "I scare crows. The crows are not scared. We are friends now. It is nice.",
+      "Wobbly? Sit on a blanket or by a campfire, away from monsters. You feel better. I cannot. I am on a stick.",
+      "That smell? Even the crows hold their beaks.",
+      "My head is full of straw. Good straw, though. The best straw."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "The bell rang and every crow sang along. Badly. It was wonderful.",
+          "Wobbly? Sit on a blanket or by a campfire, away from monsters. You feel better. I cannot. I am on a stick.",
+          "That smell is gone. The crows have let go of their beaks at last."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:gourdking" },
+        "lines": [
+          "The pumpkin king is clean and the crows came back. They brought snacks.",
+          "Wobbly? Sit on a blanket or by a campfire, away from monsters. You feel better. I cannot. I am on a stick.",
+          "My head is full of straw. Happy straw, today."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "echo-rock",
+    "name": "Echo Rock",
+    "sprite": "thing-echo",
+    "lines": [
+      "Hello? ...hello ...hello ...lo.",
+      "Say something nice. ...nice ...nice. See? Twice as nice.",
+      "Hiccup! ...hiccup ...hiccup. That was not me. That was something deeper in.",
+      "Who is there? ...there ...there. Oh, it is you. ...you ...you."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "DING! ...ding ...ding. I can hear the bell from all the way in here!",
+          "Say something nice. ...nice ...nice. See? Twice as nice.",
+          "Hero! ...hero ...hero. That one is my favorite echo."
+        ]
+      },
+      {
+        "when": { "flag": "story:clean:deepmaw" },
+        "lines": [
+          "No more hiccups! ...hiccups ...hiccups. Oh. That is just me now.",
+          "The Deepmaw burped and said pardon. ...pardon ...pardon. Very polite.",
+          "Say something nice. ...nice ...nice. See? Twice as nice."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "laundry-basket",
+    "name": "Laundry Basket",
+    "sprite": "thing-basket",
+    "lines": [
+      "I am Dark Lord Evil's laundry basket. He has never once used me.",
+      "Empty. Always empty. His socks went in the bell instead. I am a bit hurt.",
+      "Sometimes I sit in the corner and pretend to be a hat. Nobody notices.",
+      "If you clean him up, tell him I am still here. Just in case."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "He used me! Dark Lord Evil put a sock in me! One sock! I am the happiest basket in Belldragon.",
+          "Tuesdays are my favorite now. Feet only, he says. The socks go in me. That is the deal.",
+          "I told him I was still here. He said 'I know.' Then he patted my lid. I may cry."
+        ]
+      },
+      {
+        "when": { "flag": "guard:peeper-guard" },
+        "lines": [
+          "He is just up the stairs. Tell him I am still here. Just in case.",
+          "Empty. Always empty. Maybe not for long?",
+          "Sometimes I pretend to be a hat. Today I am pretending to be brave."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drip",
+    "name": "Drip",
+    "sprite": "thing-drip",
+    "lines": [
+      "Drip. ...Drip. Sorry. I talk slowly. Hello took me a hundred years.",
+      "I am filling that pool one drop at a time. Nearly full. Give me four hundred years.",
+      "Every time the big one down there hiccups, I wobble. Please. Help a stalactite out.",
+      "Sit by the fire. I would join you, but I am stuck to the ceiling. Forever. It is fine."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:deepmaw" },
+        "lines": [
+          "No more hiccups. I have not wobbled all day. I may grow a whole inch this century.",
+          "The Deepmaw came by and said pardon. To ME. Nobody ever talks to the ceiling.",
+          "Drip. ...That means thank you. Everything I say means thank you today."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "window-meadow",
+    "name": "Landing Window",
+    "sprite": "thing-window",
+    "lines": [
+      "Look! All of Sunny Meadow. A sheep is waving at you. Wave back. Be polite.",
+      "From up here the meadow looks like a green blanket. The Mossblobs look like crumbs.",
+      "Somebody left a nose print on my glass. A big one. A green one. I know whose."
+    ]
+  },
+  {
+    "id": "window-fields",
+    "name": "Gallery Window",
+    "sprite": "thing-window",
+    "lines": [
+      "Tangle Fields, all the way to the pumpkins. The Gourd King is practicing his bow.",
+      "See the scarecrow? He is waving. The crows are waving. Everybody is waving. Wave!",
+      "On a clear day you can see the turnips grow. Today is not that day. Turnips are slow."
+    ]
+  },
+  {
+    "id": "window-village",
+    "name": "Top Window",
+    "sprite": "thing-window",
+    "lines": [
+      "There is Maplehollow! The Great Bell is right in the middle. It is full of his socks.",
+      "You can see the inn's chimney. Somebody is making toast. Well done toast. VERY well done.",
+      "I am the highest window in the land. I have never been washed. Not even once."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "There is Maplehollow! The Great Bell is shiny and swinging. You did that.",
+          "The whole village is dancing on the green. Even the Big Turnip. Slowly."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mums-card",
+    "name": "Mum's Card",
+    "sprite": "thing-card",
+    "lines": [
+      "'To my little Evil. Happy birthday! Love, Mum. P.S. USE IT.'",
+      "Thirty-one birthdays. Thirty-one bars of soap. Not one unwrapped. Not ONE.",
+      "A smaller card is tucked behind: 'P.P.S. Behind the ears too. I mean it.'"
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "A new card, in wobbly writing: 'Dear Mum. I used one. Feet only. Tuesday. Love, Evil.'",
+          "Thirty-one bars of soap. Thirty now. One is VERY small."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "laundry-chute",
+    "name": "Laundry Chute",
+    "sprite": "thing-chute",
+    "lines": [
+      "I am the laundry chute. Socks go in, socks slide down. He has never once used me.",
+      "Stand on my hatch and wait. Whee, all the way down to the tower door!",
+      "Somebody scratched an arrow on my hatch. Not him. He has never even looked at me."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "He used me! One sock, all the way down! I have waited my whole life for that sock.",
+          "Stand on my hatch and wait. Whee, all the way down to the tower door!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "innkeeper",
+    "name": "Dolly Bell",
+    "sprite": "npc-innkeeper",
+    "lines": [
+      "*ding* Welcome to the Bell and Dragon! I am the Bell. He is the Dragon. He is not a dragon.",
+      "*ding* The noticeboard says who needs help. Read it. *ding* Then help them.",
+      "*ding* Beds are by the wall. Naps are free. Snoring costs extra. (It does not.)",
+      "*ding* Little friends sleep in the basket by the fire. Swap any time you like.",
+      "*ding* So many notes about socks. All from the same smell. *ding* You know whose."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "*ding* The Great Bell rang and so did I. *ding* Every note on the board says THANK YOU now.",
+          "*ding* Dark Lord Evil has a room here on Tuesdays. Feet only. *ding* Do not ask.",
+          "*ding* Beds are by the wall. Naps are free. Heroes eat free forever. *ding* Gus agreed. Mostly."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cook",
+    "name": "Gus Dragon",
+    "sprite": "npc-cook",
+    "lines": [
+      "I am not a dragon. Dragon is my NAME.",
+      "The toast is not burnt. It is well done. VERY well done.",
+      "No, I will not breathe fire on your toast. I have a stove. Like a normal person.",
+      "My stew pot talks. Do not listen to it. It has never once been right about the soup."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "I made toast for the whole village. It was well done. VERY well done. They loved it.",
+          "Dark Lord Evil asked if I was a real dragon. I said no. He looked so sad I let him hold a spoon.",
+          "My stew pot says the bell is back. For once it is right. Do not tell it I said so."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stew-pot",
+    "name": "Gus's Stew Pot",
+    "sprite": "thing-stew-pot",
+    "lines": [
+      "Bloop. ...Bloop. That means hello in soup.",
+      "Gus says I am stew. I feel more like a soup. We do not talk about it.",
+      "Secret ingredient? Toast. It is always toast. Please do not tell Gus I told you."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "Bloop. I knew the bell would come back. Gus says I said it would be soup. Close enough.",
+          "Bloop bloop. That means hooray in soup.",
+          "Today's stew is a celebration stew. Secret ingredient? Still toast."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "odd-chair",
+    "name": "Odd Chair",
+    "sprite": "thing-odd-chair",
+    "lines": [
+      "I do not match the other chairs. I am the interesting one.",
+      "One of my legs is shorter. I call it my dancing leg. Wobble, wobble.",
+      "Sit on me? Lovely. Mind the wobble. The wobble is half the fun."
+    ]
+  },
+  {
+    "id": "soap",
+    "name": "Bar of Soap",
+    "sprite": "thing-soap",
+    "lines": [
+      "Buy me? ...No? That is fine. Nobody ever does. I am very clean about it.",
+      "Pia asked if I was cheese. Kip tried to map me. Nobody has ever washed with me.",
+      "One day someone will wash their hands. And I will be READY."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "My cousin was BOUGHT! By Dark Lord Evil! It has gone to a new home. I am so proud.",
+          "Somebody washed their hands! On purpose! I saw it! It was beautiful.",
+          "Pia still thinks I am cheese. I have stopped arguing. I am a very calm bar of soap."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nothing-jar",
+    "name": "Jar of Nothing",
+    "sprite": "thing-nothing-jar",
+    "lines": [
+      "I am a jar of nothing. Fizz says it is very rare. Nobody else has any.",
+      "Do not open me! The nothing might get out. ...It would look just like this.",
+      "I used to be a jar of pickles. Then lunch happened."
+    ]
+  },
+  {
+    "id": "tired-anvil",
+    "name": "Very Tired Anvil",
+    "sprite": "thing-tired-anvil",
+    "lines": [
+      "*tap* ...ow. *tap* ...ow. Orla, it is way past my bedtime.",
+      "Zzz... Oh! I was not asleep. I was being very, very still. Like a good anvil.",
+      "I have been tapped ten thousand times. Twice. Could somebody tap the bench for once?"
+    ]
+  },
+  {
+    "id": "quench-bucket",
+    "name": "Quench Bucket",
+    "sprite": "thing-quench-bucket",
+    "lines": [
+      "Tssss! ...Sorry. That is just how I say hello.",
+      "Hot things go in me. They come out cool. I am a very calm bucket.",
+      "Orla dipped a sock in me once. Even the steam held its nose."
+    ]
+  },
+  {
+    "id": "dust-bunny",
+    "name": "Dust Bunny",
+    "sprite": "thing-dust-bunny",
+    "lines": [
+      "Oh! A hero. I live under the wardrobe. Rent is free. I checked.",
+      "I am not a real bunny. I hop anyway. Mostly when someone sweeps.",
+      "Shh. The lump in the bed is sleeping. I do not know what it is either."
+    ]
+  },
+  {
+    "id": "evil-home",
+    "name": "Dark Lord Evil",
+    "sprite": "npc-evil-home",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "I am pegging out the socks from the bell. All 317. I have named every one. This is Captain Whiff.",
+      "Do NOT look at my towel. It is a very evil towel. Mint is the most evil colour there is.",
+      "Tuesday is bath day. Feet only. I have started doing my elbows too. Tell NOBODY.",
+      "Gus made me toast. It was a bit burnt. I said it was perfect. I am going soft.",
+      "I used to stuff socks in the bell. Now I hang them up. A villain can change. Slowly.",
+      "Fizz gave my bath ten out of ten. I pretended not to care. I wrote it on my wall.",
+      "Everyone waves at me now. I grumble back. A grumble is a kind of wave, really.",
+      "The Old Well and I have started a club. It is called Dark Places. We meet on Thursdays.",
+      "I am still a Dark Lord. A Dark Lord of laundry! Fold, roll, PEG! Fear my pegs!",
+      "Lavender. Who knew? Lavender all this time, under all that grime, and nobody said.",
+      "Socks still to peg: 290. Pegs: 3. I am going to need a much longer washing line.",
+      "If you find a lost sock anywhere, bring it here. Every sock deserves a washing line."
+    ]
+  },
+  {
+    "id": "evil-note",
+    "name": "Pinned Note",
+    "sprite": "thing-card",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "'GONE OUT. I am NOT at bath. I am NEVER at bath. Signed, Dark Lord Evil.'",
+      "'Moved to the village, by the washing line. Do NOT visit. ...Unless you bring toast.'",
+      "'P.S. If you see a lavender villain in a towel, that is NOT me. It is a different one.'"
+    ]
+  }
+]

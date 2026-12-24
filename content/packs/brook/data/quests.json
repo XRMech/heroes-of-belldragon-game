@@ -1,0 +1,17 @@
+[
+  {
+    "id": "brook-q-shells",
+    "title": "Shells for the Song",
+    "giverNpcId": "brook-fisher",
+    "askText": "The brook stopped singing! Grimy crabs sit on all the Singing Shells. Bonk three clean and bring me two shells?",
+    "thanksText": "Listen! La la glug, la la glug. That is the tune. The crabs are waving. Or pinching the air. Hard to tell.",
+    "requires": ["q-pledge"],
+    "objectives": [
+      { "kind": "reach", "areaId": "brook-bank" },
+      { "kind": "defeat", "monsterId": "brook-crab", "count": 3 },
+      { "kind": "collect", "materialId": "brook-shell", "count": 2 }
+    ],
+    "reward": { "points": 2, "materials": { "herb": 2 }, "coins": 4 },
+    "remindText": "Through the gap in the hedge, south of me. Three crabs, two shells. Mind your toes."
+  }
+]

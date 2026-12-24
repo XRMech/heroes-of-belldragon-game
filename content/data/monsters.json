@@ -1,0 +1,624 @@
+[
+  {
+    "id": "mossblob",
+    "name": "Mossblob",
+    "sprite": "mossblob",
+    "maxHealth": 30,
+    "attack": 6,
+    "defense": 0,
+    "speed": 45,
+    "behavior": "chase",
+    "attackSpec": {
+      "kind": "arc",
+      "damageMult": 1,
+      "range": 28,
+      "width": 120,
+      "windupMs": 600,
+      "recoverMs": 900,
+      "knockback": 16
+    },
+    "sightRange": 160,
+    "points": 1,
+    "drops": [
+      {
+        "materialId": "gel",
+        "chance": 1,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "description": "A pond jelly gone grimy. Slow and squelchy. Bounces off minty when clean."
+  },
+  {
+    "id": "grubling",
+    "name": "Grubling",
+    "sprite": "grubling",
+    "maxHealth": 40,
+    "attack": 6,
+    "defense": 0,
+    "speed": 35,
+    "behavior": "chase",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 24,
+      "width": 24,
+      "windupMs": 600,
+      "recoverMs": 900,
+      "knockback": 16
+    },
+    "sightRange": 120,
+    "points": 1,
+    "drops": [
+      {
+        "materialId": "silk",
+        "chance": 1,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "materialId": "fang",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "description": "A caterpillar under a coat of grime. Nibbles slowly. Thinks it is fierce."
+  },
+  {
+    "id": "buzzer",
+    "name": "Buzzer",
+    "sprite": "buzzer",
+    "maxHealth": 20,
+    "attack": 7,
+    "defense": 0,
+    "speed": 100,
+    "behavior": "shoot",
+    "attackSpec": {
+      "kind": "projectile",
+      "damageMult": 1,
+      "range": 200,
+      "width": 8,
+      "windupMs": 500,
+      "recoverMs": 800,
+      "knockback": 8,
+      "projectileSpeed": 240
+    },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [
+      {
+        "materialId": "stinger",
+        "chance": 1,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "description": "A honeybee in a very bad mood. Stings from far away. Step aside!"
+  },
+  {
+    "id": "duskwing",
+    "name": "Duskwing",
+    "sprite": "duskwing",
+    "maxHealth": 24,
+    "attack": 7,
+    "defense": 0,
+    "speed": 95,
+    "behavior": "chase",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 22,
+      "width": 20,
+      "windupMs": 400,
+      "recoverMs": 700,
+      "knockback": 8
+    },
+    "sightRange": 240,
+    "points": 1,
+    "drops": [
+      {
+        "materialId": "wing",
+        "chance": 1,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "materialId": "fang",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "materialId": "silk",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "description": "A fruit bat that screeches all night. Fast. Lovely manners once clean."
+  },
+  {
+    "id": "knotscale",
+    "name": "Knotscale",
+    "sprite": "knotscale",
+    "maxHealth": 45,
+    "attack": 9,
+    "defense": 1,
+    "speed": 80,
+    "behavior": "chase",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 30,
+      "width": 20,
+      "windupMs": 500,
+      "recoverMs": 800,
+      "knockback": 16
+    },
+    "sightRange": 200,
+    "points": 1,
+    "drops": [
+      {
+        "materialId": "fang",
+        "chance": 1,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "description": "A grass snake tied in a grimy knot. Lunges quickly. Step back."
+  },
+  {
+    "id": "snapbloom",
+    "name": "Snapbloom",
+    "sprite": "snapbloom",
+    "maxHealth": 60,
+    "attack": 10,
+    "defense": 1,
+    "speed": 0,
+    "behavior": "shoot",
+    "attackSpec": {
+      "kind": "projectile",
+      "damageMult": 1,
+      "range": 240,
+      "width": 10,
+      "windupMs": 600,
+      "recoverMs": 900,
+      "knockback": 16,
+      "projectileSpeed": 220
+    },
+    "sightRange": 260,
+    "points": 2,
+    "drops": [
+      {
+        "materialId": "petal",
+        "chance": 1,
+        "min": 1,
+        "max": 3
+      }
+    ],
+    "description": "A sunflower that spits seeds. It cannot walk. You can."
+  },
+  {
+    "id": "peeper",
+    "name": "Peeper",
+    "sprite": "peeper",
+    "maxHealth": 50,
+    "attack": 11,
+    "defense": 1,
+    "speed": 70,
+    "behavior": "shoot",
+    "attackSpec": {
+      "kind": "projectile",
+      "damageMult": 1,
+      "range": 260,
+      "width": 10,
+      "windupMs": 600,
+      "recoverMs": 800,
+      "knockback": 16,
+      "projectileSpeed": 260
+    },
+    "sightRange": 280,
+    "points": 2,
+    "drops": [
+      {
+        "materialId": "wisp",
+        "chance": 1,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "materialId": "crystal",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "description": "A dandelion puff that stares and shoots. It has never seen soap."
+  },
+  {
+    "id": "burrower",
+    "name": "Burrower",
+    "sprite": "burrower",
+    "maxHealth": 90,
+    "attack": 13,
+    "defense": 2,
+    "speed": 60,
+    "behavior": "charge",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1.2,
+      "range": 160,
+      "width": 32,
+      "windupMs": 700,
+      "recoverMs": 1000,
+      "knockback": 48
+    },
+    "sightRange": 220,
+    "points": 2,
+    "drops": [
+      {
+        "materialId": "silk",
+        "chance": 0.8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "materialId": "ore",
+        "chance": 0.3,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "description": "A mole that charges in a straight line. So do not stand in the line."
+  },
+  {
+    "id": "gourdking",
+    "name": "Gourd King",
+    "sprite": "gourdking",
+    "maxHealth": 1400,
+    "attack": 9,
+    "defense": 3,
+    "speed": 40,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "arc",
+      "damageMult": 1,
+      "range": 56,
+      "width": 140,
+      "windupMs": 700,
+      "recoverMs": 500,
+      "knockback": 48
+    },
+    "sightRange": 400,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 70,
+        "attack": {
+          "kind": "burst",
+          "damageMult": 1.2,
+          "range": 80,
+          "width": 80,
+          "windupMs": 800,
+          "recoverMs": 700,
+          "knockback": 64
+        },
+        "summon": {
+          "monsterId": "mossblob",
+          "count": 2
+        },
+        "text": "Guards! ...Blobs? Blobs will do!"
+      },
+      {
+        "atHealthPctBelow": 40,
+        "attack": {
+          "kind": "projectile",
+          "damageMult": 1,
+          "range": 300,
+          "width": 16,
+          "windupMs": 600,
+          "recoverMs": 600,
+          "knockback": 32,
+          "projectileSpeed": 260
+        },
+        "summon": {
+          "monsterId": "grubling",
+          "count": 2
+        },
+        "text": "Seeds of DOOM! Well. Seeds."
+      },
+      {
+        "atHealthPctBelow": 15,
+        "attack": {
+          "kind": "burst",
+          "damageMult": 1.5,
+          "range": 96,
+          "width": 96,
+          "windupMs": 900,
+          "recoverMs": 600,
+          "knockback": 80
+        },
+        "text": "This is going very badly for a king."
+      }
+    ],
+    "points": 10,
+    "drops": [
+      {
+        "materialId": "kingseed",
+        "chance": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "materialId": "petal",
+        "chance": 1,
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "description": "A prize pumpkin grown huge in the grime. Crowned himself. Nobody voted.",
+    "sightText": "KNEEL before the Gourd King! ...Please? Anybody?",
+    "cleanText": "Oh. I am a pumpkin. A CLEAN pumpkin. Carry on."
+  },
+  {
+    "id": "glimmer",
+    "name": "Glimmer",
+    "sprite": "glimmer",
+    "maxHealth": 70,
+    "attack": 14,
+    "defense": 2,
+    "speed": 85,
+    "behavior": "chase",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 26,
+      "width": 24,
+      "windupMs": 500,
+      "recoverMs": 700,
+      "knockback": 16
+    },
+    "sightRange": 260,
+    "points": 1,
+    "drops": [
+      {
+        "materialId": "wisp",
+        "chance": 1,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "materialId": "crystal",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "description": "A cave light in a grimy hood. Darts in to poke. Glows when it is clean."
+  },
+  {
+    "id": "deepmaw",
+    "name": "Deepmaw",
+    "sprite": "deepmaw",
+    "maxHealth": 1400,
+    "attack": 8,
+    "defense": 4,
+    "speed": 40,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1.2,
+      "range": 60,
+      "width": 48,
+      "windupMs": 800,
+      "recoverMs": 600,
+      "knockback": 64
+    },
+    "sightRange": 500,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 75,
+        "attack": {
+          "kind": "burst",
+          "damageMult": 1.3,
+          "range": 88,
+          "width": 88,
+          "windupMs": 800,
+          "recoverMs": 700,
+          "knockback": 64
+        },
+        "summon": {
+          "monsterId": "grubling",
+          "count": 2
+        },
+        "text": "*hic* Grubs! *hic* A little help!"
+      },
+      {
+        "atHealthPctBelow": 45,
+        "attack": {
+          "kind": "projectile",
+          "damageMult": 1.1,
+          "range": 320,
+          "width": 20,
+          "windupMs": 600,
+          "recoverMs": 600,
+          "knockback": 32,
+          "projectileSpeed": 240
+        },
+        "summon": {
+          "monsterId": "grubling",
+          "count": 2
+        },
+        "text": "*HIC* Sorry! That one was a rock!"
+      },
+      {
+        "atHealthPctBelow": 20,
+        "attack": {
+          "kind": "burst",
+          "damageMult": 1.3,
+          "range": 96,
+          "width": 96,
+          "windupMs": 1200,
+          "recoverMs": 600,
+          "knockback": 80
+        },
+        "text": "*hic* I think it is coming UP!"
+      }
+    ],
+    "points": 10,
+    "drops": [
+      {
+        "materialId": "bellheart",
+        "chance": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "materialId": "crystal",
+        "chance": 1,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "materialId": "kingseed",
+        "chance": 1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "description": "A giant worm that swallowed the Bell Heart. Now it hiccups chimes.",
+    "sightText": "*hic* DING. *hic* DING.",
+    "cleanText": "*BURP* ...ding. Oh, that is better. Pardon me."
+  },
+  {
+    "id": "neverbeast",
+    "name": "Dark Lord Evil",
+    "sprite": "neverbeast",
+    "goneWhen": { "questDone": "q-bell" },
+    "maxHealth": 1800,
+    "attack": 9,
+    "defense": 5,
+    "speed": 40,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "arc",
+      "damageMult": 1,
+      "range": 70,
+      "width": 160,
+      "windupMs": 700,
+      "recoverMs": 500,
+      "knockback": 64
+    },
+    "sightRange": 600,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 80,
+        "attack": {
+          "kind": "burst",
+          "damageMult": 1.2,
+          "range": 96,
+          "width": 96,
+          "windupMs": 800,
+          "recoverMs": 600,
+          "knockback": 64
+        },
+        "summon": {
+          "monsterId": "peeper",
+          "count": 2
+        },
+        "text": "Stinky STOMP! Smell my power!"
+      },
+      {
+        "atHealthPctBelow": 55,
+        "attack": {
+          "kind": "projectile",
+          "damageMult": 1.3,
+          "range": 400,
+          "width": 24,
+          "windupMs": 600,
+          "recoverMs": 500,
+          "knockback": 48,
+          "projectileSpeed": 340
+        },
+        "summon": {
+          "monsterId": "glimmer",
+          "count": 2
+        },
+        "text": "Sock attack! That one was Tuesday's!"
+      },
+      {
+        "atHealthPctBelow": 30,
+        "attack": {
+          "kind": "burst",
+          "damageMult": 1.5,
+          "range": 110,
+          "width": 110,
+          "windupMs": 800,
+          "recoverMs": 600,
+          "knockback": 80
+        },
+        "summon": {
+          "monsterId": "peeper",
+          "count": 3
+        },
+        "text": "Peepers! Stop staring and HELP!"
+      },
+      {
+        "atHealthPctBelow": 10,
+        "attack": {
+          "kind": "burst",
+          "damageMult": 1.8,
+          "range": 120,
+          "width": 120,
+          "windupMs": 900,
+          "recoverMs": 500,
+          "knockback": 96
+        },
+        "text": "I am NOT crying. It is foot steam."
+      }
+    ],
+    "points": 15,
+    "drops": [
+      {
+        "materialId": "kingseed",
+        "chance": 1,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "materialId": "crystal",
+        "chance": 1,
+        "min": 3,
+        "max": 5
+      }
+    ],
+    "description": "Dark Lord Evil (very evil). Has never washed his feet. They are enormous.",
+    "sightText": "A bath? NEVER! These feet are my life's work!",
+    "cleanText": "Wait. Is this... ME? I am LAVENDER?!"
+  },
+  {
+    "id": "straysock",
+    "name": "Stray Sock",
+    "sprite": "thing-sock",
+    "maxHealth": 14,
+    "attack": 0,
+    "defense": 0,
+    "speed": 30,
+    "behavior": "chase",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 16,
+      "width": 16,
+      "windupMs": 600,
+      "recoverMs": 900,
+      "knockback": 0
+    },
+    "sightRange": 0,
+    "points": 0,
+    "drops": [],
+    "description": "A sock that hopped out of the Great Bell. It only wanders. Bonk it clean!",
+    "sightText": "Hop. Hop. It was SO crowded in that bell.",
+    "cleanText": "I am CLEAN! Quick, somebody find me a washing line!"
+  }
+]

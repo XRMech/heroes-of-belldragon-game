@@ -1,0 +1,169 @@
+{
+  "brook-bank-sticker-s": {
+    "sheet": "art/stickers/brook-bank-s.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "brook-boot": {
+    "sheet": "art/things/brook-boot.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "brook-crab": {
+    "sheet": "art/monsters/brook-crab.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 4
+      },
+      "attack-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 4
+      },
+      "attack-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 4
+      },
+      "attack-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 4
+      },
+      "attack-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 6
+      }
+    }
+  },
+  "brook-fx-splash": {
+    "sheet": "art/fx/brook-fx-splash.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "burst": {
+        "row": 0,
+        "frames": 4,
+        "fps": 12
+      }
+    }
+  },
+  "companion-brook-otter": {
+    "sheet": "art/companions/brook-otter.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move": {
+        "row": 0,
+        "frames": 2,
+        "fps": 4
+      },
+      "cheer": {
+        "row": 1,
+        "frames": 2,
+        "fps": 6
+      }
+    }
+  },
+  "npc-brook-fisher": {
+    "sheet": "art/npcs/brook-fisher.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  }
+}

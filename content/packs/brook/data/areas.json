@@ -1,0 +1,30 @@
+[
+  {
+    "id": "brook-bank",
+    "name": "The Singing Brook",
+    "view": "topdown",
+    "mapFile": "maps/bank.json",
+    "music": "audio/music/brook.ogg",
+    "safe": false,
+    "mapPos": { "x": 0.26, "y": 0.8 },
+    "arriveText": "The brook should be singing. It is going glug instead.",
+    "hearts": {
+      "amount": 10,
+      "chancePct": 10,
+      "hurtChancePct": 35,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "brook-hut",
+    "name": "The Fisher's Hut",
+    "view": "topdown",
+    "mapFile": "maps/hut.json",
+    "music": "audio/music/brook.ogg",
+    "safe": true,
+    "inside": "brook-bank",
+    "green": { "x": 128, "y": 96, "w": 256, "h": 128 },
+    "arriveText": "One cot, one rug and a smell of old bait. Cosy!"
+  }
+]

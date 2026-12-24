@@ -1,0 +1,206 @@
+[
+  {
+    "path": "art/gathers/lanes-line.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/icons/lanes-sock.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/monsters/lanes-hamper.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/monsters/lanes-lintmoth.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/lanes-smudge.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/monsters/lanes-wriggler.png",
+    "source": "lpc-monsters"
+  },
+  {
+    "path": "art/npcs/lanes-bram.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/lanes-peg.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/lanes-tansy.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/stickers/lanes-cellar-s.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/stickers/lanes-court-s.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/stickers/lanes-hamper-c.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/stickers/lanes-roofs-s.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/stickers/lanes-row-s.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-awning-blue.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-awning-green.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-awning-red.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-baskets.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-bolt.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-bubbles.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-chalk-game.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-chalk-sun.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-chimney.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-duck.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-falls.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-giant-tub.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-mangle.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-mural-bath.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-mural-cow.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-mural-map.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-mural-socks.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-pigeon.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-pipes.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-puddle.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-scum.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-sock-spot-a.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-sock-spot-b.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-sock-stripe-a.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-sock-stripe-b.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-sock-wool-a.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-sock-wool-b.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-steam.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-tub.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-vane.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-washline-b.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-washline.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-window-box-b.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "art/things/lanes-window-box.png",
+    "source": "family-lanes"
+  },
+  {
+    "path": "audio/music/bath.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/cellar.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/lanes.ogg",
+    "source": "oga-music-jrpg"
+  }
+]

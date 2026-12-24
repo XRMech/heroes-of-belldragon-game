@@ -1,0 +1,10 @@
+[
+  { "id": "ding", "name": "Ding", "sound": "bonk-ding" },
+  { "id": "boing", "name": "Boing", "sound": "bonk-boing" },
+  { "id": "squeak", "name": "Squeak", "sound": "bonk-squeak" },
+  { "id": "quack", "name": "Quack", "sound": "bonk-quack" },
+  { "id": "honk", "name": "Honk", "sound": "bonk-honk" },
+  { "id": "pop", "name": "Pop", "sound": "bonk-pop" },
+  { "id": "splat", "name": "Splat", "sound": "bonk-splat" },
+  { "id": "clonk", "name": "Clonk", "sound": "bonk-clonk" }
+]

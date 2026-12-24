@@ -1,0 +1,1370 @@
+{
+  "lanes-awning-blue": {
+    "sheet": "art/things/lanes-awning-blue.png",
+    "frameW": 96,
+    "frameH": 72,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-awning-green": {
+    "sheet": "art/things/lanes-awning-green.png",
+    "frameW": 96,
+    "frameH": 72,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-awning-red": {
+    "sheet": "art/things/lanes-awning-red.png",
+    "frameW": 96,
+    "frameH": 72,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-baskets": {
+    "sheet": "art/things/lanes-baskets.png",
+    "frameW": 64,
+    "frameH": 56,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-bolt": {
+    "sheet": "art/things/lanes-bolt.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-bubbles": {
+    "sheet": "art/things/lanes-bubbles.png",
+    "frameW": 32,
+    "frameH": 48,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      }
+    }
+  },
+  "lanes-cellar-sticker-s": {
+    "sheet": "art/stickers/lanes-cellar-s.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-chalk-game": {
+    "sheet": "art/things/lanes-chalk-game.png",
+    "frameW": 64,
+    "frameH": 56,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-chalk-sun": {
+    "sheet": "art/things/lanes-chalk-sun.png",
+    "frameW": 64,
+    "frameH": 56,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-chimney": {
+    "sheet": "art/things/lanes-chimney.png",
+    "frameW": 32,
+    "frameH": 88,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      }
+    }
+  },
+  "lanes-court-sticker-s": {
+    "sheet": "art/stickers/lanes-court-s.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-duck": {
+    "sheet": "art/things/lanes-duck.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-falls": {
+    "sheet": "art/things/lanes-falls.png",
+    "frameW": 64,
+    "frameH": 128,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      }
+    }
+  },
+  "lanes-giant-tub": {
+    "sheet": "art/things/lanes-giant-tub.png",
+    "frameW": 96,
+    "frameH": 128,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      }
+    }
+  },
+  "lanes-hamper": {
+    "sheet": "art/monsters/lanes-hamper.png",
+    "frameW": 64,
+    "frameH": 64,
+    "scale": 2,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "lanes-hamper-sticker-c": {
+    "sheet": "art/stickers/lanes-hamper-c.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-line": {
+    "sheet": "art/gathers/lanes-line.png",
+    "frameW": 64,
+    "frameH": 40,
+    "anims": {
+      "ready": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "spent": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-lintmoth": {
+    "sheet": "art/monsters/lanes-lintmoth.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "lanes-mangle": {
+    "sheet": "art/things/lanes-mangle.png",
+    "frameW": 48,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-mural-bath": {
+    "sheet": "art/things/lanes-mural-bath.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    },
+    "bakedShadow": true
+  },
+  "lanes-mural-cow": {
+    "sheet": "art/things/lanes-mural-cow.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    },
+    "bakedShadow": true
+  },
+  "lanes-mural-map": {
+    "sheet": "art/things/lanes-mural-map.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    },
+    "bakedShadow": true
+  },
+  "lanes-mural-socks": {
+    "sheet": "art/things/lanes-mural-socks.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    },
+    "bakedShadow": true
+  },
+  "lanes-pigeon": {
+    "sheet": "art/things/lanes-pigeon.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      }
+    }
+  },
+  "lanes-pipes": {
+    "sheet": "art/things/lanes-pipes.png",
+    "frameW": 128,
+    "frameH": 64,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 3
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 3,
+        "fps": 3
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 3,
+        "fps": 3
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 3,
+        "fps": 3
+      }
+    }
+  },
+  "lanes-puddle": {
+    "sheet": "art/things/lanes-puddle.png",
+    "frameW": 64,
+    "frameH": 24,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      }
+    }
+  },
+  "lanes-roofs-sticker-s": {
+    "sheet": "art/stickers/lanes-roofs-s.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-row-sticker-s": {
+    "sheet": "art/stickers/lanes-row-s.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-scum": {
+    "sheet": "art/things/lanes-scum.png",
+    "frameW": 64,
+    "frameH": 24,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 3
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 3,
+        "fps": 3
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 3,
+        "fps": 3
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 3,
+        "fps": 3
+      }
+    }
+  },
+  "lanes-smudge": {
+    "sheet": "art/monsters/lanes-smudge.png",
+    "frameW": 64,
+    "frameH": 64,
+    "scale": 2,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "lanes-sock-spot-a": {
+    "sheet": "art/things/lanes-sock-spot-a.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-sock-spot-b": {
+    "sheet": "art/things/lanes-sock-spot-b.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-sock-stripe-a": {
+    "sheet": "art/things/lanes-sock-stripe-a.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-sock-stripe-b": {
+    "sheet": "art/things/lanes-sock-stripe-b.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-sock-wool-a": {
+    "sheet": "art/things/lanes-sock-wool-a.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-sock-wool-b": {
+    "sheet": "art/things/lanes-sock-wool-b.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-steam": {
+    "sheet": "art/things/lanes-steam.png",
+    "frameW": 32,
+    "frameH": 64,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 5
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 3,
+        "fps": 5
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 3,
+        "fps": 5
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 3,
+        "fps": 5
+      }
+    }
+  },
+  "lanes-tub": {
+    "sheet": "art/things/lanes-tub.png",
+    "frameW": 48,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 3,
+        "fps": 4
+      }
+    }
+  },
+  "lanes-vane": {
+    "sheet": "art/things/lanes-vane.png",
+    "frameW": 32,
+    "frameH": 80,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-washline": {
+    "sheet": "art/things/lanes-washline.png",
+    "frameW": 224,
+    "frameH": 96,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      }
+    }
+  },
+  "lanes-washline-b": {
+    "sheet": "art/things/lanes-washline-b.png",
+    "frameW": 224,
+    "frameH": 96,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      }
+    }
+  },
+  "lanes-window-box": {
+    "sheet": "art/things/lanes-window-box.png",
+    "frameW": 32,
+    "frameH": 64,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-window-box-b": {
+    "sheet": "art/things/lanes-window-box-b.png",
+    "frameW": 32,
+    "frameH": 64,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-wriggler": {
+    "sheet": "art/monsters/lanes-wriggler.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "npc-lanes-bram": {
+    "sheet": "art/npcs/lanes-bram.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "npc-lanes-peg": {
+    "sheet": "art/npcs/lanes-peg.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "npc-lanes-tansy": {
+    "sheet": "art/npcs/lanes-tansy.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  }
+}

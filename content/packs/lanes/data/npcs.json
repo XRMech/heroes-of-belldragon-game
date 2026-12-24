@@ -1,0 +1,533 @@
+[
+  {
+    "id": "lanes-peg",
+    "name": "Peg Wringer",
+    "sprite": "npc-lanes-peg",
+    "lines": [
+      "I run the washing on this row. Or I did, until the lint moved in and the socks moved out.",
+      "Every sock on Washday Row has run off. They hide on washing lines and argue with the wind.",
+      "Up the ladder is the Rooftops. Down the steps is the Suds Cellar. Both get you to Mangle Court.",
+      "That pile of washing to the east? Do not climb it. It is older than me, and grumpier."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "lanes-q-socks" },
+        "lines": [
+          "Three socks back on my line! I gave them a talking-to. They gave me one back.",
+          "The row smells of soap again, not fluff. You did that. Have a clean sock. Go on."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-bram",
+    "name": "Sudsworth Lather",
+    "sprite": "npc-lanes-bram",
+    "lines": [
+      "I make soap. Lavender, lemon, and one that smells of toast. Nobody buys the toast one.",
+      "Lint moths up here eat my soap flakes. Then they sneeze bubbles. It is very confusing.",
+      "Mind the gaps between the roofs. Use the planks. The planks are your friends.",
+      "My workshop is down in the cellar, on the east side. Bring a towel. It gets sudsy."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "lanes-q-lint" },
+        "lines": [
+          "No more moths in my soap flakes! I made you a new soap. It smells of toast. Sorry.",
+          "The roofs are quiet now. Just me, the pigeons and the chimneys, all puffing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-tansy",
+    "name": "Mo Crumple",
+    "sprite": "npc-lanes-tansy",
+    "lines": [
+      "I fold the washing in Mangle Court. Corners to corners. It is very calming. Usually.",
+      "The Grand Hamper has not been emptied in years. It is cross about it. Very cross.",
+      "There is a sleepy old bolt on a gate behind the baskets, up in the corner. It goes to the Row.",
+      "If you see Dark Lord Evil, tell him the bathhouse is open. He will not go. He never goes."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "Dark Lord Evil came to the bathhouse! Feet only. He made us all look away. We folded towels.",
+          "The Great Bell rang all the way over here. Every sheet on every line flapped hooray.",
+          "Corners to corners. Calm as anything. Come and fold with me any time, hero."
+        ]
+      },
+      {
+        "when": { "questDone": "lanes-q-hamper" },
+        "lines": [
+          "The Hamper is a picnic basket now. It asked me for a sandwich. I am folding it one.",
+          "Corners to corners. Calm again. Thank you, hero. Mind the puddles on the way out."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-sock-stripe-a",
+    "name": "Stripy Sock (left?)",
+    "sprite": "lanes-sock-stripe-a",
+    "lines": [
+      "I am a left sock. Definitely left. Ask anybody. Not my partner, though. My partner is wrong.",
+      "My partner blew away up to the Rooftops. Probably sulking. Stripes sulk.",
+      "Stripes go round, not up and down. I will not be taking questions."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "lanes-q-stripes" },
+        "lines": [
+          "We are both left. We have agreed to hop. Hop, hop. It is going very well.",
+          "My partner says sorry. I say sorry too. We are still both left."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-sock-stripe-b",
+    "name": "Stripy Sock (left!)",
+    "sprite": "lanes-sock-stripe-b",
+    "lines": [
+      "Me? I am a left sock. The one down on the Row thinks it is left. It is so wrong.",
+      "I came up here for the view. And to get away from that sock who thinks it is left.",
+      "The wind took me. I let it. I was going this way anyway."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "lanes-q-stripes" },
+        "lines": ["Two left socks make one very good hop. We are practicing for the sack race."]
+      }
+    ]
+  },
+  {
+    "id": "lanes-sock-spot-a",
+    "name": "Spotty Sock",
+    "sprite": "lanes-sock-spot-a",
+    "lines": [
+      "I am the right sock. The right one! The one that is right! Do you see?",
+      "I rolled down the drain. It was fun for one second, then it was just wet.",
+      "Spots are not dirt. They are SPOTS. They are meant to be there."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "lanes-q-spots" },
+        "lines": [
+          "We are both right. That makes two rights. Two rights make a... we are still working on it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-sock-spot-b",
+    "name": "Other Spotty Sock",
+    "sprite": "lanes-sock-spot-b",
+    "lines": [
+      "I am the right sock. If the one in the cellar says it is right, it is not right. I am.",
+      "I hid in a basket. The basket tried to eat me. I am not hiding in baskets now.",
+      "Do my spots look even to you? Be honest. No, do not be honest."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "lanes-q-spots" },
+        "lines": ["We counted our spots. Eleven each. We are a pair after all. Do not tell anyone."]
+      }
+    ]
+  },
+  {
+    "id": "lanes-sock-wool-a",
+    "name": "Woolly Sock",
+    "sprite": "lanes-sock-wool-a",
+    "lines": [
+      "Ah, the bathhouse. Warm, quiet, nobody arguing. I came here to get away from my partner.",
+      "I am a bit itchy. Wool is like that. It is called character.",
+      "That duck has not said a word in three days. Best friend I ever had."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "lanes-q-wool" },
+        "lines": ["My partner came to the bath too. We share the warm corner now. The duck allows it."]
+      }
+    ]
+  },
+  {
+    "id": "lanes-sock-wool-b",
+    "name": "Woolly Sock, Also",
+    "sprite": "lanes-sock-wool-b",
+    "lines": [
+      "My partner ran off to somewhere warm, they said. Somewhere with water going the wrong way.",
+      "I am the warm one. My partner is the itchy one. Write that down.",
+      "This is the end of the roof. I like ends. Nobody follows you to an end. Except you, apparently."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "lanes-q-wool" },
+        "lines": ["We made up. I am still the warm one. My partner is still itchy. It works somehow."]
+      }
+    ]
+  },
+  {
+    "id": "lanes-mural-map",
+    "name": "Painted Wall",
+    "sprite": "lanes-mural-map",
+    "lines": [
+      "A map! Two houses, a road, and a red cross up in the corner of Mangle Court. Something sleeps there.",
+      "Underneath, small writing: Wake the bolt and the back gate opens both ways. Signed, a helpful painter.",
+      "If a Smudge is sitting on this wall, bonk it. Then read me properly."
+    ]
+  },
+  {
+    "id": "lanes-mural-cow",
+    "name": "Painted Wall",
+    "sprite": "lanes-mural-cow",
+    "lines": [
+      "A cow in a pink skirt, standing on one hoof. The title says: The Moo-tcracker.",
+      "The painter has added a note: The cow did not pose for this. The cow was busy.",
+      "If a Smudge is sitting on this wall, bonk it. The cow deserves an audience."
+    ]
+  },
+  {
+    "id": "lanes-mural-bath",
+    "name": "Painted Wall",
+    "sprite": "lanes-mural-bath",
+    "lines": [
+      "Dark Lord Evil, in a bubble bath. Underneath: Painted from imagination. It has never happened.",
+      "Look at those big hairy feet. He has never washed between his toes. Not once. Not ever.",
+      "If a Smudge is sitting on this wall, bonk it. He would not want you to see this. Look anyway."
+    ]
+  },
+  {
+    "id": "lanes-mural-socks",
+    "name": "Painted Wall",
+    "sprite": "lanes-mural-socks",
+    "lines": [
+      "A family portrait: Grandpa Sock, Mom Sock, Little Sock and the Baby Sock. All odd. All happy.",
+      "The label says: Not one of us is a pair, and that is fine. We still go round the wash together.",
+      "If a Smudge is sitting on this wall, bonk it. The socks are all smiling. You should see."
+    ]
+  },
+  {
+    "id": "lanes-falls",
+    "name": "Backwards Waterfall",
+    "sprite": "lanes-falls",
+    "lines": [
+      "Glug. I am a waterfall that goes UP. Glug. At least I did, before the wrigglers sat in my plughole.",
+      "Up is the best way. Everybody falls down. Any old water can fall down.",
+      "Unstop my plughole and jump in my pool. I will take you somewhere warm. Upstairs, obviously."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "lanes-q-falls" },
+        "lines": [
+          "Up! Up! Everybody up! Hop in my pool and up you go. Glug!",
+          "Water falling down is so ordinary. Thank you for letting me be strange again."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-bolt",
+    "name": "Sleepy Bolt",
+    "sprite": "lanes-bolt",
+    "lines": [
+      "Zzz... Mm? A bolt cannot be woken twice. I am awake now. The back gate is open, both ways.",
+      "I hold the back gate shut between Mangle Court and Washday Row. Holding is tiring. Zzz.",
+      "Shortcuts are just paths that have had a nap. Like me."
+    ]
+  },
+  {
+    "id": "lanes-duck",
+    "name": "Bath Duck",
+    "sprite": "lanes-duck",
+    "lines": [
+      "...",
+      "The duck looks at you. You feel it knows a lot about bubbles.",
+      "Squeak."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "The duck has a tiny towel round its neck. It heard the bell. It approves.",
+          "Squeak squeak. The duck is in a very good mood.",
+          "The duck looks at you, then at the bath, then back at you. It is an invitation."
+        ]
+      },
+      {
+        "when": { "flag": "guard:lanes-hamper" },
+        "lines": [
+          "The duck heard about the Hamper. It gives you one slow, proud nod.",
+          "Squeak. That was a cheer, probably.",
+          "The duck looks at you. You feel it would like a picnic now."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-sign-ways",
+    "name": "Signpost",
+    "sprite": "thing-signpost",
+    "lines": [
+      "Up the ladder: the Rooftops. Down the steps: the Suds Cellar. Both go to Mangle Court.",
+      "West: the woods. Back the way you came, unless you are walking backwards.",
+      "I would show you the way myself, but I am a post. Posts stay put."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "guard:lanes-hamper" },
+        "lines": [
+          "Up the ladder: the Rooftops. Down the steps: the Suds Cellar. Mangle Court: picnic in progress.",
+          "West: the woods. Back the way you came. Come back soon. Bring a sock.",
+          "Somebody painted a little hamper on me with a smiley face. I am keeping it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-sign-pile",
+    "name": "Signpost",
+    "sprite": "thing-signpost",
+    "lines": [
+      "The Great Washing Pile. Do not climb. Do not poke. Do not ask what is at the bottom.",
+      "This pile has its own weather. Today: cloudy with a chance of pants.",
+      "Somebody once found a matching pair of socks in here. Nobody believed them."
+    ]
+  },
+  {
+    "id": "lanes-sign-soap",
+    "name": "Signpost",
+    "sprite": "thing-signpost",
+    "lines": [
+      "Sudsworth's Soap Works, this way. Lavender, lemon, and toast. Mostly lavender and lemon.",
+      "Mind the wrigglers. They love soap more than anyone. And they never share.",
+      "Steps up to Mangle Court: east. Steps up to Washday Row: west. Steps up to the sky: no."
+    ]
+  },
+  {
+    "id": "lanes-sign-woods",
+    "name": "Signpost",
+    "sprite": "thing-signpost",
+    "lines": [
+      "North: the Laundry Lanes. Lost socks, washing lines, and a waterfall that runs uphill.",
+      "Pack a clean sock. Then pack another one. You will see why.",
+      "I point at the Lanes all day. I have never been. Nobody ever invites a signpost."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "story:clean:neverbeast" },
+        "lines": [
+          "North: the Laundry Lanes. Somebody sent me a postcard from there. It had a sock on it.",
+          "Pack a clean sock. Everyone has clean socks now. Pack one anyway. For luck.",
+          "I point at the Lanes all day. One day they will invite a signpost. I can wait."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-washline",
+    "name": "Washing Line",
+    "sprite": "lanes-washline",
+    "lines": [
+      "Shirts, socks, a towel, and one pair of long red woollies. The woollies wave at you.",
+      "Count the socks. Seven. Count again. Six. One just went for a walk."
+    ]
+  },
+  {
+    "id": "lanes-washline-b",
+    "name": "Washing Line",
+    "sprite": "lanes-washline-b",
+    "lines": [
+      "Blue pants, a yellow shirt, and long white woollies with a flap at the back. Nobody looks at the flap.",
+      "Drip, drip, drip. The washing is nearly dry. It has been nearly dry since last week."
+    ]
+  },
+  {
+    "id": "lanes-tub",
+    "name": "Washtub",
+    "sprite": "lanes-tub",
+    "lines": [
+      "A tub of warm suds. You pop a bubble. It says pip in a very small voice.",
+      "Somebody left a sock soaking. It looks very relaxed."
+    ]
+  },
+  {
+    "id": "lanes-giant-tub",
+    "name": "The Giant Tub",
+    "sprite": "lanes-giant-tub",
+    "lines": [
+      "The square's fountain is a washtub the size of a pond, spraying suds into the air.",
+      "Make a wish and throw in a sock. The tub keeps the sock. The wish is up to you.",
+      "A sign on the side says: NO SWIMMING. A smaller sign under it says: OK, A LITTLE SWIMMING."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "guard:lanes-hamper" },
+        "lines": [
+          "The Giant Tub sprays a big arch of suds over the square. It is showing off, and it has earned it.",
+          "Make a wish and throw in a sock. Somebody wished for a picnic. It came true.",
+          "A new sign on the side says: WELL DONE. A smaller sign under it says: VERY WELL DONE."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-mangle",
+    "name": "Mangle",
+    "sprite": "lanes-mangle",
+    "lines": [
+      "Two rollers squeeze the water out of the washing. A shirt comes out flat as a pancake.",
+      "The flat shirt looks pleased. It always wanted to be a placemat."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "guard:lanes-hamper" },
+        "lines": [
+          "The rollers turn by themselves, slow and happy. A napkin comes out, ready for the picnic.",
+          "Squeeze, squeeze. Everything in Mangle Court is getting very tidy.",
+          "The flat shirt is a placemat now. It is under the Hamper's sandwich. Living the dream."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanes-baskets",
+    "name": "Baskets",
+    "sprite": "lanes-baskets",
+    "lines": [
+      "A heap of baskets, every one full to the top. One of them is humming to itself.",
+      "You lift a lid. A sock waves. You put the lid back. Some things are best left."
+    ]
+  },
+  {
+    "id": "lanes-steam",
+    "name": "Steam Vent",
+    "sprite": "lanes-steam",
+    "lines": [
+      "Warm, soapy steam puffs up out of the drain. Your hair goes all fluffy.",
+      "Down below, somebody is boiling the washing. It smells like clean soup."
+    ]
+  },
+  {
+    "id": "lanes-chalk-sun",
+    "name": "Chalk Drawing",
+    "sprite": "lanes-chalk-sun",
+    "lines": [
+      "A chalk sun in a sock hat, pointing at a stick hero with a sponge. The hero looks like you.",
+      "Underneath, in wobbly letters: THE HERO WILL SCRUB US ALL. Oh dear. Or oh good?"
+    ]
+  },
+  {
+    "id": "lanes-chalk-game",
+    "name": "Chalk Game",
+    "sprite": "lanes-chalk-game",
+    "lines": [
+      "Noughts and crosses, played with socks and bubbles. The socks won.",
+      "The socks will not stop saying they won. The bubbles have popped off home."
+    ]
+  },
+  {
+    "id": "lanes-awning-red",
+    "name": "Awning",
+    "sprite": "lanes-awning-red",
+    "lines": [
+      "A striped awning over the door. Drips fall off its edge: plip, plip, plip.",
+      "Painted on the door: PRESSING AND FOLDING. KNOCK TWICE. FOLD ONCE."
+    ]
+  },
+  {
+    "id": "lanes-awning-blue",
+    "name": "Awning",
+    "sprite": "lanes-awning-blue",
+    "lines": [
+      "A blue and yellow awning. Under it, a note: Back soon. Gone to find my other sock.",
+      "The note is very old. The search goes on."
+    ]
+  },
+  {
+    "id": "lanes-awning-green",
+    "name": "Awning",
+    "sprite": "lanes-awning-green",
+    "lines": [
+      "A green awning. The door says: SOAP, SUDS AND BUBBLES. ALSO MORE SOAP.",
+      "Through the window you see soap. Soap on shelves. Soap in jars. A cat made of soap."
+    ]
+  },
+  {
+    "id": "lanes-window-box",
+    "name": "Window Box",
+    "sprite": "lanes-window-box",
+    "lines": [
+      "Flowers in a box under the window. They smell of soap. Everything here smells of soap."
+    ]
+  },
+  {
+    "id": "lanes-window-box-b",
+    "name": "Window Box",
+    "sprite": "lanes-window-box-b",
+    "lines": [
+      "Somebody planted a sock in this window box. It has not grown. They water it every day."
+    ]
+  },
+  {
+    "id": "lanes-chimney",
+    "name": "Chimney",
+    "sprite": "lanes-chimney",
+    "lines": [
+      "Warm bricks and a puff of smoke. Somebody below is boiling the washing.",
+      "You shout hello down the chimney. Hello comes back, a bit soapy."
+    ]
+  },
+  {
+    "id": "lanes-vane",
+    "name": "Weathervane",
+    "sprite": "lanes-vane",
+    "lines": [
+      "The weathervane is a sock on a pole. It says the wind is blowing from the laundry.",
+      "It always says the wind is blowing from the laundry. It has never been wrong."
+    ]
+  },
+  {
+    "id": "lanes-pigeon",
+    "name": "Pigeon",
+    "sprite": "lanes-pigeon",
+    "lines": [
+      "Coo. The pigeon looks at you, then at your socks. It has opinions about your socks.",
+      "Coo coo. It is keeping a lost sock warm. It thinks the sock is an egg. Nobody tells it."
+    ]
+  },
+  {
+    "id": "lanes-pipes",
+    "name": "Pipes",
+    "sprite": "lanes-pipes",
+    "lines": [
+      "Copper pipes, a big red wheel, and a drip. Drip. Drip. Drip.",
+      "You do not turn the red wheel. Good choice. Nobody knows what it does. Not even the wheel."
+    ]
+  },
+  {
+    "id": "lanes-bubbles",
+    "name": "Bubbles",
+    "sprite": "lanes-bubbles",
+    "lines": [
+      "Bubbles drift up out of a crack in the floor. One goes up your nose. Achoo!"
+    ]
+  },
+  {
+    "id": "lanes-puddle",
+    "name": "Puddle",
+    "sprite": "lanes-puddle",
+    "lines": [
+      "Splash! Now your boots are wet. They were going to be anyway. This is the Laundry Lanes."
+    ]
+  },
+  {
+    "id": "lanes-scum",
+    "name": "Soap Scum",
+    "sprite": "lanes-scum",
+    "lines": [
+      "A patch of foam on the cobbles. Slippery! You do a little skate without meaning to."
+    ]
+  }
+]

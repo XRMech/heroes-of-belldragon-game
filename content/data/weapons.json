@@ -1,0 +1,51 @@
+[
+  {
+    "id": "sword",
+    "name": "Short Sword",
+    "style": "melee",
+    "startFormId": "sword-f0",
+    "basicAttack": { "kind": "arc", "damageMult": 1.0, "range": 48, "width": 120, "windupMs": 100, "recoverMs": 200, "knockback": 24 }
+  },
+  {
+    "id": "spear",
+    "name": "Spear",
+    "style": "melee",
+    "startFormId": "spear-f0",
+    "basicAttack": { "kind": "thrust", "damageMult": 1.2, "range": 72, "width": 20, "windupMs": 133, "recoverMs": 266, "knockback": 28 }
+  },
+  {
+    "id": "bow",
+    "name": "Bow",
+    "style": "ranged",
+    "startFormId": "bow-f0",
+    "basicAttack": { "kind": "projectile", "damageMult": 0.9, "range": 320, "width": 24, "windupMs": 200, "recoverMs": 200, "knockback": 8, "projectileSpeed": 420 }
+  },
+  {
+    "id": "shield",
+    "name": "Shield",
+    "style": "guard",
+    "startFormId": "shield-f0",
+    "basicAttack": { "kind": "thrust", "damageMult": 0.9, "range": 36, "width": 28, "windupMs": 100, "recoverMs": 233, "knockback": 48 }
+  },
+  {
+    "id": "katana",
+    "name": "Katana",
+    "style": "melee",
+    "startFormId": "katana-f0",
+    "basicAttack": { "kind": "arc", "damageMult": 0.9, "range": 48, "width": 130, "windupMs": 66, "recoverMs": 200, "knockback": 16 }
+  },
+  {
+    "id": "sai",
+    "name": "Twin Sai",
+    "style": "melee",
+    "startFormId": "sai-f0",
+    "basicAttack": { "kind": "thrust", "damageMult": 0.7, "range": 34, "width": 18, "windupMs": 33, "recoverMs": 133, "knockback": 8 }
+  },
+  {
+    "id": "chain",
+    "name": "Chain Blade",
+    "style": "melee",
+    "startFormId": "chain-f0",
+    "basicAttack": { "kind": "arc", "damageMult": 1.1, "range": 84, "width": 150, "windupMs": 166, "recoverMs": 266, "knockback": 24 }
+  }
+]

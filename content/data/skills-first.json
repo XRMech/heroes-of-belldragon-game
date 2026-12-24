@@ -1,0 +1,480 @@
+[
+  {
+    "id": "whirl-cut",
+    "name": "Whirl Cut",
+    "description": "A quick spin that hits every monster right beside you.",
+    "icon": "art/icons/skill-whirl-cut.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "burst",
+      "damageMult": 1.4,
+      "range": 56,
+      "width": 56,
+      "windupMs": 150,
+      "recoverMs": 350,
+      "knockback": 60
+    }
+  },
+  {
+    "id": "ember-slash",
+    "name": "Ember Slash",
+    "description": "A hot, sweeping cut. Hits every monster in front of you.",
+    "icon": "art/icons/skill-ember-slash.png",
+    "cooldownMs": 6000,
+    "effect": {
+      "kind": "arc",
+      "damageMult": 1.8,
+      "range": 60,
+      "width": 100,
+      "windupMs": 200,
+      "recoverMs": 300,
+      "knockback": 50
+    }
+  },
+  {
+    "id": "gale-wave",
+    "name": "Gale Wave",
+    "description": "Throws a wide gust a short way ahead. Easy to land.",
+    "icon": "art/icons/skill-gale-wave.png",
+    "cooldownMs": 6000,
+    "effect": {
+      "kind": "projectile",
+      "damageMult": 1.2,
+      "range": 240,
+      "width": 24,
+      "windupMs": 200,
+      "recoverMs": 300,
+      "knockback": 40,
+      "projectileSpeed": 360
+    }
+  },
+  {
+    "id": "hold-fast",
+    "name": "Hold Fast",
+    "description": "Stand firm for a moment: hits hurt far less. Ready again soon.",
+    "icon": "art/icons/skill-hold-fast.png",
+    "cooldownMs": 6000,
+    "effect": {
+      "kind": "guard",
+      "durationMs": 1500,
+      "reductionPct": 70
+    }
+  },
+  {
+    "id": "lunge",
+    "name": "Lunge",
+    "description": "A short, quick dash the way you face. Good for getting out of the way.",
+    "icon": "art/icons/skill-lunge.png",
+    "cooldownMs": 4000,
+    "effect": {
+      "kind": "dash",
+      "distance": 96
+    }
+  },
+  {
+    "id": "heavy-cleave",
+    "name": "Heavy Cleave",
+    "description": "A slow, heavy cut. Hits hard up close and knocks monsters back.",
+    "icon": "art/icons/skill-heavy-cleave.png",
+    "cooldownMs": 8000,
+    "effect": {
+      "kind": "arc",
+      "damageMult": 2.2,
+      "range": 52,
+      "width": 120,
+      "windupMs": 350,
+      "recoverMs": 400,
+      "knockback": 100
+    }
+  },
+  {
+    "id": "rallying-shout",
+    "name": "Rallying Shout",
+    "description": "A cheer! You and friends close by get a little health back.",
+    "icon": "art/icons/skill-rallying-shout.png",
+    "cooldownMs": 15000,
+    "effect": {
+      "kind": "heal",
+      "amount": 20,
+      "radius": 96
+    }
+  },
+  {
+    "id": "dawn-burst",
+    "name": "Dawn Burst",
+    "description": "A big, slow burst of light all around you. Hits very hard and flings monsters away.",
+    "icon": "art/icons/skill-dawn-burst.png",
+    "cooldownMs": 12000,
+    "effect": {
+      "kind": "burst",
+      "damageMult": 3,
+      "range": 96,
+      "width": 96,
+      "windupMs": 400,
+      "recoverMs": 500,
+      "knockback": 120
+    }
+  },
+  {
+    "id": "long-thrust",
+    "name": "Long Thrust",
+    "description": "A long, hard poke that hits everything in a line.",
+    "icon": "art/icons/skill-long-thrust.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "thrust",
+      "damageMult": 1.8,
+      "range": 110,
+      "width": 22,
+      "windupMs": 250,
+      "recoverMs": 350,
+      "knockback": 80
+    }
+  },
+  {
+    "id": "vault",
+    "name": "Vault",
+    "description": "Vault on your spear: a longer dash the way you face.",
+    "icon": "art/icons/skill-vault.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "dash",
+      "distance": 110
+    }
+  },
+  {
+    "id": "thorn-jab",
+    "name": "Thorn Jab",
+    "description": "A fast, sharp jab. Hits hard, but does not reach as far as Long Thrust.",
+    "icon": "art/icons/skill-thorn-jab.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "thrust",
+      "damageMult": 2,
+      "range": 90,
+      "width": 20,
+      "windupMs": 150,
+      "recoverMs": 300,
+      "knockback": 40
+    }
+  },
+  {
+    "id": "wide-sweep",
+    "name": "Wide Sweep",
+    "description": "A very wide, gentle sweep. Pushes a whole crowd back.",
+    "icon": "art/icons/skill-wide-sweep.png",
+    "cooldownMs": 7000,
+    "effect": {
+      "kind": "arc",
+      "damageMult": 1.4,
+      "range": 80,
+      "width": 140,
+      "windupMs": 250,
+      "recoverMs": 400,
+      "knockback": 90
+    }
+  },
+  {
+    "id": "prickly-point",
+    "name": "Prickly Point",
+    "description": "Point at the monsters ahead: for 4 seconds they hit softer.",
+    "icon": "art/icons/skill-prickly-point.png",
+    "cooldownMs": 10000,
+    "effect": {
+      "kind": "weaken",
+      "range": 110,
+      "arcDeg": 60,
+      "pct": 30,
+      "durationMs": 4000
+    }
+  },
+  {
+    "id": "spear-throw",
+    "name": "Spear Throw",
+    "description": "Throw your spear straight ahead. Flies far and hits well.",
+    "icon": "art/icons/skill-spear-throw.png",
+    "cooldownMs": 4000,
+    "effect": {
+      "kind": "projectile",
+      "damageMult": 1.6,
+      "range": 300,
+      "width": 14,
+      "windupMs": 250,
+      "recoverMs": 300,
+      "knockback": 50,
+      "projectileSpeed": 480
+    }
+  },
+  {
+    "id": "pin",
+    "name": "Pin",
+    "description": "Pins the nearest monster in place for a moment. Works from a few steps away.",
+    "icon": "art/icons/skill-pin.png",
+    "cooldownMs": 9000,
+    "effect": {
+      "kind": "stun",
+      "radius": 120,
+      "durationMs": 1500,
+      "nearestOnly": true,
+      "damageMult": 1
+    }
+  },
+  {
+    "id": "daybreak",
+    "name": "Daybreak",
+    "description": "A huge, slow thrust of light. Hits very hard in a long line and knocks monsters back.",
+    "icon": "art/icons/skill-daybreak.png",
+    "cooldownMs": 12000,
+    "effect": {
+      "kind": "thrust",
+      "damageMult": 3,
+      "range": 160,
+      "width": 40,
+      "windupMs": 400,
+      "recoverMs": 500,
+      "knockback": 110
+    }
+  },
+  {
+    "id": "power-shot",
+    "name": "Power Shot",
+    "description": "One strong arrow that flies far and hits hard.",
+    "icon": "art/icons/skill-power-shot.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "projectile",
+      "damageMult": 2,
+      "range": 400,
+      "width": 10,
+      "windupMs": 400,
+      "recoverMs": 300,
+      "knockback": 60,
+      "projectileSpeed": 520
+    }
+  },
+  {
+    "id": "quick-step",
+    "name": "Quick Step",
+    "description": "A quick little dash the way you face. Use it to make room for a shot.",
+    "icon": "art/icons/skill-quick-step.png",
+    "cooldownMs": 4000,
+    "effect": {
+      "kind": "dash",
+      "distance": 96
+    }
+  },
+  {
+    "id": "arrow-ring",
+    "name": "Arrow Ring",
+    "description": "Arrows all around you. A light hit on every monster close by.",
+    "icon": "art/icons/skill-arrow-ring.png",
+    "cooldownMs": 8000,
+    "effect": {
+      "kind": "burst",
+      "damageMult": 1.3,
+      "range": 80,
+      "width": 80,
+      "windupMs": 200,
+      "recoverMs": 300,
+      "knockback": 70
+    }
+  },
+  {
+    "id": "burr-shot",
+    "name": "Burr Shot",
+    "description": "A prickly arrow. Monsters far ahead in a narrow line hit softer for 4 seconds.",
+    "icon": "art/icons/skill-burr-shot.png",
+    "cooldownMs": 8000,
+    "effect": {
+      "kind": "weaken",
+      "range": 260,
+      "arcDeg": 30,
+      "pct": 30,
+      "durationMs": 4000
+    }
+  },
+  {
+    "id": "startle-shot",
+    "name": "Startle Shot",
+    "description": "A loud arrow. A tiny hit, but it shoves the monster a long way back.",
+    "icon": "art/icons/skill-startle-shot.png",
+    "cooldownMs": 6000,
+    "effect": {
+      "kind": "projectile",
+      "damageMult": 0.6,
+      "range": 300,
+      "width": 12,
+      "windupMs": 150,
+      "recoverMs": 250,
+      "knockback": 120,
+      "projectileSpeed": 520
+    }
+  },
+  {
+    "id": "long-shot",
+    "name": "Long Shot",
+    "description": "An arrow that flies right across the screen. Slow to draw.",
+    "icon": "art/icons/skill-long-shot.png",
+    "cooldownMs": 6000,
+    "effect": {
+      "kind": "projectile",
+      "damageMult": 1.8,
+      "range": 500,
+      "width": 10,
+      "windupMs": 350,
+      "recoverMs": 300,
+      "knockback": 40,
+      "projectileSpeed": 600
+    }
+  },
+  {
+    "id": "sky-volley",
+    "name": "Sky Volley",
+    "description": "Arrows rain all around you, wider than Arrow Ring, and knock monsters back.",
+    "icon": "art/icons/skill-sky-volley.png",
+    "cooldownMs": 9000,
+    "effect": {
+      "kind": "burst",
+      "damageMult": 1.6,
+      "range": 110,
+      "width": 110,
+      "windupMs": 300,
+      "recoverMs": 400,
+      "knockback": 80
+    }
+  },
+  {
+    "id": "tangle-shot",
+    "name": "Tangle Shot",
+    "description": "Tangles the nearest monster from far away. It stops for a moment. A tiny hit.",
+    "icon": "art/icons/skill-tangle-shot.png",
+    "cooldownMs": 8000,
+    "effect": {
+      "kind": "stun",
+      "radius": 200,
+      "durationMs": 1500,
+      "nearestOnly": true,
+      "damageMult": 0.5
+    }
+  },
+  {
+    "id": "starfall",
+    "name": "Starfall",
+    "description": "One huge, bright arrow. Flies very far and hits very hard. Slow to be ready again.",
+    "icon": "art/icons/skill-starfall.png",
+    "cooldownMs": 12000,
+    "effect": {
+      "kind": "projectile",
+      "damageMult": 3,
+      "range": 500,
+      "width": 28,
+      "windupMs": 400,
+      "recoverMs": 400,
+      "knockback": 90,
+      "projectileSpeed": 700
+    }
+  },
+  {
+    "id": "brace",
+    "name": "Brace",
+    "description": "Hold your shield up: hits hurt far less for 2 seconds.",
+    "icon": "art/icons/skill-brace.png",
+    "cooldownMs": 6000,
+    "effect": {
+      "kind": "guard",
+      "durationMs": 2000,
+      "reductionPct": 70
+    }
+  },
+  {
+    "id": "shield-rush",
+    "name": "Shield Rush",
+    "description": "Rush forward behind your shield: a longer dash the way you face.",
+    "icon": "art/icons/skill-shield-rush.png",
+    "cooldownMs": 5000,
+    "effect": {
+      "kind": "dash",
+      "distance": 110
+    }
+  },
+  {
+    "id": "rally",
+    "name": "Rally",
+    "description": "You and friends close by get a good bit of health back.",
+    "icon": "art/icons/skill-rally.png",
+    "cooldownMs": 15000,
+    "effect": {
+      "kind": "heal",
+      "amount": 30,
+      "radius": 96
+    }
+  },
+  {
+    "id": "shove",
+    "name": "Shove",
+    "description": "A shield shove. A light hit up close that sends monsters flying back.",
+    "icon": "art/icons/skill-shove.png",
+    "cooldownMs": 4000,
+    "effect": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 44,
+      "width": 60,
+      "windupMs": 120,
+      "recoverMs": 250,
+      "knockback": 160
+    }
+  },
+  {
+    "id": "stand-firm",
+    "name": "Stand Firm",
+    "description": "Plant your feet: for 3 seconds hits hardly hurt at all. Slow to be ready again.",
+    "icon": "art/icons/skill-stand-firm.png",
+    "cooldownMs": 10000,
+    "effect": {
+      "kind": "guard",
+      "durationMs": 3000,
+      "reductionPct": 90
+    }
+  },
+  {
+    "id": "bonk",
+    "name": "Bonk",
+    "description": "Bonk the monster right beside you. A good hit, and it stops for 2 seconds.",
+    "icon": "art/icons/skill-bonk.png",
+    "cooldownMs": 7000,
+    "effect": {
+      "kind": "stun",
+      "radius": 50,
+      "durationMs": 2000,
+      "nearestOnly": true,
+      "damageMult": 1.8
+    }
+  },
+  {
+    "id": "hush",
+    "name": "Hush",
+    "description": "Shh! Every monster around you hits much softer for 5 seconds.",
+    "icon": "art/icons/skill-hush.png",
+    "cooldownMs": 12000,
+    "effect": {
+      "kind": "weaken",
+      "range": 120,
+      "arcDeg": 360,
+      "pct": 40,
+      "durationMs": 5000
+    }
+  },
+  {
+    "id": "heart-pulse",
+    "name": "Heart Pulse",
+    "description": "A big pulse: you and friends even a little way off get lots of health back.",
+    "icon": "art/icons/skill-heart-pulse.png",
+    "cooldownMs": 18000,
+    "effect": {
+      "kind": "heal",
+      "amount": 60,
+      "radius": 140
+    }
+  }
+]

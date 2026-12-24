@@ -1,0 +1,25 @@
+[
+  {
+    "id": "brook-crab",
+    "name": "Pinchy Crab",
+    "sprite": "brook-crab",
+    "maxHealth": 35,
+    "attack": 6,
+    "defense": 0,
+    "speed": 50,
+    "behavior": "charge",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 120,
+      "width": 28,
+      "windupMs": 700,
+      "recoverMs": 1000,
+      "knockback": 24
+    },
+    "sightRange": 150,
+    "points": 1,
+    "drops": [{ "materialId": "brook-shell", "chance": 1, "min": 1, "max": 1 }],
+    "description": "A grimy crab that scuttles sideways, fast. It thinks that is forwards."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "item": "[family-lanes] The Laundry Lanes: words, maps and data, and every picture drawn by tools/lanes-art.ts (the Hamper, socks, walls, washing, tubs, chimneys)",
+    "author": "The family who made this game",
+    "licence": "CC0",
+    "url": ""
+  },
+  {
+    "item": "[lpc-monsters] Monster sprites (the Smudge, Lint Moth and Drain Wriggler are the main game's mossblob, duskwing and grubling sheets with new colours)",
+    "author": "Charles Sanchez (CharlesGabriel); attack animations by bluecarrot16, commissioned by Pierre Vigier (pvigier)",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-monsters"
+  },
+  {
+    "item": "[oga-music-jrpg] JRPG Pack 1 Exploration: Sneaking Around (the Suds Cellar)",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "licence": "CC0",
+    "url": "https://opengameart.org/content/jrpg-pack-1-exploration"
+  },
+  {
+    "item": "[oga-music-jrpg] JRPG Pack 2 Towns: Bazaar (the Laundry Lanes), Home Town (the Hidden Bathhouse)",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "licence": "CC0",
+    "url": "https://opengameart.org/content/jrpg-pack-2-towns"
+  },
+  {
+    "item": "[ulpc] Villager pictures (art/npcs): each is a stack of the body, head, hair and clothing layers credited in the main game's credits, recoloured and put together by this project",
+    "author": "The authors of the [ulpc] character layers named in the main game's credits",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": ""
+  }
+]

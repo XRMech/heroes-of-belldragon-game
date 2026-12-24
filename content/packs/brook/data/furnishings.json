@@ -1,0 +1,9 @@
+[
+  {
+    "id": "brook-cot",
+    "kind": "bed",
+    "name": "Fisher's Cot",
+    "sprite": "furnishing-bed",
+    "line": "It smells a bit of fish. You nap anyway. All rested!"
+  }
+]

@@ -1,0 +1,273 @@
+[
+  {
+    "id": "mossblob-guard",
+    "name": "Big Mossblob",
+    "sprite": "mossblob-guard",
+    "maxHealth": 440,
+    "attack": 6,
+    "defense": 1,
+    "speed": 45,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "arc",
+      "damageMult": 1,
+      "range": 28,
+      "width": 120,
+      "windupMs": 600,
+      "recoverMs": 900,
+      "knockback": 16
+    },
+    "sightRange": 160,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": {
+          "kind": "arc",
+          "damageMult": 1.2,
+          "range": 28,
+          "width": 120,
+          "windupMs": 600,
+          "recoverMs": 900,
+          "knockback": 16
+        },
+        "summon": {
+          "monsterId": "mossblob",
+          "count": 2
+        },
+        "text": "Grandblobs! Come and sit with Granny!"
+      }
+    ],
+    "points": 5,
+    "drops": [
+      {
+        "materialId": "gel",
+        "chance": 1,
+        "min": 2,
+        "max": 3
+      }
+    ],
+    "description": "The pond's great-grandma jelly. She sat down here and likes it.",
+    "sightText": "This is MY spot. I sat here first.",
+    "cleanText": "Oh! Is that what I look like? I am see-through!"
+  },
+  {
+    "id": "snapbloom-guard",
+    "name": "Great Snapbloom",
+    "sprite": "snapbloom-guard",
+    "maxHealth": 500,
+    "attack": 7,
+    "defense": 2,
+    "speed": 0,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "projectile",
+      "damageMult": 1,
+      "range": 240,
+      "width": 10,
+      "windupMs": 600,
+      "recoverMs": 900,
+      "knockback": 16,
+      "projectileSpeed": 220
+    },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": {
+          "kind": "projectile",
+          "damageMult": 1.2,
+          "range": 240,
+          "width": 10,
+          "windupMs": 600,
+          "recoverMs": 900,
+          "knockback": 16,
+          "projectileSpeed": 220
+        },
+        "summon": {
+          "monsterId": "snapbloom",
+          "count": 2
+        },
+        "text": "Seedlings! Help me shush them! QUIETLY!"
+      }
+    ],
+    "points": 10,
+    "drops": [
+      {
+        "materialId": "petal",
+        "chance": 1,
+        "min": 2,
+        "max": 3
+      }
+    ],
+    "description": "A sunflower as tall as a house. Shushes everyone. Spits seeds.",
+    "sightText": "SHHHH! The flowers are trying to sleep!",
+    "cleanText": "...Sorry. I was a bit loud about the shushing."
+  },
+  {
+    "id": "knotscale-guard",
+    "name": "Great Knotscale",
+    "sprite": "knotscale-guard",
+    "maxHealth": 840,
+    "attack": 12,
+    "defense": 2,
+    "speed": 70,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 30,
+      "width": 20,
+      "windupMs": 500,
+      "recoverMs": 800,
+      "knockback": 16
+    },
+    "sightRange": 200,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": {
+          "kind": "thrust",
+          "damageMult": 1.2,
+          "range": 30,
+          "width": 20,
+          "windupMs": 500,
+          "recoverMs": 800,
+          "knockback": 16
+        },
+        "summon": {
+          "monsterId": "knotscale",
+          "count": 2
+        },
+        "text": "Backup! Form an orderly queue behind me!"
+      }
+    ],
+    "points": 10,
+    "drops": [
+      {
+        "materialId": "fang",
+        "chance": 1,
+        "min": 2,
+        "max": 3
+      }
+    ],
+    "description": "The Gourd King's doorman. Takes the job very, very seriously.",
+    "sightText": "Halt! The King is busy. He is practicing his wave.",
+    "cleanText": "You may pass. Wipe your feet. Somebody has to."
+  },
+  {
+    "id": "glimmer-guard",
+    "name": "Great Glimmer",
+    "sprite": "glimmer-guard",
+    "maxHealth": 840,
+    "attack": 17,
+    "defense": 3,
+    "speed": 75,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 26,
+      "width": 24,
+      "windupMs": 500,
+      "recoverMs": 700,
+      "knockback": 16
+    },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": {
+          "kind": "thrust",
+          "damageMult": 1.2,
+          "range": 26,
+          "width": 24,
+          "windupMs": 500,
+          "recoverMs": 700,
+          "knockback": 16
+        },
+        "summon": {
+          "monsterId": "glimmer",
+          "count": 2
+        },
+        "text": "Little lights! Dim them! Dim them all!"
+      }
+    ],
+    "points": 15,
+    "drops": [
+      {
+        "materialId": "wisp",
+        "chance": 1,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "materialId": "crystal",
+        "chance": 1,
+        "min": 2,
+        "max": 3
+      }
+    ],
+    "description": "The cave's night light. Thinks the dark is its own. It is not.",
+    "sightText": "Who turned the lights on? Turn them OFF!",
+    "cleanText": "Oh. I glow! I am the night light. How lovely."
+  },
+  {
+    "id": "peeper-guard",
+    "name": "Great Peeper",
+    "sprite": "peeper-guard",
+    "maxHealth": 720,
+    "attack": 10,
+    "defense": 3,
+    "speed": 70,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "projectile",
+      "damageMult": 1,
+      "range": 260,
+      "width": 10,
+      "windupMs": 600,
+      "recoverMs": 800,
+      "knockback": 16,
+      "projectileSpeed": 260
+    },
+    "sightRange": 280,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": {
+          "kind": "projectile",
+          "damageMult": 1.2,
+          "range": 260,
+          "width": 10,
+          "windupMs": 600,
+          "recoverMs": 800,
+          "knockback": 16,
+          "projectileSpeed": 260
+        },
+        "summon": {
+          "monsterId": "peeper",
+          "count": 2
+        },
+        "text": "Eyes front! All of you! Stare harder!"
+      }
+    ],
+    "points": 15,
+    "drops": [
+      {
+        "materialId": "wisp",
+        "chance": 1,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "materialId": "crystal",
+        "chance": 1,
+        "min": 2,
+        "max": 3
+      }
+    ],
+    "description": "Dark Lord Evil's lookout. Has never once blinked. Very proud of it.",
+    "sightText": "I spy a hero! I never blink. My eyes are SO dry.",
+    "cleanText": "*blink* ...Oh, that is nice. I should do that more."
+  }
+]

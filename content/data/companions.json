@@ -1,0 +1,165 @@
+[
+  {
+    "id": "kitten",
+    "name": "Kitten",
+    "description": "A bold little cat who pounces first and thinks later.",
+    "sprite": "companion-kitten",
+    "moves": "walks",
+    "strength": { "attack": 1 },
+    "skillId": "pounce",
+    "aid": {
+      "name": "Claw Strike",
+      "description": "When a monster hits you, your kitten scratches it back.",
+      "cooldownMs": 6000,
+      "trigger": "hurt",
+      "effect": { "kind": "damageAttacker", "mult": 0.5 }
+    }
+  },
+  {
+    "id": "duck",
+    "name": "Duck",
+    "description": "A very loud duck with strong opinions.",
+    "sprite": "companion-duck",
+    "moves": "walks",
+    "strength": { "attack": 1 },
+    "skillId": "loud-quack",
+    "aid": {
+      "name": "Wing Flap",
+      "description": "A monster that gets too close is flapped away.",
+      "cooldownMs": 8000,
+      "trigger": "monsterNear",
+      "n": 30,
+      "effect": { "kind": "pushBack", "distance": 60 }
+    }
+  },
+  {
+    "id": "gecko",
+    "name": "Gecko",
+    "description": "A sticky-footed gecko with a very long tongue.",
+    "sprite": "companion-gecko",
+    "moves": "walks",
+    "strength": { "attack": 1 },
+    "skillId": "tongue-grab",
+    "aid": {
+      "name": "Sticky Feet",
+      "description": "The next push against you does nothing.",
+      "cooldownMs": 10000,
+      "trigger": "knockback",
+      "effect": { "kind": "ignoreKnockback" }
+    }
+  },
+  {
+    "id": "dragonfly",
+    "name": "Dragonfly",
+    "description": "A quick blue dragonfly, gone before you blink.",
+    "sprite": "companion-dragonfly",
+    "moves": "hovers",
+    "strength": { "attack": 1 },
+    "skillId": "dart",
+    "aid": {
+      "name": "Blur",
+      "description": "Every fifth hit against you misses.",
+      "cooldownMs": 0,
+      "trigger": "everyNthHit",
+      "n": 5,
+      "effect": { "kind": "ignoreHit" }
+    }
+  },
+  {
+    "id": "owlet",
+    "name": "Owlet",
+    "description": "A sleepy owlet who knows more than it says.",
+    "sprite": "companion-owlet",
+    "moves": "hovers",
+    "strength": { "attack": 1 },
+    "skillId": "wise-hoot",
+    "aid": {
+      "name": "Night Watch",
+      "description": "When you are badly hurt, monsters near you stop.",
+      "cooldownMs": 30000,
+      "trigger": "lowHealth",
+      "effect": { "kind": "stunNear", "radius": 120, "durationMs": 2000 }
+    }
+  },
+  {
+    "id": "hedgehog",
+    "name": "Hedgehog",
+    "description": "A round, prickly friend who rolls into trouble.",
+    "sprite": "companion-hedgehog",
+    "moves": "walks",
+    "strength": { "attack": 1 },
+    "skillId": "spike-ball",
+    "aid": {
+      "name": "Prickle",
+      "description": "A monster that hits you from close up gets pricked.",
+      "cooldownMs": 3000,
+      "trigger": "hurtClose",
+      "effect": { "kind": "damageAttacker", "mult": 0.5 }
+    }
+  },
+  {
+    "id": "bunny",
+    "name": "Bunny",
+    "description": "A quick bunny who thumps when danger is near.",
+    "sprite": "companion-bunny",
+    "moves": "walks",
+    "strength": { "attack": 1 },
+    "skillId": "quick-feet",
+    "aid": {
+      "name": "Warning Thump",
+      "description": "The next hit you take does half damage.",
+      "cooldownMs": 15000,
+      "trigger": "hurt",
+      "effect": { "kind": "halveHit" }
+    }
+  },
+  {
+    "id": "turtle",
+    "name": "Turtle",
+    "description": "A calm turtle who is never in a hurry.",
+    "sprite": "companion-turtle",
+    "moves": "walks",
+    "strength": { "attack": 1 },
+    "skillId": "shell-up",
+    "aid": {
+      "name": "Shell Shield",
+      "description": "When you are badly hurt, the next hit does nothing.",
+      "cooldownMs": 20000,
+      "trigger": "lowHealth",
+      "effect": { "kind": "ignoreHit" }
+    }
+  },
+  {
+    "id": "bat",
+    "name": "Bat",
+    "description": "A small friendly bat with a big voice.",
+    "sprite": "companion-bat",
+    "moves": "hovers",
+    "strength": { "attack": 1 },
+    "skillId": "screech",
+    "aid": {
+      "name": "Swoop",
+      "description": "Your bat nips a monster near you and you feel a little better.",
+      "cooldownMs": 10000,
+      "trigger": "monsterNear",
+      "n": 80,
+      "effect": { "kind": "nipAndHeal", "mult": 0.5, "heal": 5 }
+    }
+  },
+  {
+    "id": "firefly",
+    "name": "Firefly",
+    "description": "A warm little light for dark places.",
+    "sprite": "companion-firefly",
+    "moves": "hovers",
+    "strength": { "attack": 1 },
+    "skillId": "light-burst",
+    "aid": {
+      "name": "Glow Guard",
+      "description": "Helping a friend up near you is quicker, and she gets up stronger.",
+      "cooldownMs": 0,
+      "trigger": "helpingUp",
+      "effect": { "kind": "fasterHelp", "timePct": 50, "healthPct": 75 }
+    }
+  }
+]

@@ -1,0 +1,781 @@
+[
+  {
+    "id": "body",
+    "slot": "body",
+    "name": "Body",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/body-{body}.png",
+    "ramp": "body",
+    "z": 10,
+    "layers": [
+      {
+        "sheet": "art/lpc/body-l1-{body}.png",
+        "z": 60,
+        "ramp": "body"
+      }
+    ]
+  },
+  {
+    "id": "eyes",
+    "slot": "eyes",
+    "name": "Eyes",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/eyes-{body}.png",
+    "ramp": "eye",
+    "z": 61
+  },
+  {
+    "id": "ears-cat",
+    "slot": "ears",
+    "name": "Cat Ears",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/ears-cat.png",
+    "ramp": "cat-fur",
+    "z": 90,
+    "layers": [
+      {
+        "sheet": "art/lpc/ears-cat-l1.png",
+        "z": 8,
+        "ramp": "cat-fur"
+      }
+    ]
+  },
+  {
+    "id": "ears-wolf",
+    "slot": "ears",
+    "name": "Wolf Ears",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/ears-wolf.png",
+    "ramp": "wolf-fur",
+    "z": 90,
+    "layers": [
+      {
+        "sheet": "art/lpc/ears-wolf-l1.png",
+        "z": 8,
+        "ramp": "wolf-fur"
+      }
+    ]
+  },
+  {
+    "id": "tail-cat",
+    "slot": "tail",
+    "name": "Cat Tail",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/tail-cat.png",
+    "ramp": "cat-fur",
+    "z": 85,
+    "layers": [
+      {
+        "sheet": "art/lpc/tail-cat-l1.png",
+        "z": 5,
+        "ramp": "cat-fur"
+      },
+      {
+        "sheet": "art/kinds/cat-tail-rings.png",
+        "z": 85,
+        "ramp": "cat-fur"
+      },
+      {
+        "sheet": "art/kinds/cat-tail-rings-back.png",
+        "z": 5,
+        "ramp": "cat-fur"
+      }
+    ]
+  },
+  {
+    "id": "tail-wolf",
+    "slot": "tail",
+    "name": "Wolf Tail",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/tail-wolf.png",
+    "ramp": "wolf-fur",
+    "z": 85,
+    "layers": [
+      {
+        "sheet": "art/lpc/tail-wolf-l1.png",
+        "z": 5,
+        "ramp": "wolf-fur"
+      }
+    ]
+  },
+  {
+    "id": "ears-fox",
+    "slot": "ears",
+    "name": "Fox Ears",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/ears-fox.png",
+    "ramp": "fox-fur",
+    "z": 90,
+    "layers": [
+      {
+        "sheet": "art/lpc/ears-fox-l1.png",
+        "z": 8,
+        "ramp": "fox-fur"
+      },
+      {
+        "sheet": "art/kinds/fox-ear-inside.png",
+        "z": 90,
+        "ramp": null
+      }
+    ]
+  },
+  {
+    "id": "tail-fox",
+    "slot": "tail",
+    "name": "Fox Tail",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/tail-fox.png",
+    "ramp": "fox-fur",
+    "z": 85,
+    "layers": [
+      {
+        "sheet": "art/lpc/tail-fox-l1.png",
+        "z": 5,
+        "ramp": "fox-fur"
+      },
+      {
+        "sheet": "art/kinds/fox-tail-tip.png",
+        "z": 85,
+        "ramp": null
+      },
+      {
+        "sheet": "art/kinds/fox-tail-tip-back.png",
+        "z": 5,
+        "ramp": null
+      }
+    ]
+  },
+  {
+    "id": "ears-lizard",
+    "slot": "ears",
+    "name": "Scaly Skin",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/ears-lizard.png",
+    "ramp": "scales",
+    "z": 85,
+    "layers": [
+      {
+        "sheet": "art/lpc/ears-lizard-l1-{body}.png",
+        "z": 10,
+        "ramp": "scales"
+      },
+      {
+        "sheet": "art/lpc/ears-lizard-l2-{body}.png",
+        "z": 60,
+        "ramp": "scales"
+      }
+    ]
+  },
+  {
+    "id": "tail-lizard",
+    "slot": "tail",
+    "name": "Lizard Tail",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/tail-lizard.png",
+    "ramp": "scales",
+    "z": 47,
+    "layers": [
+      {
+        "sheet": "art/lpc/tail-lizard-l1.png",
+        "z": 5,
+        "ramp": "scales"
+      },
+      {
+        "sheet": "art/kinds/lizard-back-{body}.png",
+        "z": 47,
+        "ramp": "scales"
+      },
+      {
+        "sheet": "art/kinds/lizard-tail-edge-back-{body}.png",
+        "z": 5,
+        "ramp": "scales"
+      }
+    ]
+  },
+  {
+    "id": "ears-bird",
+    "slot": "ears",
+    "name": "Feather Tufts",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/ears-bird.png",
+    "ramp": "fur",
+    "z": 86
+  },
+  {
+    "id": "wings-bird",
+    "slot": "tail",
+    "name": "Feather Wings",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/wings-bird.png",
+    "ramp": "fur",
+    "z": 65,
+    "layers": [
+      {
+        "sheet": "art/lpc/wings-bird-l1.png",
+        "z": 5,
+        "ramp": "fur"
+      }
+    ]
+  },
+  {
+    "id": "ears-bat",
+    "slot": "ears",
+    "name": "Bat Ears",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/ears-bat.png",
+    "ramp": "bat-fur",
+    "z": 90,
+    "layers": [
+      {
+        "sheet": "art/lpc/ears-bat-l1.png",
+        "z": 8,
+        "ramp": "bat-fur"
+      }
+    ]
+  },
+  {
+    "id": "wings-bat",
+    "slot": "tail",
+    "name": "Bat Wings",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/wings-bat.png",
+    "ramp": "wings-bat",
+    "z": 65,
+    "layers": [
+      {
+        "sheet": "art/lpc/wings-bat-l1.png",
+        "z": 5,
+        "ramp": "wings-bat"
+      }
+    ]
+  },
+  {
+    "id": "horns-dragon",
+    "slot": "ears",
+    "name": "Dragon Horns",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/horns-dragon.png",
+    "ramp": "dragon",
+    "z": 86,
+    "layers": [
+      {
+        "sheet": "art/lpc/horns-dragon-l1.png",
+        "z": 7,
+        "ramp": "dragon"
+      }
+    ]
+  },
+  {
+    "id": "wings-dragon",
+    "slot": "tail",
+    "name": "Dragon Wings",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "hybrid"
+    ],
+    "sheet": "art/lpc/wings-dragon.png",
+    "ramp": "wings-dragon",
+    "z": 65,
+    "layers": [
+      {
+        "sheet": "art/lpc/wings-dragon-l1.png",
+        "z": 5,
+        "ramp": "wings-dragon"
+      },
+      {
+        "sheet": "art/lpc/wings-dragon-l2.png",
+        "z": 47,
+        "ramp": "wings-dragon"
+      },
+      {
+        "sheet": "art/lpc/wings-dragon-l3.png",
+        "z": 5,
+        "ramp": "wings-dragon"
+      }
+    ]
+  },
+  {
+    "id": "hair-bob",
+    "slot": "hair",
+    "name": "Bob",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hair-bob.png",
+    "ramp": "hair",
+    "z": 80
+  },
+  {
+    "id": "hair-ponytail",
+    "slot": "hair",
+    "name": "Ponytail",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hair-ponytail.png",
+    "ramp": "hair",
+    "z": 80,
+    "layers": [
+      {
+        "sheet": "art/lpc/hair-ponytail-l1.png",
+        "z": 9,
+        "ramp": "hair"
+      }
+    ]
+  },
+  {
+    "id": "hair-pigtails",
+    "slot": "hair",
+    "name": "Pigtails",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hair-pigtails.png",
+    "ramp": "hair",
+    "z": 80
+  },
+  {
+    "id": "hair-long",
+    "slot": "hair",
+    "name": "Long",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hair-long.png",
+    "ramp": "hair",
+    "z": 80
+  },
+  {
+    "id": "hair-braid",
+    "slot": "hair",
+    "name": "Braid",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hair-braid.png",
+    "ramp": "hair",
+    "z": 80,
+    "layers": [
+      {
+        "sheet": "art/lpc/hair-braid-l1.png",
+        "z": 9,
+        "ramp": "hair"
+      }
+    ]
+  },
+  {
+    "id": "hair-pixie",
+    "slot": "hair",
+    "name": "Pixie",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hair-pixie.png",
+    "ramp": "hair",
+    "z": 80
+  },
+  {
+    "id": "hair-curly",
+    "slot": "hair",
+    "name": "Long Curls",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hair-curly.png",
+    "ramp": "hair",
+    "z": 80
+  },
+  {
+    "id": "hair-messy",
+    "slot": "hair",
+    "name": "Messy",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hair-messy.png",
+    "ramp": "hair",
+    "z": 80
+  },
+  {
+    "id": "top-longsleeve",
+    "slot": "top",
+    "name": "Long Sleeves",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-longsleeve-{body}.png",
+    "ramp": "cloth",
+    "z": 22
+  },
+  {
+    "id": "top-shortsleeve",
+    "slot": "top",
+    "name": "Short Sleeves",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-shortsleeve-{body}.png",
+    "ramp": "cloth",
+    "z": 22
+  },
+  {
+    "id": "top-tshirt",
+    "slot": "top",
+    "name": "T-Shirt",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-tshirt-{body}.png",
+    "ramp": "cloth",
+    "z": 22
+  },
+  {
+    "id": "top-sleeveless",
+    "slot": "top",
+    "name": "Sleeveless",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-sleeveless-{body}.png",
+    "ramp": "cloth",
+    "z": 22
+  },
+  {
+    "id": "top-vneck",
+    "slot": "top",
+    "name": "V-Neck",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-vneck-{body}.png",
+    "ramp": "cloth",
+    "z": 22
+  },
+  {
+    "id": "bottom-pants",
+    "slot": "bottom",
+    "name": "Pants",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-pants-{body}.png",
+    "ramp": "cloth",
+    "z": 15
+  },
+  {
+    "id": "bottom-shorts",
+    "slot": "bottom",
+    "name": "Shorts",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-shorts-{body}.png",
+    "ramp": "cloth",
+    "z": 15
+  },
+  {
+    "id": "bottom-skirt",
+    "slot": "bottom",
+    "name": "Skirt",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-skirt-{body}.png",
+    "ramp": "cloth",
+    "z": 15
+  },
+  {
+    "id": "bottom-leggings",
+    "slot": "bottom",
+    "name": "Leggings",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-leggings-{body}.png",
+    "ramp": "cloth",
+    "z": 15
+  },
+  {
+    "id": "shoes-boots",
+    "slot": "shoes",
+    "name": "Boots",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/shoes-boots-{body}.png",
+    "ramp": "cloth",
+    "z": 17
+  },
+  {
+    "id": "shoes-shoes",
+    "slot": "shoes",
+    "name": "Shoes",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/shoes-shoes-{body}.png",
+    "ramp": "cloth",
+    "z": 12
+  },
+  {
+    "id": "shoes-sandals",
+    "slot": "shoes",
+    "name": "Sandals",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/shoes-sandals-{body}.png",
+    "ramp": "cloth",
+    "z": 12
+  },
+  {
+    "id": "extra-cape",
+    "slot": "extra",
+    "name": "Cape",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/extra-cape.png",
+    "ramp": "cloth",
+    "z": 47,
+    "layers": [
+      {
+        "sheet": "art/lpc/extra-cape-l1.png",
+        "z": 5,
+        "ramp": "cloth"
+      }
+    ]
+  },
+  {
+    "id": "extra-bandana",
+    "slot": "extra",
+    "name": "Bandana",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/extra-bandana.png",
+    "ramp": "cloth",
+    "z": 80
+  },
+  {
+    "id": "extra-glasses",
+    "slot": "extra",
+    "name": "Glasses",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/extra-glasses.png",
+    "ramp": null,
+    "z": 75
+  }
+]

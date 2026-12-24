@@ -1,0 +1,442 @@
+[
+  {
+    "id": "katana-n2",
+    "weaponId": "katana",
+    "name": "Deep Breath",
+    "description": "Teaches Deep Breath.",
+    "requires": [
+      "katana-f1"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "petal": 3,
+        "herb": 2
+      }
+    },
+    "grant": {
+      "skillId": "deep-breath"
+    },
+    "treePos": {
+      "col": 0,
+      "row": 2
+    }
+  },
+  {
+    "id": "katana-n1",
+    "weaponId": "katana",
+    "name": "Step Through",
+    "description": "Teaches Step Through.",
+    "requires": [
+      "katana-f2"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "wing": 4
+      }
+    },
+    "grant": {
+      "skillId": "step-through"
+    },
+    "treePos": {
+      "col": 4,
+      "row": 2
+    }
+  },
+  {
+    "id": "katana-n3",
+    "weaponId": "katana",
+    "name": "Keen Edge",
+    "description": "Harder hits and longer reach.",
+    "requires": [
+      "katana-f3"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "ore": 4
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 2,
+        "reach": 4
+      }
+    },
+    "treePos": {
+      "col": 0,
+      "row": 3
+    }
+  },
+  {
+    "id": "katana-n5",
+    "weaponId": "katana",
+    "name": "Wind at Your Back",
+    "description": "Teaches Wind at Your Back.",
+    "requires": [
+      "katana-f5"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "wing": 4
+      }
+    },
+    "grant": {
+      "skillId": "wind-at-your-back"
+    },
+    "treePos": {
+      "col": 4,
+      "row": 3
+    }
+  },
+  {
+    "id": "katana-n4",
+    "weaponId": "katana",
+    "name": "Quiet Mind",
+    "description": "Skills ready sooner.",
+    "requires": [
+      "katana-f6"
+    ],
+    "cost": {
+      "points": 30,
+      "materials": {
+        "wisp": 4,
+        "herb": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "cooldownPct": 8
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 4
+    }
+  },
+  {
+    "id": "katana-n6",
+    "weaponId": "katana",
+    "name": "Morning Calm",
+    "description": "Harder hits and skills ready sooner.",
+    "requires": [
+      "katana-f7"
+    ],
+    "cost": {
+      "points": 72,
+      "materials": {
+        "crystal": 4,
+        "kingseed": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 4,
+        "cooldownPct": 8
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 6
+    }
+  },
+  {
+    "id": "sai-n1",
+    "weaponId": "sai",
+    "name": "Both Hands",
+    "description": "Harder hits, tougher and faster feet.",
+    "requires": [
+      "sai-f1",
+      "sai-f2"
+    ],
+    "cost": {
+      "points": 6,
+      "materials": {
+        "silk": 3
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 1,
+        "defense": 1,
+        "speed": 5
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 1
+    }
+  },
+  {
+    "id": "sai-n2",
+    "weaponId": "sai",
+    "name": "Slip",
+    "description": "Teaches Slip.",
+    "requires": [
+      "sai-f3",
+      "sai-f4"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "silk": 4
+      }
+    },
+    "grant": {
+      "skillId": "slip"
+    },
+    "treePos": {
+      "col": 2,
+      "row": 2
+    }
+  },
+  {
+    "id": "sai-n4",
+    "weaponId": "sai",
+    "name": "Tangle Prongs",
+    "description": "Teaches Tangle Prongs.",
+    "requires": [
+      "sai-f2"
+    ],
+    "cost": {
+      "points": 30,
+      "materials": {
+        "silk": 4,
+        "herb": 2
+      }
+    },
+    "grant": {
+      "skillId": "tangle-prongs"
+    },
+    "treePos": {
+      "col": 0,
+      "row": 2
+    }
+  },
+  {
+    "id": "sai-n5",
+    "weaponId": "sai",
+    "name": "Nimble",
+    "description": "More health.",
+    "requires": [
+      "sai-f1"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "fang": 3,
+        "stinger": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "maxHealth": 15
+      }
+    },
+    "treePos": {
+      "col": 4,
+      "row": 2
+    }
+  },
+  {
+    "id": "sai-n3",
+    "weaponId": "sai",
+    "name": "Twin Rhythm",
+    "description": "Skills ready sooner.",
+    "requires": [
+      "sai-f5",
+      "sai-f6"
+    ],
+    "cost": {
+      "points": 42,
+      "materials": {
+        "wisp": 4,
+        "silk": 3
+      }
+    },
+    "grant": {
+      "stats": {
+        "cooldownPct": 10
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 3
+    }
+  },
+  {
+    "id": "sai-n6",
+    "weaponId": "sai",
+    "name": "Ambidextrous",
+    "description": "Harder hits, skills ready sooner and faster feet.",
+    "requires": [
+      "sai-f7"
+    ],
+    "cost": {
+      "points": 72,
+      "materials": {
+        "crystal": 4,
+        "kingseed": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 3,
+        "cooldownPct": 10,
+        "speed": 5
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 5
+    }
+  },
+  {
+    "id": "chain-n1",
+    "weaponId": "chain",
+    "name": "Reel In",
+    "description": "Teaches Reel In.",
+    "requires": [
+      "chain-f1"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "silk": 3
+      }
+    },
+    "grant": {
+      "skillId": "reel-in"
+    },
+    "treePos": {
+      "col": 1,
+      "row": 3
+    }
+  },
+  {
+    "id": "chain-n2",
+    "weaponId": "chain",
+    "name": "Long Links",
+    "description": "Longer reach.",
+    "requires": [
+      "chain-f2"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "ore": 4
+      }
+    },
+    "grant": {
+      "stats": {
+        "reach": 6
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 0
+    }
+  },
+  {
+    "id": "chain-n3",
+    "weaponId": "chain",
+    "name": "Grippy Handle",
+    "description": "Tougher and more health.",
+    "requires": [
+      "chain-f3"
+    ],
+    "cost": {
+      "points": 30,
+      "materials": {
+        "gel": 5
+      }
+    },
+    "grant": {
+      "stats": {
+        "defense": 2,
+        "maxHealth": 10
+      }
+    },
+    "treePos": {
+      "col": 3,
+      "row": 3
+    }
+  },
+  {
+    "id": "chain-n4",
+    "weaponId": "chain",
+    "name": "Wrap Up",
+    "description": "Teaches Wrap Up.",
+    "requires": [
+      "chain-f4"
+    ],
+    "cost": {
+      "points": 30,
+      "materials": {
+        "silk": 4,
+        "herb": 2
+      }
+    },
+    "grant": {
+      "skillId": "wrap-up"
+    },
+    "treePos": {
+      "col": 4,
+      "row": 0
+    }
+  },
+  {
+    "id": "chain-n5",
+    "weaponId": "chain",
+    "name": "Momentum",
+    "description": "Harder hits and skills ready sooner.",
+    "requires": [
+      "chain-f5"
+    ],
+    "cost": {
+      "points": 36,
+      "materials": {
+        "gel": 4,
+        "petal": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 3,
+        "cooldownPct": 5
+      }
+    },
+    "treePos": {
+      "col": 5,
+      "row": 3
+    }
+  },
+  {
+    "id": "chain-n6",
+    "weaponId": "chain",
+    "name": "Stardust Links",
+    "description": "Harder hits and skills ready sooner.",
+    "requires": [
+      "chain-f7"
+    ],
+    "cost": {
+      "points": 48,
+      "materials": {
+        "crystal": 4,
+        "kingseed": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 4,
+        "cooldownPct": 8
+      }
+    },
+    "treePos": {
+      "col": 7,
+      "row": 3
+    }
+  }
+]

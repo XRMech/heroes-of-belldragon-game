@@ -1,0 +1,156 @@
+[
+  {
+    "id": "village",
+    "name": "Maplehollow",
+    "view": "topdown",
+    "mapFile": "maps/village.json",
+    "music": "audio/music/village.ogg",
+    "safe": true,
+    "mapPos": {
+      "x": 0.15,
+      "y": 0.6
+    },
+    "green": { "x": 160, "y": 416, "w": 192, "h": 128 },
+    "arriveText": "No bell this morning. And what is that SMELL?"
+  },
+  {
+    "id": "inn",
+    "name": "The Bell and Dragon",
+    "view": "topdown",
+    "mapFile": "maps/inn.json",
+    "music": "audio/music/village.ogg",
+    "safe": true,
+    "inside": "village",
+    "arriveText": "Warm, noisy, and it smells of toast. Very, very well done toast."
+  },
+  {
+    "id": "shop",
+    "name": "The Pedlar's Pack",
+    "view": "topdown",
+    "mapFile": "maps/shop.json",
+    "music": "audio/music/village.ogg",
+    "safe": true,
+    "inside": "village",
+    "arriveText": "Potions, bits, bobs, and one lonely bar of soap. Nobody buys the soap."
+  },
+  {
+    "id": "workshop",
+    "name": "Orla's Workshop",
+    "view": "topdown",
+    "mapFile": "maps/workshop.json",
+    "music": "audio/music/village.ogg",
+    "safe": true,
+    "inside": "village",
+    "arriveText": "*tap tap* Everything in here has been tapped. Some things twice."
+  },
+  {
+    "id": "loft",
+    "name": "The Heroes' Loft",
+    "view": "topdown",
+    "mapFile": "maps/loft.json",
+    "music": "audio/music/village.ogg",
+    "safe": true,
+    "inside": "village",
+    "arriveText": "Your very own room! It smells of new hero. And a little bit of bun."
+  },
+  {
+    "id": "meadow",
+    "name": "Sunny Meadow",
+    "view": "topdown",
+    "mapFile": "maps/meadow.json",
+    "music": "audio/music/outdoor.ogg",
+    "safe": false,
+    "mapPos": {
+      "x": 0.38,
+      "y": 0.6
+    },
+    "arriveText": "Sunny, yes. Also a bit squelchy today. Mind the blobs.",
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "woods",
+    "name": "Whisperwood",
+    "view": "topdown",
+    "mapFile": "maps/woods.json",
+    "music": "audio/music/outdoor.ogg",
+    "safe": false,
+    "mapPos": {
+      "x": 0.6,
+      "y": 0.48
+    },
+    "arriveText": "The trees are whispering. Today it is mostly 'phew'.",
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "fields",
+    "name": "Tangle Fields",
+    "view": "topdown",
+    "mapFile": "maps/fields.json",
+    "music": "audio/music/outdoor.ogg",
+    "safe": false,
+    "mapPos": {
+      "x": 0.78,
+      "y": 0.3
+    },
+    "arriveText": "Somewhere ahead, a very large pumpkin is practicing a speech.",
+    "hearts": {
+      "amount": 15,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "cave",
+    "name": "Glowcave",
+    "view": "strip",
+    "mapFile": "maps/cave.json",
+    "music": "audio/music/dungeon.ogg",
+    "safe": false,
+    "mapPos": {
+      "x": 0.62,
+      "y": 0.8
+    },
+    "arriveText": "It glows. And something in here keeps hiccuping chimes.",
+    "hearts": {
+      "amount": 15,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tower",
+    "name": "Old Bell Tower",
+    "view": "strip",
+    "mapFile": "maps/tower.json",
+    "music": "audio/music/dungeon.ogg",
+    "safe": false,
+    "mapPos": {
+      "x": 0.9,
+      "y": 0.12
+    },
+    "arriveText": "The stairs are deep in socks. Breathe through your mouth.",
+    "hearts": {
+      "amount": 15,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  }
+]

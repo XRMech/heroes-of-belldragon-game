@@ -1,0 +1,590 @@
+[
+  {
+    "id": "sword-n1",
+    "weaponId": "sword",
+    "name": "Sturdy",
+    "description": "More health.",
+    "requires": [
+      "sword-f0"
+    ],
+    "cost": {
+      "points": 6,
+      "materials": {
+        "herb": 3
+      }
+    },
+    "grant": {
+      "stats": {
+        "maxHealth": 15
+      }
+    },
+    "treePos": {
+      "col": 4,
+      "row": 1
+    }
+  },
+  {
+    "id": "sword-n2",
+    "weaponId": "sword",
+    "name": "Lunge",
+    "description": "Teaches Lunge.",
+    "requires": [
+      "sword-f2"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "fang": 4
+      }
+    },
+    "grant": {
+      "skillId": "lunge"
+    },
+    "treePos": {
+      "col": 2,
+      "row": 2
+    }
+  },
+  {
+    "id": "sword-n3",
+    "weaponId": "sword",
+    "name": "Keen Edge",
+    "description": "Harder hits and longer reach.",
+    "requires": [
+      "sword-f1"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "ore": 4
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 2,
+        "reach": 4
+      }
+    },
+    "treePos": {
+      "col": 0,
+      "row": 2
+    }
+  },
+  {
+    "id": "sword-n4",
+    "weaponId": "sword",
+    "name": "Rallying Shout",
+    "description": "Teaches Rallying Shout.",
+    "requires": [
+      "sword-f6"
+    ],
+    "cost": {
+      "points": 42,
+      "materials": {
+        "herb": 6,
+        "fang": 2
+      }
+    },
+    "grant": {
+      "skillId": "rallying-shout"
+    },
+    "treePos": {
+      "col": 4,
+      "row": 3
+    }
+  },
+  {
+    "id": "sword-n5",
+    "weaponId": "sword",
+    "name": "Tough",
+    "description": "Tougher and more health.",
+    "requires": [
+      "sword-n4"
+    ],
+    "cost": {
+      "points": 36,
+      "materials": {
+        "wisp": 3,
+        "herb": 3
+      }
+    },
+    "grant": {
+      "stats": {
+        "defense": 2,
+        "maxHealth": 10
+      }
+    },
+    "treePos": {
+      "col": 4,
+      "row": 4
+    }
+  },
+  {
+    "id": "sword-n6",
+    "weaponId": "sword",
+    "name": "Dawn's Edge",
+    "description": "Harder hits and skills ready sooner.",
+    "requires": [
+      "sword-f7"
+    ],
+    "cost": {
+      "points": 72,
+      "materials": {
+        "crystal": 4,
+        "kingseed": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 4,
+        "cooldownPct": 8
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 5
+    }
+  },
+  {
+    "id": "spear-n1",
+    "weaponId": "spear",
+    "name": "Vault",
+    "description": "Teaches Vault.",
+    "requires": [
+      "spear-f0"
+    ],
+    "cost": {
+      "points": 6,
+      "materials": {
+        "wood": 3
+      }
+    },
+    "grant": {
+      "skillId": "vault"
+    },
+    "treePos": {
+      "col": 3,
+      "row": 1
+    }
+  },
+  {
+    "id": "spear-n2",
+    "weaponId": "spear",
+    "name": "Long Arm",
+    "description": "Longer reach.",
+    "requires": [
+      "spear-f1"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "wood": 1,
+        "stinger": 1
+      }
+    },
+    "grant": {
+      "stats": {
+        "reach": 6
+      }
+    },
+    "treePos": {
+      "col": 3,
+      "row": 2
+    }
+  },
+  {
+    "id": "spear-n3",
+    "weaponId": "spear",
+    "name": "Plant Your Feet",
+    "description": "Tougher and more health.",
+    "requires": [
+      "spear-f2"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "silk": 3,
+        "wisp": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "defense": 2,
+        "maxHealth": 10
+      }
+    },
+    "treePos": {
+      "col": 0,
+      "row": 3
+    }
+  },
+  {
+    "id": "spear-n4",
+    "weaponId": "spear",
+    "name": "Prickly Point",
+    "description": "Teaches Prickly Point.",
+    "requires": [
+      "spear-f4"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "stinger": 2,
+        "herb": 3
+      }
+    },
+    "grant": {
+      "skillId": "prickly-point"
+    },
+    "treePos": {
+      "col": 0,
+      "row": 4
+    }
+  },
+  {
+    "id": "spear-n5",
+    "weaponId": "spear",
+    "name": "Pin",
+    "description": "Teaches Pin.",
+    "requires": [
+      "spear-f6"
+    ],
+    "cost": {
+      "points": 30,
+      "materials": {
+        "wing": 3,
+        "wisp": 2
+      }
+    },
+    "grant": {
+      "skillId": "pin"
+    },
+    "treePos": {
+      "col": 3,
+      "row": 4
+    }
+  },
+  {
+    "id": "spear-n6",
+    "weaponId": "spear",
+    "name": "Sun-Tipped",
+    "description": "Harder hits, longer reach and skills ready sooner.",
+    "requires": [
+      "spear-f7"
+    ],
+    "cost": {
+      "points": 72,
+      "materials": {
+        "crystal": 4,
+        "kingseed": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 4,
+        "reach": 6,
+        "cooldownPct": 5
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 5
+    }
+  },
+  {
+    "id": "bow-n1",
+    "weaponId": "bow",
+    "name": "Quick Step",
+    "description": "Teaches Quick Step.",
+    "requires": [
+      "bow-f0"
+    ],
+    "cost": {
+      "points": 6,
+      "materials": {
+        "wood": 3
+      }
+    },
+    "grant": {
+      "skillId": "quick-step"
+    },
+    "treePos": {
+      "col": 2,
+      "row": 1
+    }
+  },
+  {
+    "id": "bow-n3",
+    "weaponId": "bow",
+    "name": "Featherfoot",
+    "description": "Faster feet and more health.",
+    "requires": [
+      "bow-f2"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "wing": 4
+      }
+    },
+    "grant": {
+      "stats": {
+        "speed": 5,
+        "maxHealth": 10
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 2
+    }
+  },
+  {
+    "id": "bow-n4",
+    "weaponId": "bow",
+    "name": "Keen Eye",
+    "description": "Longer reach.",
+    "requires": [
+      "bow-f4"
+    ],
+    "cost": {
+      "points": 30,
+      "materials": {
+        "wisp": 3,
+        "wing": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "reach": 12
+      }
+    },
+    "treePos": {
+      "col": 4,
+      "row": 2
+    }
+  },
+  {
+    "id": "bow-n5",
+    "weaponId": "bow",
+    "name": "Tangle Shot",
+    "description": "Teaches Tangle Shot.",
+    "requires": [
+      "bow-f3",
+      "bow-f4"
+    ],
+    "cost": {
+      "points": 48,
+      "materials": {
+        "silk": 5,
+        "petal": 3,
+        "herb": 2
+      }
+    },
+    "grant": {
+      "skillId": "tangle-shot"
+    },
+    "treePos": {
+      "col": 3,
+      "row": 2
+    }
+  },
+  {
+    "id": "bow-n2",
+    "weaponId": "bow",
+    "name": "Steady Aim",
+    "description": "Harder hits.",
+    "requires": [
+      "bow-f5"
+    ],
+    "cost": {
+      "points": 42,
+      "materials": {
+        "stinger": 5,
+        "wisp": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 3
+      }
+    },
+    "treePos": {
+      "col": 0,
+      "row": 3
+    }
+  },
+  {
+    "id": "bow-n6",
+    "weaponId": "bow",
+    "name": "Star-Fletched",
+    "description": "Harder hits and skills ready sooner.",
+    "requires": [
+      "bow-f7"
+    ],
+    "cost": {
+      "points": 72,
+      "materials": {
+        "crystal": 4,
+        "kingseed": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 4,
+        "cooldownPct": 10
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 5
+    }
+  },
+  {
+    "id": "shield-n1",
+    "weaponId": "shield",
+    "name": "Thick Planks",
+    "description": "More health.",
+    "requires": [
+      "shield-f0"
+    ],
+    "cost": {
+      "points": 6,
+      "materials": {
+        "wood": 3
+      }
+    },
+    "grant": {
+      "stats": {
+        "maxHealth": 15
+      }
+    },
+    "treePos": {
+      "col": 0,
+      "row": 1
+    }
+  },
+  {
+    "id": "shield-n2",
+    "weaponId": "shield",
+    "name": "Strong Arm",
+    "description": "Harder hits.",
+    "requires": [
+      "shield-f0"
+    ],
+    "cost": {
+      "points": 6,
+      "materials": {
+        "wood": 3
+      }
+    },
+    "grant": {
+      "stats": {
+        "attack": 2
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 1
+    }
+  },
+  {
+    "id": "shield-n3",
+    "weaponId": "shield",
+    "name": "Steady Feet",
+    "description": "Tougher and more health.",
+    "requires": [
+      "shield-f0"
+    ],
+    "cost": {
+      "points": 6,
+      "materials": {
+        "herb": 3
+      }
+    },
+    "grant": {
+      "stats": {
+        "defense": 1,
+        "maxHealth": 10
+      }
+    },
+    "treePos": {
+      "col": 4,
+      "row": 1
+    }
+  },
+  {
+    "id": "shield-n4",
+    "weaponId": "shield",
+    "name": "Shove",
+    "description": "Teaches Shove.",
+    "requires": [
+      "shield-f2"
+    ],
+    "cost": {
+      "points": 36,
+      "materials": {
+        "gel": 5,
+        "wisp": 2
+      }
+    },
+    "grant": {
+      "skillId": "shove"
+    },
+    "treePos": {
+      "col": 1,
+      "row": 3
+    }
+  },
+  {
+    "id": "shield-n5",
+    "weaponId": "shield",
+    "name": "Second Wind",
+    "description": "More health and skills ready sooner.",
+    "requires": [
+      "shield-f3"
+    ],
+    "cost": {
+      "points": 36,
+      "materials": {
+        "herb": 6,
+        "gel": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "maxHealth": 20,
+        "cooldownPct": 5
+      }
+    },
+    "treePos": {
+      "col": 3,
+      "row": 3
+    }
+  },
+  {
+    "id": "shield-n6",
+    "weaponId": "shield",
+    "name": "Unbreakable",
+    "description": "Tougher and more health.",
+    "requires": [
+      "shield-f7"
+    ],
+    "cost": {
+      "points": 72,
+      "materials": {
+        "crystal": 4,
+        "kingseed": 2
+      }
+    },
+    "grant": {
+      "stats": {
+        "defense": 4,
+        "maxHealth": 20
+      }
+    },
+    "treePos": {
+      "col": 2,
+      "row": 5
+    }
+  }
+]

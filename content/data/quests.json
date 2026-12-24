@@ -1,0 +1,298 @@
+[
+  {
+    "id": "q-pledge",
+    "title": "The Pledge",
+    "giverNpcId": "elder",
+    "askText": "No bell, and what a SMELL! Will you help Belldragon? Bonk those two grimy socks clean, then see Smith Orla.",
+    "thanksText": "Your Pledge Weapon is awake! It hums! Take these coins to Fizz's shop, the south-east house, for potions.",
+    "requires": [],
+    "objectives": [
+      {
+        "kind": "defeat",
+        "monsterId": "straysock",
+        "count": 2
+      },
+      {
+        "kind": "talk",
+        "npcId": "smith"
+      }
+    ],
+    "reward": {
+      "points": 2,
+      "materials": {
+        "wood": 2,
+        "gel": 2
+      },
+      "coins": 40
+    },
+    "remindText": "First bonk the two socks beside me. Then see Smith Orla in her workshop, the top house. Walk in at the door."
+  },
+  {
+    "id": "q-herbs",
+    "title": "Herbs for Wren",
+    "giverNpcId": "healer",
+    "askText": "My herb jar is empty and everyone has the sniffles. Pick three Sun Herbs in the Sunny Meadow, east of here?",
+    "thanksText": "Lovely and fresh! The whole village will feel better by supper. Now. Have you tried a nap?",
+    "requires": [
+      "q-pledge"
+    ],
+    "objectives": [
+      {
+        "kind": "collect",
+        "materialId": "herb",
+        "count": 3
+      }
+    ],
+    "reward": {
+      "points": 3,
+      "materials": {
+        "herb": 3
+      },
+      "coins": 3
+    },
+    "remindText": "Three Sun Herbs, from the green patches in the Sunny Meadow. East gate. I will be here. Napping."
+  },
+  {
+    "id": "q-blobs",
+    "title": "Turnip Trouble",
+    "giverNpcId": "farmer",
+    "askText": "Grimy Mossblobs are sitting on my turnips. The turnips are furious. Could you bonk three of them clean?",
+    "thanksText": "Look at them bounce off, all clean and minty! The turnips say thank you. The big one nodded. I think.",
+    "requires": [
+      "q-pledge"
+    ],
+    "objectives": [
+      {
+        "kind": "defeat",
+        "monsterId": "mossblob",
+        "count": 3
+      }
+    ],
+    "reward": {
+      "points": 5,
+      "materials": {
+        "wood": 2,
+        "silk": 4
+      },
+      "coins": 5
+    },
+    "remindText": "Three grimy Mossblobs, right here in the meadow. The turnips are counting. They count slowly."
+  },
+  {
+    "id": "q-guard-tobin",
+    "title": "Keep Tobin Safe",
+    "giverNpcId": "farmer",
+    "askText": "I must pull up the last turnips, but grimy Mossblobs keep squelching at me. Stand by me and bonk them away?",
+    "thanksText": "Every turnip is safe! They held a vote. It was close, but you are officially heroes.",
+    "requires": [
+      "q-blobs"
+    ],
+    "objectives": [
+      {
+        "kind": "protect",
+        "npcId": "farmer",
+        "monsterId": "mossblob",
+        "waves": 3,
+        "perWave": 2
+      }
+    ],
+    "reward": {
+      "points": 6,
+      "materials": {
+        "crystal": 2,
+        "stinger": 4
+      },
+      "coins": 6
+    },
+    "remindText": "Ready? Talk to me again and stand close. The turnips believe in you. Mostly.",
+    "failText": "Phew! I hid behind the big turnip. He was very brave. Shall we try again? Talk to me."
+  },
+  {
+    "id": "q-woods",
+    "title": "Whisperwood Walk",
+    "giverNpcId": "farmer",
+    "askText": "The turnips say the grime has reached the Whisperwood, just east of here. Go and take a look? Walking counts.",
+    "thanksText": "You went! The big turnip said you would not. He owes the little ones an apology.",
+    "requires": [
+      "q-blobs"
+    ],
+    "objectives": [
+      {
+        "kind": "reach",
+        "areaId": "woods"
+      }
+    ],
+    "reward": {
+      "points": 4,
+      "materials": {
+        "wing": 3,
+        "fang": 3
+      },
+      "coins": 4
+    },
+    "remindText": "The Whisperwood is east along the road. Just walk in. The turnips have a bet on it."
+  },
+  {
+    "id": "q-wings",
+    "title": "Noisy Nights",
+    "giverNpcId": "scout",
+    "askText": "Grimy Duskwings screech in the Whisperwood all night. I keep losing count! Could you bonk five of them clean?",
+    "thanksText": "Listen. Quiet! One. Two. Three. Lovely. I may nap right here. Do not tell Wren. He will be too pleased.",
+    "requires": [
+      "q-woods"
+    ],
+    "objectives": [
+      {
+        "kind": "defeat",
+        "monsterId": "duskwing",
+        "count": 5
+      }
+    ],
+    "reward": {
+      "points": 7,
+      "materials": {
+        "ore": 2,
+        "petal": 3
+      },
+      "coins": 7
+    },
+    "remindText": "Five grimy Duskwings, right here in the Whisperwood. Shh. Four hundred and... bother."
+  },
+  {
+    "id": "q-ore",
+    "title": "Ore for Orla",
+    "giverNpcId": "smith",
+    "askText": "*tap* My ore bin is empty. Bring five lumps of Iron Ore from the gray rocks in the Whisperwood?",
+    "thanksText": "*tap tap* Good ore, this. As thanks, I will only tap your hat a little bit.",
+    "requires": [
+      "q-woods"
+    ],
+    "objectives": [
+      {
+        "kind": "collect",
+        "materialId": "ore",
+        "count": 5
+      }
+    ],
+    "reward": {
+      "points": 8,
+      "materials": {
+        "ore": 5
+      },
+      "coins": 8
+    },
+    "remindText": "*tap* Five lumps of Iron Ore. Gray rocks, Whisperwood. Your hat is safe until then."
+  },
+  {
+    "id": "q-roadbell",
+    "title": "Ring the Road Bell",
+    "giverNpcId": "bellkeeper",
+    "askText": "This Road Bell is clogged with grime. Stand by me while I ring it clean? Grimy Knotscales cannot stand a ding.",
+    "thanksText": "DING! Hear that? The woods smell of soap already. Will the tower road be next? Ding.",
+    "requires": [
+      "q-wings"
+    ],
+    "objectives": [
+      {
+        "kind": "protect",
+        "npcId": "bellkeeper",
+        "monsterId": "knotscale",
+        "waves": 3,
+        "perWave": 2
+      }
+    ],
+    "reward": {
+      "points": 10,
+      "materials": {
+        "crystal": 2
+      },
+      "coins": 10
+    },
+    "remindText": "Ready to guard the Road Bell? Talk to me again and stay close. Ding?",
+    "failText": "Dong! Too many of them. I am fine, the bell is fine. Talk to me and we will try again."
+  },
+  {
+    "id": "q-gourd",
+    "title": "The Gourd King",
+    "giverNpcId": "bellkeeper",
+    "askText": "The tower road runs east, through the Tangle Fields. A pumpkin there says he is King. Scrub him clean? Ding?",
+    "thanksText": "DING! The cleanest pumpkin I ever saw, and the road is clear! Belldragon is proud of you. Next: the tower.",
+    "requires": [
+      "q-roadbell"
+    ],
+    "objectives": [
+      {
+        "kind": "reach",
+        "areaId": "fields"
+      },
+      {
+        "kind": "defeat",
+        "monsterId": "gourdking",
+        "count": 1
+      }
+    ],
+    "reward": {
+      "points": 23,
+      "materials": {
+        "crystal": 3,
+        "wisp": 4,
+        "stinger": 4
+      },
+      "coins": 23
+    },
+    "remindText": "East along the road, into the Tangle Fields. The Gourd King sits in the pumpkin ring. He will announce himself."
+  },
+  {
+    "id": "q-heart",
+    "title": "The Bell Heart",
+    "giverNpcId": "bellkeeper",
+    "askText": "The Great Bell has no heart! Something in the Glowcave swallowed it and hiccups chimes. Fetch it back? Ding?",
+    "thanksText": "DING! The Bell Heart! It is a bit slimy. I will not ask. Now for the tower, heroes. Hold your noses.",
+    "requires": [
+      "q-gourd"
+    ],
+    "objectives": [
+      {
+        "kind": "defeat",
+        "monsterId": "deepmaw",
+        "count": 1
+      },
+      {
+        "kind": "collect",
+        "materialId": "bellheart",
+        "count": 1
+      }
+    ],
+    "reward": {
+      "points": 20,
+      "materials": {},
+      "coins": 20
+    },
+    "remindText": "The Glowcave is under the Whisperwood, by the dark rocks. Follow the hiccups. *hic* DING. Like that."
+  },
+  {
+    "id": "q-bell",
+    "title": "Ring the Great Bell",
+    "giverNpcId": "elder",
+    "askText": "Dark Lord Evil sits at the top of the Old Bell Tower, feet and all. Will you clean him up and ring our bell?",
+    "thanksText": "The bell is ringing! Belldragon smells of soap! And he washed his FEET. On Tuesdays. Heroes, all of you!",
+    "requires": [
+      "q-heart"
+    ],
+    "objectives": [
+      {
+        "kind": "defeat",
+        "monsterId": "neverbeast",
+        "count": 1
+      }
+    ],
+    "reward": {
+      "points": 30,
+      "materials": {
+        "kingseed": 2
+      },
+      "coins": 30
+    },
+    "remindText": "The Old Bell Tower is east of the Tangle Fields, where the road ends. Hold your nose on the stairs."
+  }
+]

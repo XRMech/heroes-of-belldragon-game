@@ -1,0 +1,762 @@
+[
+  {
+    "id": "katana-f0",
+    "weaponId": "katana",
+    "name": "Training Blade",
+    "description": "A light curved blade for learning quick cuts.",
+    "requires": [],
+    "cost": {
+      "points": 0,
+      "materials": {}
+    },
+    "equipBonus": {},
+    "masteryBonus": {
+      "maxHealth": 5
+    },
+    "masteryDefeats": 10,
+    "grantsSkillIds": [
+      "quick-draw"
+    ],
+    "look": "katana-copper",
+    "treePos": {
+      "col": 2,
+      "row": 0
+    }
+  },
+  {
+    "id": "katana-f1",
+    "weaponId": "katana",
+    "name": "River Edge",
+    "description": "A strong blade.",
+    "requires": [
+      "katana-f0"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "ore": 4
+      }
+    },
+    "equipBonus": {
+      "attack": 3
+    },
+    "masteryBonus": {
+      "attack": 1
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "quick-draw"
+    ],
+    "look": "katana-iron",
+    "treePos": {
+      "col": 1,
+      "row": 1
+    }
+  },
+  {
+    "id": "katana-f2",
+    "weaponId": "katana",
+    "name": "Leaf Cutter",
+    "description": "A quick, strong blade.",
+    "requires": [
+      "katana-f0"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "ore": 3,
+        "wing": 2
+      }
+    },
+    "equipBonus": {
+      "speed": 10,
+      "attack": 1
+    },
+    "masteryBonus": {
+      "speed": 3
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "quick-draw"
+    ],
+    "look": "katana-bronze",
+    "treePos": {
+      "col": 3,
+      "row": 1
+    }
+  },
+  {
+    "id": "katana-f3",
+    "weaponId": "katana",
+    "name": "Moonlit Edge",
+    "description": "A strong, quick blade.",
+    "requires": [
+      "katana-f1",
+      "katana-f2"
+    ],
+    "cost": {
+      "points": 54,
+      "materials": {
+        "ore": 6,
+        "wing": 4,
+        "crystal": 2
+      }
+    },
+    "equipBonus": {
+      "attack": 5,
+      "speed": 10,
+      "cooldownPct": 5
+    },
+    "masteryBonus": {
+      "cooldownPct": 3
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "moon-cut"
+    ],
+    "look": "katana-steel",
+    "treePos": {
+      "col": 2,
+      "row": 2
+    }
+  },
+  {
+    "id": "katana-f4",
+    "weaponId": "katana",
+    "name": "Frost Edge",
+    "description": "A strong blade.",
+    "requires": [
+      "katana-f3"
+    ],
+    "cost": {
+      "points": 60,
+      "materials": {
+        "wing": 6,
+        "wisp": 3
+      }
+    },
+    "equipBonus": {
+      "attack": 9
+    },
+    "masteryBonus": {
+      "attack": 3
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "crescent"
+    ],
+    "look": "katana-silver",
+    "treePos": {
+      "col": 1,
+      "row": 3
+    }
+  },
+  {
+    "id": "katana-f6",
+    "weaponId": "katana",
+    "name": "Still Water",
+    "description": "A sturdy, hearty blade.",
+    "requires": [
+      "katana-f3"
+    ],
+    "cost": {
+      "points": 42,
+      "materials": {
+        "petal": 5,
+        "wisp": 2
+      }
+    },
+    "equipBonus": {
+      "defense": 4,
+      "maxHealth": 20,
+      "cooldownPct": 10
+    },
+    "masteryBonus": {
+      "maxHealth": 10
+    },
+    "masteryDefeats": 20,
+    "grantsSkillIds": [
+      "still-water"
+    ],
+    "look": "katana-ceramic",
+    "treePos": {
+      "col": 2,
+      "row": 3
+    }
+  },
+  {
+    "id": "katana-f5",
+    "weaponId": "katana",
+    "name": "Swallow Cut",
+    "description": "A quick, strong blade.",
+    "requires": [
+      "katana-f3"
+    ],
+    "cost": {
+      "points": 60,
+      "materials": {
+        "wing": 6,
+        "petal": 3
+      }
+    },
+    "equipBonus": {
+      "speed": 20,
+      "attack": 5,
+      "cooldownPct": 8
+    },
+    "masteryBonus": {
+      "speed": 4
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "swallow-wave"
+    ],
+    "look": "katana-brass",
+    "treePos": {
+      "col": 3,
+      "row": 3
+    }
+  },
+  {
+    "id": "katana-f7",
+    "weaponId": "katana",
+    "name": "First Light",
+    "description": "A strong, quick blade.",
+    "requires": [
+      "katana-f4",
+      "katana-f5"
+    ],
+    "cost": {
+      "points": 123,
+      "materials": {
+        "wisp": 8,
+        "crystal": 7,
+        "kingseed": 1
+      }
+    },
+    "equipBonus": {
+      "attack": 13,
+      "speed": 10,
+      "maxHealth": 15
+    },
+    "masteryBonus": {
+      "attack": 4
+    },
+    "masteryDefeats": 40,
+    "grantsSkillIds": [
+      "first-light"
+    ],
+    "look": "katana-gold",
+    "treePos": {
+      "col": 2,
+      "row": 5
+    }
+  },
+  {
+    "id": "sai-f0",
+    "weaponId": "sai",
+    "name": "Tin Prongs",
+    "description": "Two small prongs, one for each hand.",
+    "requires": [],
+    "cost": {
+      "points": 0,
+      "materials": {}
+    },
+    "equipBonus": {},
+    "masteryBonus": {
+      "maxHealth": 5
+    },
+    "masteryDefeats": 10,
+    "grantsSkillIds": [
+      "flurry"
+    ],
+    "look": "sai-copper",
+    "treePos": {
+      "col": 2,
+      "row": 0
+    }
+  },
+  {
+    "id": "sai-f1",
+    "weaponId": "sai",
+    "name": "Bronze Fangs",
+    "description": "A strong, nimble pair of sai.",
+    "requires": [
+      "sai-f0"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "fang": 4
+      }
+    },
+    "equipBonus": {
+      "attack": 2,
+      "cooldownPct": 5
+    },
+    "masteryBonus": {
+      "attack": 1
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "flurry"
+    ],
+    "look": "sai-bronze",
+    "treePos": {
+      "col": 3,
+      "row": 1
+    }
+  },
+  {
+    "id": "sai-f2",
+    "weaponId": "sai",
+    "name": "Catchers",
+    "description": "A sturdy, hearty pair of sai.",
+    "requires": [
+      "sai-f0"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "gel": 4
+      }
+    },
+    "equipBonus": {
+      "defense": 2,
+      "maxHealth": 10
+    },
+    "masteryBonus": {
+      "defense": 1
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "prong-catch"
+    ],
+    "look": "sai-iron",
+    "treePos": {
+      "col": 1,
+      "row": 1
+    }
+  },
+  {
+    "id": "sai-f3",
+    "weaponId": "sai",
+    "name": "Viper Fangs",
+    "description": "A strong, nimble pair of sai.",
+    "requires": [
+      "sai-f1"
+    ],
+    "cost": {
+      "points": 42,
+      "materials": {
+        "fang": 6,
+        "stinger": 3
+      }
+    },
+    "equipBonus": {
+      "attack": 5,
+      "cooldownPct": 8
+    },
+    "masteryBonus": {
+      "attack": 2
+    },
+    "masteryDefeats": 20,
+    "grantsSkillIds": [
+      "viper-strike"
+    ],
+    "look": "sai-steel",
+    "treePos": {
+      "col": 3,
+      "row": 2
+    }
+  },
+  {
+    "id": "sai-f4",
+    "weaponId": "sai",
+    "name": "Hummingbirds",
+    "description": "A quick, sturdy pair of sai.",
+    "requires": [
+      "sai-f2"
+    ],
+    "cost": {
+      "points": 42,
+      "materials": {
+        "silk": 5,
+        "stinger": 3,
+        "crystal": 2
+      }
+    },
+    "equipBonus": {
+      "speed": 20,
+      "defense": 2,
+      "attack": 2
+    },
+    "masteryBonus": {
+      "speed": 4
+    },
+    "masteryDefeats": 20,
+    "grantsSkillIds": [
+      "hum"
+    ],
+    "look": "sai-brass",
+    "treePos": {
+      "col": 1,
+      "row": 2
+    }
+  },
+  {
+    "id": "sai-f5",
+    "weaponId": "sai",
+    "name": "Thunder Prongs",
+    "description": "A strong, nimble pair of sai.",
+    "requires": [
+      "sai-f3"
+    ],
+    "cost": {
+      "points": 60,
+      "materials": {
+        "stinger": 6,
+        "wisp": 3
+      }
+    },
+    "equipBonus": {
+      "attack": 8,
+      "cooldownPct": 10
+    },
+    "masteryBonus": {
+      "attack": 2
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "thunderclap"
+    ],
+    "look": "sai-silver",
+    "treePos": {
+      "col": 3,
+      "row": 3
+    }
+  },
+  {
+    "id": "sai-f6",
+    "weaponId": "sai",
+    "name": "Mist Needles",
+    "description": "A quick, sturdy pair of sai.",
+    "requires": [
+      "sai-f4"
+    ],
+    "cost": {
+      "points": 60,
+      "materials": {
+        "stinger": 6,
+        "wisp": 3
+      }
+    },
+    "equipBonus": {
+      "speed": 15,
+      "defense": 4,
+      "attack": 4
+    },
+    "masteryBonus": {
+      "defense": 1
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "dart-throw"
+    ],
+    "look": "sai-ceramic",
+    "treePos": {
+      "col": 1,
+      "row": 3
+    }
+  },
+  {
+    "id": "sai-f7",
+    "weaponId": "sai",
+    "name": "Twin Comets",
+    "description": "A strong, quick pair of sai.",
+    "requires": [
+      "sai-f5",
+      "sai-f6"
+    ],
+    "cost": {
+      "points": 108,
+      "materials": {
+        "wisp": 8,
+        "crystal": 7,
+        "kingseed": 1
+      }
+    },
+    "equipBonus": {
+      "attack": 11,
+      "speed": 15,
+      "cooldownPct": 10,
+      "maxHealth": 15
+    },
+    "masteryBonus": {
+      "attack": 3
+    },
+    "masteryDefeats": 40,
+    "grantsSkillIds": [
+      "twin-comets"
+    ],
+    "look": "sai-gold",
+    "treePos": {
+      "col": 2,
+      "row": 4
+    }
+  },
+  {
+    "id": "chain-f0",
+    "weaponId": "chain",
+    "name": "Whippy Knife Thingy",
+    "description": "A little blade on a long, swishy chain.",
+    "requires": [],
+    "cost": {
+      "points": 0,
+      "materials": {}
+    },
+    "equipBonus": {},
+    "masteryBonus": {
+      "maxHealth": 5
+    },
+    "masteryDefeats": 10,
+    "grantsSkillIds": [
+      "chain-sweep"
+    ],
+    "look": "chain-copper",
+    "treePos": {
+      "col": 0,
+      "row": 1
+    }
+  },
+  {
+    "id": "chain-f1",
+    "weaponId": "chain",
+    "name": "Iron Chain",
+    "description": "A strong, long chain.",
+    "requires": [
+      "chain-f0"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "ore": 4
+      }
+    },
+    "equipBonus": {
+      "attack": 2,
+      "reach": 6
+    },
+    "masteryBonus": {
+      "reach": 2
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "chain-sweep"
+    ],
+    "look": "chain-iron",
+    "treePos": {
+      "col": 1,
+      "row": 2
+    }
+  },
+  {
+    "id": "chain-f2",
+    "weaponId": "chain",
+    "name": "Whisper Chain",
+    "description": "A quick, nimble chain.",
+    "requires": [
+      "chain-f1"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "ore": 4,
+        "silk": 2
+      }
+    },
+    "equipBonus": {
+      "speed": 10,
+      "cooldownPct": 5
+    },
+    "masteryBonus": {
+      "speed": 3
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "spin-cycle"
+    ],
+    "look": "chain-bronze",
+    "treePos": {
+      "col": 2,
+      "row": 1
+    }
+  },
+  {
+    "id": "chain-f3",
+    "weaponId": "chain",
+    "name": "Magpie Chain",
+    "description": "A hearty, quick chain.",
+    "requires": [
+      "chain-f2"
+    ],
+    "cost": {
+      "points": 36,
+      "materials": {
+        "silk": 5,
+        "gel": 3
+      }
+    },
+    "equipBonus": {
+      "maxHealth": 10,
+      "speed": 5,
+      "attack": 2
+    },
+    "masteryBonus": {
+      "maxHealth": 5
+    },
+    "masteryDefeats": 20,
+    "grantsSkillIds": [
+      "snag"
+    ],
+    "look": "chain-steel",
+    "treePos": {
+      "col": 3,
+      "row": 2
+    }
+  },
+  {
+    "id": "chain-f4",
+    "weaponId": "chain",
+    "name": "Bramble Chain",
+    "description": "A strong, long chain.",
+    "requires": [
+      "chain-f3"
+    ],
+    "cost": {
+      "points": 48,
+      "materials": {
+        "ore": 6,
+        "petal": 3
+      }
+    },
+    "equipBonus": {
+      "attack": 6,
+      "reach": 10
+    },
+    "masteryBonus": {
+      "attack": 2
+    },
+    "masteryDefeats": 20,
+    "grantsSkillIds": [
+      "far-flick"
+    ],
+    "look": "chain-brass",
+    "treePos": {
+      "col": 4,
+      "row": 1
+    }
+  },
+  {
+    "id": "chain-f5",
+    "weaponId": "chain",
+    "name": "Ribbon Storm",
+    "description": "A strong, quick chain.",
+    "requires": [
+      "chain-f4"
+    ],
+    "cost": {
+      "points": 60,
+      "materials": {
+        "silk": 6,
+        "petal": 4,
+        "crystal": 2
+      }
+    },
+    "equipBonus": {
+      "attack": 5,
+      "speed": 15,
+      "cooldownPct": 8
+    },
+    "masteryBonus": {
+      "cooldownPct": 3
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "tangle-twirl"
+    ],
+    "look": "chain-ceramic",
+    "treePos": {
+      "col": 5,
+      "row": 2
+    }
+  },
+  {
+    "id": "chain-f6",
+    "weaponId": "chain",
+    "name": "Anchor Chain",
+    "description": "A strong, sturdy chain.",
+    "requires": [
+      "chain-f5"
+    ],
+    "cost": {
+      "points": 72,
+      "materials": {
+        "gel": 8,
+        "crystal": 3
+      }
+    },
+    "equipBonus": {
+      "attack": 8,
+      "defense": 3,
+      "maxHealth": 20
+    },
+    "masteryBonus": {
+      "defense": 1
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "anchor-drop"
+    ],
+    "look": "chain-silver",
+    "treePos": {
+      "col": 6,
+      "row": 1
+    }
+  },
+  {
+    "id": "chain-f7",
+    "weaponId": "chain",
+    "name": "Comet Tail",
+    "description": "A strong, long chain.",
+    "requires": [
+      "chain-f6"
+    ],
+    "cost": {
+      "points": 102,
+      "materials": {
+        "petal": 8,
+        "crystal": 7,
+        "kingseed": 1
+      }
+    },
+    "equipBonus": {
+      "attack": 12,
+      "reach": 12,
+      "speed": 10,
+      "maxHealth": 15
+    },
+    "masteryBonus": {
+      "attack": 4
+    },
+    "masteryDefeats": 40,
+    "grantsSkillIds": [
+      "comet-spin"
+    ],
+    "look": "chain-gold",
+    "treePos": {
+      "col": 7,
+      "row": 2
+    }
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "muddle-way-in",
+    "areaId": "village",
+    "kind": "exit",
+    "rect": {
+      "x": 384,
+      "y": 32,
+      "w": 64,
+      "h": 32
+    },
+    "toAreaId": "muddle-place",
+    "toSpawn": "from-village"
+  },
+  {
+    "id": "muddle-way-back",
+    "areaId": "village",
+    "kind": "player-spawn",
+    "name": "from-muddle",
+    "pos": {
+      "x": 416,
+      "y": 112
+    }
+  }
+]

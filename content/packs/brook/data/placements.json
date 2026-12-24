@@ -1,0 +1,75 @@
+[
+  {
+    "id": "brook-way-out",
+    "areaId": "village",
+    "kind": "exit",
+    "rect": { "x": 1216, "y": 704, "w": 32, "h": 96 },
+    "toAreaId": "brook-bank",
+    "toSpawn": "from-village"
+  },
+  {
+    "id": "brook-way-back",
+    "areaId": "village",
+    "kind": "player-spawn",
+    "name": "from-brook",
+    "pos": { "x": 1168, "y": 752 }
+  },
+  {
+    "id": "brook-fisher-stand",
+    "areaId": "village",
+    "kind": "npc-spawn",
+    "npcId": "brook-fisher",
+    "pos": { "x": 1136, "y": 656 }
+  },
+  {
+    "id": "brook-hut-door",
+    "areaId": "brook-bank",
+    "kind": "exit",
+    "rect": { "x": 128, "y": 160, "w": 32, "h": 64 },
+    "toAreaId": "brook-hut",
+    "toSpawn": "from-brook-bank",
+    "door": "up"
+  },
+  {
+    "id": "brook-hut-step",
+    "areaId": "brook-bank",
+    "kind": "player-spawn",
+    "name": "from-brook-hut",
+    "pos": { "x": 144, "y": 272 }
+  },
+  {
+    "id": "brook-rest",
+    "areaId": "brook-bank",
+    "kind": "rest-spot",
+    "pos": { "x": 240, "y": 400 },
+    "look": "blanket"
+  },
+  {
+    "id": "brook-say-boot",
+    "areaId": "brook-bank",
+    "kind": "npc-spawn",
+    "npcId": "brook-boot",
+    "pos": { "x": 272, "y": 528 }
+  },
+  {
+    "id": "brook-say-gerald",
+    "areaId": "brook-bank",
+    "kind": "npc-spawn",
+    "npcId": "gerald",
+    "pos": { "x": 624, "y": 80 }
+  },
+  {
+    "id": "brook-bush-1",
+    "areaId": "brook-bank",
+    "kind": "gather-spawn",
+    "gatherId": "rustle-bush",
+    "pos": { "x": 400, "y": 144 }
+  },
+  {
+    "id": "brook-bush-2",
+    "areaId": "brook-bank",
+    "kind": "gather-spawn",
+    "gatherId": "rustle-bush",
+    "pos": { "x": 592, "y": 560 }
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "muddle-villager",
+    "name": "Auntie Thimble",
+    "sprite": "npc-elder",
+    "lines": [
+      "Welcome to my maze! I drew it on squared paper. Then I walked in. That was Tuesday.",
+      "The blanket by the trees is for sitting on. Sit on it and you feel better.",
+      "Left, left, right... or was it right, right, left? Never mind. Have a bush."
+    ]
+  }
+]

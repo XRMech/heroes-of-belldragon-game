@@ -1,0 +1,121 @@
+[
+  {
+    "id": "mossblob-guard",
+    "areaId": "meadow",
+    "monsterId": "mossblob-guard",
+    "pos": {
+      "x": 1040,
+      "y": 1104
+    },
+    "chest": {
+      "pos": {
+        "x": 1040,
+        "y": 1200
+      },
+      "materials": {
+        "herb": 3,
+        "wood": 3,
+        "gel": 3
+      }
+    },
+    "gate": null
+  },
+  {
+    "id": "snapbloom-guard",
+    "areaId": "woods",
+    "monsterId": "snapbloom-guard",
+    "pos": {
+      "x": 1104,
+      "y": 1232
+    },
+    "chest": {
+      "pos": {
+        "x": 1104,
+        "y": 1328
+      },
+      "materials": {
+        "ore": 4,
+        "fang": 3,
+        "stinger": 4
+      }
+    },
+    "gate": null
+  },
+  {
+    "id": "knotscale-guard",
+    "areaId": "fields",
+    "monsterId": "knotscale-guard",
+    "pos": {
+      "x": 1200,
+      "y": 688
+    },
+    "chest": {
+      "pos": {
+        "x": 1232,
+        "y": 624
+      },
+      "materials": {
+        "crystal": 2,
+        "petal": 3,
+        "ore": 3
+      }
+    },
+    "gate": {
+      "x": 1376,
+      "y": 640,
+      "w": 64,
+      "h": 96
+    }
+  },
+  {
+    "id": "glimmer-guard",
+    "areaId": "cave",
+    "monsterId": "glimmer-guard",
+    "pos": {
+      "x": 2096,
+      "y": 464
+    },
+    "chest": {
+      "pos": {
+        "x": 1968,
+        "y": 368
+      },
+      "materials": {
+        "crystal": 3,
+        "wisp": 3
+      }
+    },
+    "gate": {
+      "x": 2240,
+      "y": 384,
+      "w": 64,
+      "h": 128
+    }
+  },
+  {
+    "id": "peeper-guard",
+    "areaId": "tower",
+    "monsterId": "peeper-guard",
+    "pos": {
+      "x": 1744,
+      "y": 368
+    },
+    "chest": {
+      "pos": {
+        "x": 1616,
+        "y": 272
+      },
+      "materials": {
+        "crystal": 3,
+        "wisp": 3,
+        "fang": 3
+      }
+    },
+    "gate": {
+      "x": 1920,
+      "y": 288,
+      "w": 64,
+      "h": 128
+    }
+  }
+]

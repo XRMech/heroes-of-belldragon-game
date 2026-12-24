@@ -1,0 +1,281 @@
+[
+  {
+    "id": "nettie",
+    "name": "Nettie Thimble",
+    "appearance": {
+      "body": "female",
+      "kind": "hybrid",
+      "animalId": "bird",
+      "parts": {
+        "body": "body",
+        "eyes": "eyes",
+        "ears": "ears-bird",
+        "tail": "wings-bird",
+        "hair": "hair-braid",
+        "top": "top-longsleeve",
+        "bottom": "bottom-skirt",
+        "shoes": "shoes-boots",
+        "extra": "extra-glasses"
+      },
+      "colours": {
+        "body": "amber",
+        "eyes": "yellow",
+        "ears": "light-brown",
+        "tail": "sandy",
+        "hair": "white",
+        "top": "purple",
+        "bottom": "green",
+        "shoes": "brown"
+      }
+    },
+    "weaponId": "spear",
+    "companionId": "owlet",
+    "power": { "kind": "heal", "pct": 20 },
+    "powerName": "Pocket Humbug",
+    "card": "Did all this in my day. The smell was worse. (It was not.)",
+    "sharePct": 25,
+    "lines": {
+      "hello": [
+        "Right, dear. Needle sharp, humbugs packed. Off we go!",
+        "In my day we walked uphill both ways. Lead on, dear!",
+        "Here I am! I brought a cardigan. And spare humbugs."
+      ],
+      "coming": [
+        "Coming, dear! These knees have seen a few adventures.",
+        "Hold on, I'm hopping! I used to hop much higher.",
+        "On my way! Don't start the fun without me."
+      ],
+      "afterYou": [
+        "After you, dear. I'll hold my needle nicely.",
+        "You first. In my day the doors were much heavier.",
+        "Go on through, dear. I'm right behind you."
+      ],
+      "yours": [
+        "That one's yours, dear. Give it a good ring!",
+        "Go on, you finish it. I'll clap. Loudly.",
+        "Yours! In my day nobody shared the last bonk. Ha!"
+      ],
+      "bye": [
+        "Off home, then. Wave if you need me, dear.",
+        "Right. Feet up, humbug in. You were marvelous.",
+        "Home for a cup of tea. Wrap up warm, dear!"
+      ],
+      "realHero": [
+        "Your friend's here! I'll go and put the kettle on.",
+        "Ooh, another hero! I'll leave the bonking to you.",
+        "A friend! Lovely. I'll knit everyone a scarf."
+      ],
+      "helpUp": [
+        "Up you get, dear. Have a humbug. Have two.",
+        "Oops-a-daisy! In my day we fell over much harder.",
+        "Here's my hand. Dust off, chin up. Better?"
+      ],
+      "cheer": [
+        "Here, have a humbug. Peppermint fixes most things.",
+        "Pocket Humbug! A bit fluffy, but it works.",
+        "Chew this, dear. In my day it was a carrot."
+      ],
+      "resting": [
+        "Just resting my eyes, dear. Carry on!",
+        "Oof. I'll have a little sit. Don't mind me.",
+        "Down, not out! Grannies bounce. Slowly."
+      ],
+      "highFive": [
+        "High five! Ooh, my wrist. Worth it!",
+        "Up top, dear! I learned that one from you.",
+        "High five! In my day it was a firm handshake."
+      ],
+      "idle": [
+        "The smell was worse in my day. (It was not.)",
+        "Lovely spot for a picnic, after all the bonking.",
+        "I've knitted three socks since we got here. Three!"
+      ]
+    }
+  },
+  {
+    "id": "bram",
+    "name": "Bram Buckle",
+    "appearance": {
+      "body": "male",
+      "kind": "hybrid",
+      "animalId": "dragon",
+      "parts": {
+        "body": "body",
+        "eyes": "eyes",
+        "ears": "horns-dragon",
+        "tail": "wings-dragon",
+        "hair": "hair-messy",
+        "top": "top-vneck",
+        "bottom": "bottom-pants",
+        "shoes": "shoes-boots",
+        "extra": "extra-bandana"
+      },
+      "colours": {
+        "body": "light",
+        "eyes": "green",
+        "ears": "bronze",
+        "tail": "red",
+        "hair": "dark-brown",
+        "top": "brown",
+        "bottom": "blue",
+        "shoes": "black",
+        "extra": "sky"
+      }
+    },
+    "weaponId": "shield",
+    "companionId": "turtle",
+    "power": { "kind": "shield", "pct": 30, "durationMs": 5000 },
+    "powerName": "Mind Out!",
+    "card": "Bell polisher. No bell. Says sorry to everything he bonks.",
+    "sharePct": 25,
+    "lines": {
+      "hello": [
+        "Hello! Sorry. I mean, hello! I'm Bram. Shall we go?",
+        "Bram Buckle, ready! Sorry if I bump into you.",
+        "I'm here! I polished my shield. And a doorknob."
+      ],
+      "coming": [
+        "Coming! Sorry! Excuse me, bush. Sorry, bush!",
+        "Wait for me! I was saying sorry to a rock.",
+        "On my way! Mind out, everybody. Sorry!"
+      ],
+      "afterYou": [
+        "After you! No, really. I insist. Sorry.",
+        "You go first. I'll just polish the door handle.",
+        "After you! Was I in the way? Sorry. Moving."
+      ],
+      "yours": [
+        "That one's yours! Sorry, big one. Nearly clean!",
+        "Your turn! I'll stand here and be sorry.",
+        "Go on, you ring it! I'd only say sorry to it."
+      ],
+      "bye": [
+        "Off home! Sorry to go. Not sorry I came, though.",
+        "Bye! I'll polish something while I wait.",
+        "Home time. Thank you for having me! Sorry. Bye!"
+      ],
+      "realHero": [
+        "A friend! Hello! I'll go. Sorry. Have fun!",
+        "Oh good, another hero! I'll get out of the way.",
+        "Your friend's here! I'll go and polish the bench."
+      ],
+      "helpUp": [
+        "Up you come! Sorry that monster was so rude.",
+        "Grab my hand. Mind out for my shield. Sorry.",
+        "All right? Up you get! Sorry. Habit."
+      ],
+      "cheer": [
+        "Mind Out! You're extra sturdy now. Sorry for shouting.",
+        "Shield up! Not my shield. Yours. Sort of.",
+        "Mind Out! That should help. Sorry it's not shinier."
+      ],
+      "resting": [
+        "Sorry! Just having a lie down. Back soon.",
+        "I've fallen over. Sorry. Very comfy, though.",
+        "Oof. Sorry, ground. I'll be up in a moment."
+      ],
+      "highFive": [
+        "High five! Sorry, was that too hard? Again?",
+        "High five! My first one this year!",
+        "Up high! Oh, I missed. Sorry. Up high again!"
+      ],
+      "idle": [
+        "I said sorry to that mossblob. It said blub.",
+        "If we find the bell, may I polish it? Just a bit?",
+        "Lovely and quiet. Sorry. I'll be quiet too."
+      ]
+    }
+  },
+  {
+    "id": "tansy",
+    "name": "Tansy Quickwhistle",
+    "appearance": {
+      "body": "female",
+      "kind": "hybrid",
+      "animalId": "fox",
+      "parts": {
+        "body": "body",
+        "eyes": "eyes",
+        "ears": "ears-fox",
+        "tail": "tail-fox",
+        "hair": "hair-pigtails",
+        "top": "top-tshirt",
+        "bottom": "bottom-shorts",
+        "shoes": "shoes-sandals"
+      },
+      "colours": {
+        "body": "brown",
+        "eyes": "green",
+        "ears": "redhead",
+        "tail": "redhead",
+        "hair": "chestnut",
+        "top": "sky",
+        "bottom": "green",
+        "shoes": "yellow"
+      }
+    },
+    "weaponId": "bow",
+    "companionId": "dragonfly",
+    "power": { "kind": "speed", "pct": 25, "durationMs": 5000 },
+    "powerName": "Pep Whistle",
+    "card": "Pledged by accident. Thrilled to be here. Where is here?",
+    "sharePct": 40,
+    "lines": {
+      "hello": [
+        "Hi! I'm Tansy! Where are we going? Anywhere? Yes!",
+        "Ooh, an adventure! I only came to tie my shoe.",
+        "Tansy here! I've got my bow. And a pinecone!"
+      ],
+      "coming": [
+        "Coming! I was watching a beetle. It was great!",
+        "Wait for me! Ooh, a hop! Wheee!",
+        "Oops, there was a butterfly! Here I am!"
+      ],
+      "afterYou": [
+        "After you! Ooh, I love doors.",
+        "You first! I'm still tying my shoe.",
+        "After you! Is it a new place? I love new places!"
+      ],
+      "yours": [
+        "Yours! Go on, go on, go on!",
+        "That one's yours! Ooh, it's nearly sparkly!",
+        "Your bonk! Hooray! Did I cheer too early?"
+      ],
+      "bye": [
+        "Bye! I'm going to tie my shoe. Properly this time.",
+        "Home time! Where's home? Oh, the bench. Bye!",
+        "Bye! Best adventure ever! Till the next one!"
+      ],
+      "realHero": [
+        "A friend! Brilliant! I'll go and find a beetle. Bye!",
+        "Oh, another hero! Have fun! I'm off to the bench.",
+        "More heroes! Hooray! I'll go and practice waving."
+      ],
+      "helpUp": [
+        "Up you get! See that cloud? It looks like you!",
+        "Here's my hand! Ooh, you've got a leaf in your hair.",
+        "Upsy-daisy! Heroes get up. You're a hero!"
+      ],
+      "cheer": [
+        "Pep Whistle! Wheet! Now you're zippy!",
+        "Wheet-wheet! Run! Not away. Just fast!",
+        "Pep Whistle! I'm not sure how it works. It does!"
+      ],
+      "resting": [
+        "I'm lying down. The sky is very blue from here.",
+        "Whoops! Down I go. Ooh, a ladybug!",
+        "Resting! Just counting clouds. Seven. Eight."
+      ],
+      "highFive": [
+        "High five! Again? High five!",
+        "High five! That's my favorite thing! Today.",
+        "Up top! Ooh, we're good at this!"
+      ],
+      "idle": [
+        "Is that a dragon? No, it's a cloud. Still nice!",
+        "Ooh, a pinecone! I'll keep it. I'll call it Bonk.",
+        "Wait, where are we? Oh, it's lovely here!"
+      ]
+    }
+  }
+]

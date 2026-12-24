@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <!-- Only this site's own files may load. The two wss hosts are the room service. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob: data:; media-src 'self' blob: data:; font-src 'self'; connect-src 'self' wss://*.photonengine.io:* wss://*.exitgames.com:*; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#1E2430" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="/heroes-of-belldragon-game/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/heroes-of-belldragon-game/icons/icon-192.png" />
+    <title>Game</title>
+    <script type="module" crossorigin src="/heroes-of-belldragon-game/assets/index-CNyieLTY.js"></script>
+    <link rel="modulepreload" crossorigin href="/heroes-of-belldragon-game/assets/phaser-eL7LpAS9.js">
+    <link rel="stylesheet" crossorigin href="/heroes-of-belldragon-game/assets/index-D3ALI_8e.css">
+  </head>
+  <body>
+    <div id="game"></div>
+
+    <div id="loading" class="screen" role="status">
+      <p id="loading-line" class="line">Loading...</p>
+      <div
+        id="loading-bar"
+        class="bar"
+        role="progressbar"
+        aria-label="Loading"
+        aria-valuemin="0"
+        aria-valuemax="8"
+        aria-valuenow="0"
+      >
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span
+        ><span></span>
+      </div>
+      <noscript><p class="line">This game needs JavaScript turned on.</p></noscript>
+    </div>
+
+    <div id="fatal" class="screen" role="alert" hidden>
+      <h1 id="fatal-title"></h1>
+      <p id="fatal-what" class="line"></p>
+      <button id="fatal-retry" type="button">Try again</button>
+      <details>
+        <summary>Details</summary>
+        <pre id="fatal-detail"></pre>
+      </details>
+    </div>
+
+    <div id="turn" class="screen" aria-live="polite">
+      <div class="turn-picture" aria-hidden="true"></div>
+      <p class="line">Turn your tablet sideways</p>
+    </div>
+
+    <button id="fullscreen" type="button" hidden>Full screen</button>
+
+  </body>
+</html>

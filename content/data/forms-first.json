@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "sword-f0",
+    "weaponId": "sword",
+    "name": "Practice Blade",
+    "description": "A plain short blade for a first adventure.",
+    "requires": [],
+    "cost": {
+      "points": 0,
+      "materials": {}
+    },
+    "equipBonus": {},
+    "masteryBonus": {
+      "maxHealth": 5
+    },
+    "masteryDefeats": 10,
+    "grantsSkillIds": [
+      "whirl-cut"
+    ],
+    "look": "sword-copper",
+    "treePos": {
+      "col": 2,
+      "row": 0
+    }
+  },
+  {
+    "id": "sword-f1",
+    "weaponId": "sword",
+    "name": "Iron Edge",
+    "description": "A strong blade.",
+    "requires": [
+      "sword-f0"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "ore": 4
+      }
+    },
+    "equipBonus": {
+      "attack": 3
+    },
+    "masteryBonus": {
+      "attack": 1
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "whirl-cut"
+    ],
+    "look": "sword-iron",
+    "treePos": {
+      "col": 1,
+      "row": 1
+    }
+  },
+  {
+    "id": "sword-f2",
+    "weaponId": "sword",
+    "name": "Quick Blade",
+    "description": "A quick, strong blade.",
+    "requires": [
+      "sword-f0"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "ore": 4
+      }
+    },
+    "equipBonus": {
+      "speed": 10,
+      "attack": 1
+    },
+    "masteryBonus": {
+      "speed": 3
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "whirl-cut"
+    ],
+    "look": "sword-bronze",
+    "treePos": {
+      "col": 3,
+      "row": 1
+    }
+  },
+  {
+    "id": "sword-f3",
+    "weaponId": "sword",
+    "name": "Ember Edge",
+    "description": "A strong blade.",
+    "requires": [
+      "sword-f1"
+    ],
+    "cost": {
+      "points": 36,
+      "materials": {
+        "ore": 6,
+        "fang": 3
+      }
+    },
+    "equipBonus": {
+      "attack": 6
+    },
+    "masteryBonus": {
+      "attack": 2
+    },
+    "masteryDefeats": 20,
+    "grantsSkillIds": [
+      "ember-slash"
+    ],
+    "look": "sword-steel",
+    "treePos": {
+      "col": 1,
+      "row": 2
+    }
+  },
+  {
+    "id": "sword-f4",
+    "weaponId": "sword",
+    "name": "Gale Blade",
+    "description": "A quick, strong blade.",
+    "requires": [
+      "sword-f2"
+    ],
+    "cost": {
+      "points": 48,
+      "materials": {
+        "ore": 6,
+        "fang": 3,
+        "crystal": 2
+      }
+    },
+    "equipBonus": {
+      "speed": 15,
+      "attack": 3,
+      "cooldownPct": 5
+    },
+    "masteryBonus": {
+      "cooldownPct": 3
+    },
+    "masteryDefeats": 20,
+    "grantsSkillIds": [
+      "gale-wave"
+    ],
+    "look": "sword-brass",
+    "treePos": {
+      "col": 3,
+      "row": 2
+    }
+  },
+  {
+    "id": "sword-f6",
+    "weaponId": "sword",
+    "name": "Hearth Blade",
+    "description": "A hearty, sturdy blade.",
+    "requires": [
+      "sword-n1"
+    ],
+    "cost": {
+      "points": 36,
+      "materials": {
+        "ore": 4,
+        "herb": 4
+      }
+    },
+    "equipBonus": {
+      "maxHealth": 20,
+      "defense": 2,
+      "attack": 2
+    },
+    "masteryBonus": {
+      "maxHealth": 10
+    },
+    "masteryDefeats": 20,
+    "grantsSkillIds": [
+      "hold-fast"
+    ],
+    "look": "sword-ceramic",
+    "treePos": {
+      "col": 4,
+      "row": 2
+    }
+  },
+  {
+    "id": "sword-f5",
+    "weaponId": "sword",
+    "name": "Sunsteel Edge",
+    "description": "A strong blade.",
+    "requires": [
+      "sword-f3"
+    ],
+    "cost": {
+      "points": 66,
+      "materials": {
+        "fang": 8,
+        "wisp": 3
+      }
+    },
+    "equipBonus": {
+      "attack": 10
+    },
+    "masteryBonus": {
+      "attack": 3
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "heavy-cleave"
+    ],
+    "look": "sword-silver",
+    "treePos": {
+      "col": 1,
+      "row": 3
+    }
+  },
+  {
+    "id": "sword-f7",
+    "weaponId": "sword",
+    "name": "Dawnbringer",
+    "description": "A strong, quick blade.",
+    "requires": [
+      "sword-f5",
+      "sword-f4"
+    ],
+    "cost": {
+      "points": 120,
+      "materials": {
+        "fang": 8,
+        "crystal": 7,
+        "kingseed": 1
+      }
+    },
+    "equipBonus": {
+      "attack": 13,
+      "speed": 10,
+      "maxHealth": 20
+    },
+    "masteryBonus": {
+      "attack": 4
+    },
+    "masteryDefeats": 40,
+    "grantsSkillIds": [
+      "dawn-burst"
+    ],
+    "look": "sword-gold",
+    "treePos": {
+      "col": 2,
+      "row": 4
+    }
+  },
+  {
+    "id": "spear-f0",
+    "weaponId": "spear",
+    "name": "Ash Pole",
+    "description": "A long, plain pole with a point.",
+    "requires": [],
+    "cost": {
+      "points": 0,
+      "materials": {}
+    },
+    "equipBonus": {},
+    "masteryBonus": {
+      "maxHealth": 5
+    },
+    "masteryDefeats": 10,
+    "grantsSkillIds": [
+      "long-thrust"
+    ],
+    "look": "spear-copper",
+    "treePos": {
+      "col": 2,
+      "row": 0
+    }
+  },
+  {
+    "id": "spear-f1",
+    "weaponId": "spear",
+    "name": "Iron Pike",
+    "description": "A strong, long spear.",
+    "requires": [
+      "spear-f0"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "wood": 4
+      }
+    },
+    "equipBonus": {
+      "attack": 2,
+      "reach": 6
+    },
+    "masteryBonus": {
+      "reach": 2
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "long-thrust"
+    ],
+    "look": "spear-iron",
+    "treePos": {
+      "col": 2,
+      "row": 1
+    }
+  },
+  {
+    "id": "spear-f2",
+    "weaponId": "spear",
+    "name": "Reed Lance",
+    "description": "A quick, strong spear.",
+    "requires": [
+      "spear-f1"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "wood": 4
+      }
+    },
+    "equipBonus": {
+      "speed": 10,
+      "attack": 1
+    },
+    "masteryBonus": {
+      "speed": 3
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "long-thrust"
+    ],
+    "look": "spear-bronze",
+    "treePos": {
+      "col": 1,
+      "row": 2
+    }
+  },
+  {
+    "id": "spear-f3",
+    "weaponId": "spear",
+    "name": "Thorn Pike",
+    "description": "A strong, long spear.",
+    "requires": [
+      "spear-f1"
+    ],
+    "cost": {
+      "points": 54,
+      "materials": {
+        "wood": 4,
+        "stinger": 4
+      }
+    },
+    "equipBonus": {
+      "attack": 5,
+      "reach": 10
+    },
+    "masteryBonus": {
+      "attack": 2
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "thorn-jab"
+    ],
+    "look": "spear-steel",
+    "treePos": {
+      "col": 2,
+      "row": 2
+    }
+  },
+  {
+    "id": "spear-f4",
+    "weaponId": "spear",
+    "name": "Heron Glaive",
+    "description": "A strong, quick spear.",
+    "requires": [
+      "spear-f2"
+    ],
+    "cost": {
+      "points": 36,
+      "materials": {
+        "stinger": 2,
+        "wing": 4
+      }
+    },
+    "equipBonus": {
+      "attack": 4,
+      "speed": 10,
+      "maxHealth": 10
+    },
+    "masteryBonus": {
+      "maxHealth": 10
+    },
+    "masteryDefeats": 20,
+    "grantsSkillIds": [
+      "wide-sweep"
+    ],
+    "look": "spear-brass",
+    "treePos": {
+      "col": 1,
+      "row": 3
+    }
+  },
+  {
+    "id": "spear-f6",
+    "weaponId": "spear",
+    "name": "Skylark Javelin",
+    "description": "A strong, quick spear.",
+    "requires": [
+      "spear-f3"
+    ],
+    "cost": {
+      "points": 48,
+      "materials": {
+        "wing": 5,
+        "fang": 3,
+        "crystal": 2
+      }
+    },
+    "equipBonus": {
+      "attack": 5,
+      "speed": 10,
+      "cooldownPct": 5
+    },
+    "masteryBonus": {
+      "cooldownPct": 3
+    },
+    "masteryDefeats": 20,
+    "grantsSkillIds": [
+      "spear-throw"
+    ],
+    "look": "spear-ceramic",
+    "treePos": {
+      "col": 3,
+      "row": 3
+    }
+  },
+  {
+    "id": "spear-f5",
+    "weaponId": "spear",
+    "name": "Mountain Pike",
+    "description": "A strong, long spear.",
+    "requires": [
+      "spear-f3"
+    ],
+    "cost": {
+      "points": 72,
+      "materials": {
+        "stinger": 4,
+        "wisp": 4
+      }
+    },
+    "equipBonus": {
+      "attack": 8,
+      "reach": 14,
+      "defense": 2
+    },
+    "masteryBonus": {
+      "reach": 4
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "thorn-jab"
+    ],
+    "look": "spear-silver",
+    "treePos": {
+      "col": 2,
+      "row": 3
+    }
+  },
+  {
+    "id": "spear-f7",
+    "weaponId": "spear",
+    "name": "Daybreak Spear",
+    "description": "A strong, long spear.",
+    "requires": [
+      "spear-f5"
+    ],
+    "cost": {
+      "points": 132,
+      "materials": {
+        "wisp": 6,
+        "crystal": 7,
+        "kingseed": 1
+      }
+    },
+    "equipBonus": {
+      "attack": 12,
+      "reach": 16,
+      "maxHealth": 20
+    },
+    "masteryBonus": {
+      "attack": 4
+    },
+    "masteryDefeats": 40,
+    "grantsSkillIds": [
+      "daybreak"
+    ],
+    "look": "spear-gold",
+    "treePos": {
+      "col": 2,
+      "row": 4
+    }
+  },
+  {
+    "id": "bow-f0",
+    "weaponId": "bow",
+    "name": "Twig Bow",
+    "description": "A light, springy bow for a first hunt.",
+    "requires": [],
+    "cost": {
+      "points": 0,
+      "materials": {}
+    },
+    "equipBonus": {},
+    "masteryBonus": {
+      "maxHealth": 5
+    },
+    "masteryDefeats": 10,
+    "grantsSkillIds": [
+      "power-shot"
+    ],
+    "look": "bow-copper",
+    "treePos": {
+      "col": 2,
+      "row": 0
+    }
+  },
+  {
+    "id": "bow-f1",
+    "weaponId": "bow",
+    "name": "Hunter Bow",
+    "description": "A strong bow.",
+    "requires": [
+      "bow-f0"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "wood": 4
+      }
+    },
+    "equipBonus": {
+      "attack": 3
+    },
+    "masteryBonus": {
+      "attack": 1
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "power-shot"
+    ],
+    "look": "bow-iron",
+    "treePos": {
+      "col": 0,
+      "row": 1
+    }
+  },
+  {
+    "id": "bow-f2",
+    "weaponId": "bow",
+    "name": "Quickstring",
+    "description": "A quick, nimble bow.",
+    "requires": [
+      "bow-f0"
+    ],
+    "cost": {
+      "points": 9,
+      "materials": {
+        "wood": 3,
+        "silk": 2
+      }
+    },
+    "equipBonus": {
+      "speed": 10,
+      "cooldownPct": 5
+    },
+    "masteryBonus": {
+      "speed": 3
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "arrow-ring"
+    ],
+    "look": "bow-bronze",
+    "treePos": {
+      "col": 1,
+      "row": 1
+    }
+  },
+  {
+    "id": "bow-f3",
+    "weaponId": "bow",
+    "name": "Burr Bow",
+    "description": "A strong, hearty bow.",
+    "requires": [
+      "bow-f0"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "wood": 3,
+        "petal": 2
+      }
+    },
+    "equipBonus": {
+      "attack": 1,
+      "maxHealth": 10
+    },
+    "masteryBonus": {
+      "maxHealth": 5
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "burr-shot"
+    ],
+    "look": "bow-steel",
+    "treePos": {
+      "col": 3,
+      "row": 1
+    }
+  },
+  {
+    "id": "bow-f4",
+    "weaponId": "bow",
+    "name": "Whistler",
+    "description": "A strong, quick bow.",
+    "requires": [
+      "bow-f0"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "wood": 3,
+        "wing": 2
+      }
+    },
+    "equipBonus": {
+      "attack": 1,
+      "speed": 5
+    },
+    "masteryBonus": {
+      "speed": 2
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "startle-shot"
+    ],
+    "look": "bow-brass",
+    "treePos": {
+      "col": 4,
+      "row": 1
+    }
+  },
+  {
+    "id": "bow-f5",
+    "weaponId": "bow",
+    "name": "Longreach",
+    "description": "A strong, long bow.",
+    "requires": [
+      "bow-f1"
+    ],
+    "cost": {
+      "points": 60,
+      "materials": {
+        "silk": 6,
+        "stinger": 4
+      }
+    },
+    "equipBonus": {
+      "attack": 7,
+      "reach": 20
+    },
+    "masteryBonus": {
+      "attack": 2
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "long-shot"
+    ],
+    "look": "bow-silver",
+    "treePos": {
+      "col": 0,
+      "row": 2
+    }
+  },
+  {
+    "id": "bow-f6",
+    "weaponId": "bow",
+    "name": "Swiftwind Bow",
+    "description": "A quick, strong bow.",
+    "requires": [
+      "bow-f2"
+    ],
+    "cost": {
+      "points": 60,
+      "materials": {
+        "silk": 6,
+        "wing": 4,
+        "crystal": 2
+      }
+    },
+    "equipBonus": {
+      "speed": 20,
+      "attack": 4,
+      "cooldownPct": 10
+    },
+    "masteryBonus": {
+      "cooldownPct": 3
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "sky-volley"
+    ],
+    "look": "bow-ceramic",
+    "treePos": {
+      "col": 1,
+      "row": 2
+    }
+  },
+  {
+    "id": "bow-f7",
+    "weaponId": "bow",
+    "name": "Starfall Bow",
+    "description": "A strong, quick bow.",
+    "requires": [
+      "bow-f5",
+      "bow-f6"
+    ],
+    "cost": {
+      "points": 132,
+      "materials": {
+        "wisp": 8,
+        "crystal": 7,
+        "kingseed": 1
+      }
+    },
+    "equipBonus": {
+      "attack": 12,
+      "speed": 10,
+      "maxHealth": 15
+    },
+    "masteryBonus": {
+      "attack": 4
+    },
+    "masteryDefeats": 40,
+    "grantsSkillIds": [
+      "starfall"
+    ],
+    "look": "bow-gold",
+    "treePos": {
+      "col": 2,
+      "row": 4
+    }
+  },
+  {
+    "id": "shield-f0",
+    "weaponId": "shield",
+    "name": "Plank Shield",
+    "description": "A sturdy shield of nailed planks.",
+    "requires": [],
+    "cost": {
+      "points": 0,
+      "materials": {}
+    },
+    "equipBonus": {
+      "defense": 3,
+      "maxHealth": 20
+    },
+    "masteryBonus": {
+      "maxHealth": 5
+    },
+    "masteryDefeats": 10,
+    "grantsSkillIds": [
+      "brace"
+    ],
+    "look": "shield-copper",
+    "treePos": {
+      "col": 2,
+      "row": 0
+    }
+  },
+  {
+    "id": "shield-f1",
+    "weaponId": "shield",
+    "name": "Iron Round",
+    "description": "A sturdy, hearty shield.",
+    "requires": [
+      "shield-n1"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "wood": 4,
+        "gel": 2
+      }
+    },
+    "equipBonus": {
+      "defense": 5,
+      "maxHealth": 20,
+      "attack": 1
+    },
+    "masteryBonus": {
+      "defense": 1
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "brace"
+    ],
+    "look": "shield-iron",
+    "treePos": {
+      "col": 0,
+      "row": 2
+    }
+  },
+  {
+    "id": "shield-f2",
+    "weaponId": "shield",
+    "name": "Bumper",
+    "description": "A sturdy, hearty shield.",
+    "requires": [
+      "shield-n2"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "wood": 4,
+        "gel": 2
+      }
+    },
+    "equipBonus": {
+      "defense": 3,
+      "maxHealth": 20,
+      "attack": 3
+    },
+    "masteryBonus": {
+      "attack": 1
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "shield-rush"
+    ],
+    "look": "shield-bronze",
+    "treePos": {
+      "col": 2,
+      "row": 2
+    }
+  },
+  {
+    "id": "shield-f3",
+    "weaponId": "shield",
+    "name": "Hearth Shield",
+    "description": "A sturdy, hearty shield.",
+    "requires": [
+      "shield-n3"
+    ],
+    "cost": {
+      "points": 12,
+      "materials": {
+        "wood": 3,
+        "herb": 3
+      }
+    },
+    "equipBonus": {
+      "defense": 3,
+      "maxHealth": 30
+    },
+    "masteryBonus": {
+      "maxHealth": 10
+    },
+    "masteryDefeats": 15,
+    "grantsSkillIds": [
+      "rally"
+    ],
+    "look": "shield-ceramic",
+    "treePos": {
+      "col": 4,
+      "row": 2
+    }
+  },
+  {
+    "id": "shield-f4",
+    "weaponId": "shield",
+    "name": "Bastion",
+    "description": "A sturdy, hearty shield.",
+    "requires": [
+      "shield-f1"
+    ],
+    "cost": {
+      "points": 60,
+      "materials": {
+        "wisp": 6,
+        "gel": 4,
+        "crystal": 2
+      }
+    },
+    "equipBonus": {
+      "defense": 9,
+      "maxHealth": 30,
+      "attack": 2
+    },
+    "masteryBonus": {
+      "defense": 2
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "stand-firm"
+    ],
+    "look": "shield-silver",
+    "treePos": {
+      "col": 0,
+      "row": 3
+    }
+  },
+  {
+    "id": "shield-f5",
+    "weaponId": "shield",
+    "name": "Thornwall",
+    "description": "A sturdy, hearty shield.",
+    "requires": [
+      "shield-f2"
+    ],
+    "cost": {
+      "points": 60,
+      "materials": {
+        "wisp": 5,
+        "gel": 5
+      }
+    },
+    "equipBonus": {
+      "defense": 5,
+      "maxHealth": 20,
+      "attack": 7
+    },
+    "masteryBonus": {
+      "attack": 2
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "bonk"
+    ],
+    "look": "shield-steel",
+    "treePos": {
+      "col": 2,
+      "row": 3
+    }
+  },
+  {
+    "id": "shield-f6",
+    "weaponId": "shield",
+    "name": "Lantern Guard",
+    "description": "A sturdy, hearty shield.",
+    "requires": [
+      "shield-f3"
+    ],
+    "cost": {
+      "points": 60,
+      "materials": {
+        "herb": 6,
+        "wisp": 3,
+        "crystal": 2
+      }
+    },
+    "equipBonus": {
+      "defense": 5,
+      "maxHealth": 30,
+      "cooldownPct": 10
+    },
+    "masteryBonus": {
+      "maxHealth": 10
+    },
+    "masteryDefeats": 30,
+    "grantsSkillIds": [
+      "hush"
+    ],
+    "look": "shield-brass",
+    "treePos": {
+      "col": 4,
+      "row": 3
+    }
+  },
+  {
+    "id": "shield-f7",
+    "weaponId": "shield",
+    "name": "Heartwall",
+    "description": "A sturdy, hearty shield.",
+    "requires": [
+      "shield-f4",
+      "shield-f5",
+      "shield-f6"
+    ],
+    "cost": {
+      "points": 126,
+      "materials": {
+        "wisp": 6,
+        "crystal": 7,
+        "kingseed": 1
+      }
+    },
+    "equipBonus": {
+      "defense": 12,
+      "maxHealth": 40,
+      "attack": 5
+    },
+    "masteryBonus": {
+      "defense": 3
+    },
+    "masteryDefeats": 40,
+    "grantsSkillIds": [
+      "heart-pulse"
+    ],
+    "look": "shield-gold",
+    "treePos": {
+      "col": 2,
+      "row": 4
+    }
+  }
+]

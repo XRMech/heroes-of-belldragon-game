@@ -1,0 +1,32 @@
+[
+  {
+    "item": "[changes] Art offered under several licences is used under the first of CC0, OGA-BY, CC-BY, CC-BY-SA it has, never the GPL. Web pages and licence texts: CREDITS.txt, beside this game",
+    "author": "The family who made this game",
+    "licence": "CC-BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "item": "[changes] This game changed some of the art it credits: pieces were cut out, recoloured, stacked, moved, mirrored, enlarged and tinted. The changed art is shared under CC-BY-SA 3.0",
+    "author": "The family who made this game, from the work of the authors credited here",
+    "licence": "CC-BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "item": "[family-stickers] Sticker book badges for the places and the guards' chests, drawn by this project's tools",
+    "author": "The family who made this game",
+    "licence": "CC0",
+    "url": ""
+  },
+  {
+    "item": "[family-tones] Bonk sounds (ding, boing, squeak, quack, honk, pop, splat) and the ding-dong, spotless, sticker and hello chimes, written as plain tones by this project's tools",
+    "author": "The family who made this game",
+    "licence": "CC0",
+    "url": ""
+  },
+  {
+    "item": "[family-tools] Companions, gather spots, small things, the gate and chest, weapon effects, skill badges, the Neverbeast and blank layer sheets, drawn by this project's own tools",
+    "author": "The family who made this game",
+    "licence": "CC0",
+    "url": ""
+  }
+]

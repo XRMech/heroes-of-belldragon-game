@@ -1,0 +1,18 @@
+[
+  {
+    "id": "brook-otter",
+    "name": "Otter",
+    "description": "A river otter who holds your hand when it naps and splashes anything grimy.",
+    "sprite": "companion-brook-otter",
+    "moves": "walks",
+    "strength": { "attack": 1 },
+    "skillId": "brook-splash",
+    "aid": {
+      "name": "Slippery Friend",
+      "description": "When you are badly hurt, the next hit you take does half damage.",
+      "cooldownMs": 20000,
+      "trigger": "lowHealth",
+      "effect": { "kind": "halveHit" }
+    }
+  }
+]

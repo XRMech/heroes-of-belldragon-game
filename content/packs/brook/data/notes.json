@@ -1,0 +1,12 @@
+[
+  {
+    "id": "brook-note-boot",
+    "on": "daily",
+    "text": "LOST: ONE BOOT. IF FOUND, KEEP IT. IT IS WET. (very evil, one sock damp)"
+  },
+  {
+    "id": "brook-note-shells",
+    "on": "firstSale",
+    "text": "DO NOT SELL SHELLS. THE CRABS ARE MY FRIENDS. (they are not my friends)"
+  }
+]
