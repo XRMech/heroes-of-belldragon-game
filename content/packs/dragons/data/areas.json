@@ -1,0 +1,56 @@
+[
+  {
+    "id": "dragons-trail",
+    "name": "Toasty Trail",
+    "view": "topdown",
+    "mapFile": "maps/trail.json",
+    "music": "audio/music/trail.ogg",
+    "safe": false,
+    "mapPos": { "x": 0.38, "y": 0.35 },
+    "arriveText": "The grass is toasted. The rocks are toasted. It smells like breakfast.",
+    "hearts": { "amount": 10, "chancePct": 10, "hurtChancePct": 35, "hurtBelowPct": 50, "lifeMs": 15000 }
+  },
+  {
+    "id": "dragons-gorge",
+    "name": "Wobble Gorge",
+    "view": "strip",
+    "mapFile": "maps/gorge.json",
+    "music": "audio/music/trail.ogg",
+    "safe": false,
+    "mapPos": { "x": 0.32, "y": 0.22 },
+    "arriveText": "A sandy ledge with gaps in it. Hop them, or take the wobbly bridges.",
+    "hearts": { "amount": 10, "chancePct": 10, "hurtChancePct": 35, "hurtBelowPct": 50, "lifeMs": 15000 }
+  },
+  {
+    "id": "dragons-snooze",
+    "name": "The Snoozery",
+    "view": "strip",
+    "mapFile": "maps/snooze.json",
+    "music": "audio/music/snooze.ogg",
+    "safe": false,
+    "mapPos": { "x": 0.26, "y": 0.14 },
+    "arriveText": "Warm caves full of quilts. Somebody is snoring. Everybody is snoring.",
+    "hearts": { "amount": 10, "chancePct": 10, "hurtChancePct": 35, "hurtBelowPct": 50, "lifeMs": 15000 }
+  },
+  {
+    "id": "dragons-den",
+    "name": "The Cosy Den",
+    "view": "topdown",
+    "mapFile": "maps/den.json",
+    "music": "audio/music/snooze.ogg",
+    "safe": true,
+    "inside": "dragons-snooze",
+    "arriveText": "A round warm room with lamps and a big rug. Shoes off, please."
+  },
+  {
+    "id": "dragons-nest",
+    "name": "Snorehill Top",
+    "view": "topdown",
+    "mapFile": "maps/nest.json",
+    "music": "audio/music/nest.ogg",
+    "safe": false,
+    "mapPos": { "x": 0.22, "y": 0.06 },
+    "arriveText": "A nest as big as the village green. Something in it is breathing.",
+    "hearts": { "amount": 15, "chancePct": 15, "hurtChancePct": 50, "hurtBelowPct": 50, "lifeMs": 15000 }
+  }
+]

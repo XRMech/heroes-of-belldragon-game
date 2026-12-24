@@ -1,0 +1,83 @@
+{
+  "pack": {
+    "id": "dragons",
+    "name": "The Dragons of Snorehill",
+    "version": 2,
+    "description": "After the bell: Toasty Trail, Wobble Gorge, the Snoozery, the Cosy Den and Snorehill Top, north of the meadow, and a taco feast.",
+    "requires": {
+      "base": 10
+    },
+    "enabled": true,
+    "overrides": {},
+    "renames": {}
+  },
+  "weapons": [
+    "data/weapons.json"
+  ],
+  "forms": [
+    "data/forms.json"
+  ],
+  "skillNodes": [
+    "data/skill-nodes.json"
+  ],
+  "skills": [
+    "data/skills.json"
+  ],
+  "monsters": [
+    "data/monsters.json"
+  ],
+  "materials": [
+    "data/materials.json"
+  ],
+  "gathers": [
+    "data/gathers.json"
+  ],
+  "npcs": [
+    "data/npcs.json"
+  ],
+  "quests": [
+    "data/quests.json"
+  ],
+  "areas": [
+    "data/areas.json"
+  ],
+  "companions": [
+    "data/companions.json"
+  ],
+  "parts": [
+    "data/parts.json"
+  ],
+  "ramps": [
+    "data/ramps.json"
+  ],
+  "animals": [
+    "data/animals.json"
+  ],
+  "placements": [
+    "data/placements.json"
+  ],
+  "heroAnims": [
+    "data/hero-anims.json"
+  ],
+  "animRules": [
+    "data/anim-rules.json"
+  ],
+  "items": [
+    "data/items.json"
+  ],
+  "shops": [
+    "data/shops.json"
+  ],
+  "guards": [
+    "data/guards.json"
+  ],
+  "bonks": [
+    "data/bonks.json"
+  ],
+  "credits": [
+    "data/credits.json",
+    "data/credits-assets.json"
+  ],
+  "sprites": "data/sprites.json",
+  "sounds": "data/sounds.json"
+}

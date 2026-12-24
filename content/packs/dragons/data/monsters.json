@@ -1,0 +1,200 @@
+[
+  {
+    "id": "dragons-sootling",
+    "name": "Sootling",
+    "sprite": "dragons-sootling",
+    "maxHealth": 34,
+    "attack": 6,
+    "defense": 0,
+    "speed": 40,
+    "behavior": "shoot",
+    "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 200, "width": 14, "windupMs": 700, "recoverMs": 1100, "knockback": 10, "projectileSpeed": 110 },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [{ "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }],
+    "description": "A little soot dragon with the Grumble. Blows smoke rings. Very proud.",
+    "sightText": "Look at my smoke ring! LOOK at it! ...Hey, no bonking!",
+    "cleanText": "Why am I holding this flag? Whose flag is this?"
+  },
+  {
+    "id": "dragons-zoomling",
+    "name": "Zoomling",
+    "sprite": "dragons-zoomling",
+    "maxHealth": 44,
+    "attack": 7,
+    "defense": 0,
+    "speed": 60,
+    "behavior": "charge",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 150, "width": 28, "windupMs": 600, "recoverMs": 1000, "knockback": 32 },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [{ "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }],
+    "description": "A tiny red dragon who is always late. Zooms in a line. Step aside!",
+    "sightText": "Can't stop! Late! Late for... what am I late for?",
+    "cleanText": "I was zooming for HIM? I'd rather zoom for tacos."
+  },
+  {
+    "id": "dragons-snoozling",
+    "name": "Snoozling",
+    "sprite": "dragons-snoozling",
+    "maxHealth": 60,
+    "attack": 7,
+    "defense": 0,
+    "speed": 18,
+    "behavior": "chase",
+    "attackSpec": { "kind": "burst", "damageMult": 1, "range": 56, "width": 56, "windupMs": 1100, "recoverMs": 1200, "knockback": 24 },
+    "sightRange": 180,
+    "points": 1,
+    "drops": [{ "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }],
+    "description": "A sleepy lavender dragon. Snores so hard it knocks you over.",
+    "sightText": "Zzz... I am awake. I am VERY awake. Zzz...",
+    "cleanText": "I had the oddest dream. A big green nose was in it."
+  },
+  {
+    "id": "dragons-lidling",
+    "name": "Lidling",
+    "sprite": "dragons-lidling",
+    "maxHealth": 50,
+    "attack": 7,
+    "defense": 1,
+    "speed": 55,
+    "behavior": "chase",
+    "attackSpec": { "kind": "arc", "damageMult": 1, "range": 26, "width": 90, "windupMs": 600, "recoverMs": 900, "knockback": 20 },
+    "sightRange": 200,
+    "points": 1,
+    "drops": [{ "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }],
+    "description": "A polite green dragon with a saucepan lid. Bangs it like a gong.",
+    "sightText": "Sorry! So sorry! I have to bonk you. CLANG! Sorry!",
+    "cleanText": "I should give this lid back to the inn. Sorry, lid."
+  },
+  {
+    "id": "dragons-flitling",
+    "name": "Flitling",
+    "sprite": "dragons-flitling",
+    "maxHealth": 28,
+    "attack": 6,
+    "defense": 0,
+    "speed": 85,
+    "behavior": "chase",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 40, "width": 16, "windupMs": 450, "recoverMs": 1300, "knockback": 12 },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [{ "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }],
+    "description": "A pink dragon who never lands. Swoops down, then flutters off.",
+    "sightText": "Wheee! Up here! ...Oh. I am meant to bonk you.",
+    "cleanText": "My wings feel like MY wings again. Wheee!"
+  },
+  {
+    "id": "dragons-great-sootling",
+    "name": "Great Sootling",
+    "sprite": "dragons-great-sootling",
+    "maxHealth": 640,
+    "attack": 7,
+    "defense": 1,
+    "speed": 30,
+    "behavior": "boss",
+    "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 240, "width": 20, "windupMs": 800, "recoverMs": 1000, "knockback": 16, "projectileSpeed": 110 },
+    "sightRange": 220,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "projectile", "damageMult": 1.2, "range": 260, "width": 24, "windupMs": 700, "recoverMs": 900, "knockback": 20, "projectileSpeed": 140 },
+        "summon": { "monsterId": "dragons-sootling", "count": 2 },
+        "text": "Rings! Rings for everyone! BIG ones!"
+      }
+    ],
+    "points": 4,
+    "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 2, "max": 3 }],
+    "description": "The biggest Sootling, with a soot moustache. Blows rings as big as you.",
+    "sightText": "Admire my moustache. It is made of SMOKE.",
+    "cleanText": "My moustache! It was only ever soot, was it?"
+  },
+  {
+    "id": "dragons-great-flitling",
+    "name": "Great Flitling",
+    "sprite": "dragons-great-flitling",
+    "maxHealth": 760,
+    "attack": 8,
+    "defense": 1,
+    "speed": 70,
+    "behavior": "boss",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 30, "width": 20, "windupMs": 500, "recoverMs": 800, "knockback": 16 },
+    "sightRange": 200,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "thrust", "damageMult": 1.1, "range": 34, "width": 24, "windupMs": 500, "recoverMs": 800, "knockback": 18 },
+        "summon": { "monsterId": "dragons-flitling", "count": 2 },
+        "text": "Swoop squad! SWOOP!"
+      }
+    ],
+    "points": 4,
+    "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 2, "max": 3 }],
+    "description": "A big pink dragon with enormous wings. Lands only to bonk.",
+    "sightText": "I have the biggest wings on the whole hill. Watch!",
+    "cleanText": "I can land! I forgot I could land. Ground is nice."
+  },
+  {
+    "id": "dragons-great-snoozling",
+    "name": "Great Snoozling",
+    "sprite": "dragons-great-snoozling",
+    "maxHealth": 560,
+    "attack": 6,
+    "defense": 1,
+    "speed": 0,
+    "behavior": "boss",
+    "attackSpec": { "kind": "burst", "damageMult": 1, "range": 80, "width": 80, "windupMs": 1300, "recoverMs": 1300, "knockback": 24 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "burst", "damageMult": 1.1, "range": 80, "width": 80, "windupMs": 1200, "recoverMs": 1300, "knockback": 28 },
+        "summon": { "monsterId": "dragons-snoozling", "count": 2 },
+        "text": "Snoozlings... come and nap... on them..."
+      }
+    ],
+    "points": 4,
+    "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 2, "max": 3 }],
+    "description": "The oldest Snoozling, under a patchwork quilt. Snores like thunder.",
+    "sightText": "Do not wake me. I sleep on these stairs. On purpose.",
+    "cleanText": "Have I been on the stairs all week? Oh, my back!"
+  },
+  {
+    "id": "dragons-grumblesnore",
+    "name": "Grumblesnore",
+    "sprite": "dragons-grumblesnore",
+    "maxHealth": 2200,
+    "attack": 5,
+    "defense": 4,
+    "speed": 40,
+    "behavior": "boss",
+    "attackSpec": { "kind": "arc", "damageMult": 1, "range": 90, "width": 140, "windupMs": 800, "recoverMs": 900, "knockback": 48 },
+    "sightRange": 300,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 75,
+        "attack": { "kind": "projectile", "damageMult": 1, "range": 260, "width": 20, "windupMs": 900, "recoverMs": 800, "knockback": 32, "projectileSpeed": 120 },
+        "summon": { "monsterId": "dragons-sootling", "count": 2 },
+        "text": "ah... ah... AH-BLOOP!"
+      },
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "burst", "damageMult": 1, "range": 110, "width": 110, "windupMs": 1200, "recoverMs": 1000, "knockback": 64 },
+        "summon": { "monsterId": "dragons-zoomling", "count": 2 },
+        "text": "This is MY hill. I was asleep on it FIRST."
+      },
+      {
+        "atHealthPctBelow": 20,
+        "attack": { "kind": "burst", "damageMult": 1.1, "range": 60, "width": 60, "windupMs": 1400, "recoverMs": 1000, "knockback": 72 },
+        "summon": { "monsterId": "dragons-lidling", "count": 2 },
+        "text": "I am NOT sleepy. *yawn* YOU are sleepy."
+      }
+    ],
+    "points": 10,
+    "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 3, "max": 5 }],
+    "description": "A huge mossy dragon the clean bell woke up. Grumpy. VERY grumpy.",
+    "sightText": "WHO rang that bell? It went right up my NOSE!",
+    "cleanText": "...Has anyone got a hanky? A big one?",
+    "goneWhen": { "questDone": "dragons-q-big" }
+  }
+]

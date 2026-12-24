@@ -1,0 +1,23 @@
+[
+  {
+    "id": "dragons-scale",
+    "name": "Shed Scale",
+    "icon": "dragons-scale",
+    "description": "A scale a little dragon shook off. Shiny, and it smells a bit of toast.",
+    "sell": 3
+  },
+  {
+    "id": "dragons-shell",
+    "name": "Toasted Shell",
+    "icon": "dragons-shell",
+    "description": "A taco shell a Sootling toasted. Crunchy on purpose.",
+    "sell": 2
+  },
+  {
+    "id": "dragons-pepper",
+    "name": "Hill Pepper",
+    "icon": "dragons-pepper",
+    "description": "A small red pepper from Snorehill. Hot, but friendly.",
+    "sell": 2
+  }
+]

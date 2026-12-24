@@ -1,0 +1,1576 @@
+{
+  "dragons-egg-nest": {
+    "sheet": "art/things/dragons-egg-nest.png",
+    "frameW": 48,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-feast-table": {
+    "sheet": "art/things/dragons-feast-table.png",
+    "frameW": 128,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-flag": {
+    "sheet": "art/things/dragons-flag.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      }
+    }
+  },
+  "dragons-flag-taco": {
+    "sheet": "art/things/dragons-flag-taco.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      }
+    }
+  },
+  "dragons-flitling": {
+    "sheet": "art/monsters/dragons-flitling.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-flitling-free": {
+    "sheet": "art/monsters/dragons-flitling-free.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 6
+      },
+      "shake": {
+        "row": 8,
+        "frames": 4,
+        "fps": 8
+      },
+      "fly": {
+        "row": 9,
+        "frames": 3,
+        "fps": 6
+      }
+    }
+  },
+  "dragons-giant-peg": {
+    "sheet": "art/things/dragons-giant-peg.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-giant-taco": {
+    "sheet": "art/things/dragons-giant-taco.png",
+    "frameW": 64,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-great-flitling": {
+    "sheet": "art/monsters/dragons-great-flitling.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-great-snoozling": {
+    "sheet": "art/monsters/dragons-great-snoozling.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-great-sootling": {
+    "sheet": "art/monsters/dragons-great-sootling.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-grumblesnore": {
+    "sheet": "art/monsters/dragons-grumblesnore.png",
+    "frameW": 192,
+    "frameH": 192,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      },
+      "sneeze": {
+        "row": 8,
+        "frames": 3,
+        "fps": 3
+      }
+    }
+  },
+  "dragons-hanky": {
+    "sheet": "art/things/dragons-hanky.png",
+    "frameW": 64,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-lettuce-bowl": {
+    "sheet": "art/things/dragons-lettuce-bowl.png",
+    "frameW": 64,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-lid": {
+    "sheet": "art/things/dragons-lid.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-lidling": {
+    "sheet": "art/monsters/dragons-lidling.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-lidling-free": {
+    "sheet": "art/monsters/dragons-lidling-free.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 6
+      },
+      "shake": {
+        "row": 8,
+        "frames": 4,
+        "fps": 8
+      },
+      "fly": {
+        "row": 9,
+        "frames": 3,
+        "fps": 6
+      }
+    }
+  },
+  "dragons-mallow": {
+    "sheet": "art/things/dragons-mallow.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-pepper-bush": {
+    "sheet": "art/gathers/dragons-pepper-bush.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "ready": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "spent": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-pillow": {
+    "sheet": "art/things/dragons-pillow.png",
+    "frameW": 48,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-plate": {
+    "sheet": "art/things/dragons-plate.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-quilt-heap": {
+    "sheet": "art/things/dragons-quilt-heap.png",
+    "frameW": 64,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-round-door": {
+    "sheet": "art/things/dragons-round-door.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    },
+    "bakedShadow": true
+  },
+  "dragons-scorched-rug": {
+    "sheet": "art/things/dragons-scorched-rug.png",
+    "frameW": 64,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    },
+    "bakedShadow": true
+  },
+  "dragons-shell-rack": {
+    "sheet": "art/gathers/dragons-shell-rack.png",
+    "frameW": 64,
+    "frameH": 40,
+    "anims": {
+      "ready": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "spent": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-sign-right": {
+    "sheet": "art/things/dragons-sign-right.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-sign-up": {
+    "sheet": "art/things/dragons-sign-up.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-snoozling": {
+    "sheet": "art/monsters/dragons-snoozling.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-snoozling-free": {
+    "sheet": "art/monsters/dragons-snoozling-free.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 6
+      },
+      "shake": {
+        "row": 8,
+        "frames": 4,
+        "fps": 8
+      },
+      "fly": {
+        "row": 9,
+        "frames": 3,
+        "fps": 6
+      }
+    }
+  },
+  "dragons-snorehill": {
+    "sheet": "art/things/dragons-snorehill.png",
+    "frameW": 256,
+    "frameH": 128,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    },
+    "bakedShadow": true
+  },
+  "dragons-sock-club": {
+    "sheet": "art/things/dragons-sock-club.png",
+    "frameW": 64,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-sootling": {
+    "sheet": "art/monsters/dragons-sootling.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-sootling-free": {
+    "sheet": "art/monsters/dragons-sootling-free.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 6
+      },
+      "shake": {
+        "row": 8,
+        "frames": 4,
+        "fps": 8
+      },
+      "fly": {
+        "row": 9,
+        "frames": 3,
+        "fps": 6
+      }
+    }
+  },
+  "dragons-taco": {
+    "sheet": "art/things/dragons-taco.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-zoomling": {
+    "sheet": "art/monsters/dragons-zoomling.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-zoomling-free": {
+    "sheet": "art/monsters/dragons-zoomling-free.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 2,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 6
+      },
+      "shake": {
+        "row": 8,
+        "frames": 4,
+        "fps": 8
+      },
+      "fly": {
+        "row": 9,
+        "frames": 3,
+        "fps": 6
+      }
+    }
+  },
+  "fx-dragons-bubble": {
+    "sheet": "art/fx/dragons-bubble.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "play": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      }
+    }
+  },
+  "fx-dragons-clang": {
+    "sheet": "art/fx/dragons-clang.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "play": {
+        "row": 0,
+        "frames": 4,
+        "fps": 12
+      }
+    }
+  },
+  "fx-dragons-smoke-ring": {
+    "sheet": "art/fx/dragons-smoke-ring.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "play": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6
+      }
+    }
+  },
+  "fx-dragons-swirl": {
+    "sheet": "art/fx/dragons-swirl.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "play": {
+        "row": 0,
+        "frames": 4,
+        "fps": 8
+      }
+    }
+  },
+  "fx-dragons-swirl-pop": {
+    "sheet": "art/fx/dragons-swirl-pop.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "play": {
+        "row": 0,
+        "frames": 4,
+        "fps": 12
+      }
+    }
+  },
+  "fx-dragons-zeds": {
+    "sheet": "art/fx/dragons-zeds.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "play": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      }
+    }
+  },
+  "npc-dragons-grumblesnore": {
+    "sheet": "art/npcs/dragons-grumblesnore-calm.png",
+    "frameW": 192,
+    "frameH": 192,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 2,
+        "fps": 1
+      }
+    }
+  }
+}

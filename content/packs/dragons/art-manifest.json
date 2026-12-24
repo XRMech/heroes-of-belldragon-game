@@ -1,0 +1,238 @@
+[
+  {
+    "path": "art/fx/dragons-bubble.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/fx/dragons-clang.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/fx/dragons-smoke-ring.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/fx/dragons-swirl-pop.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/fx/dragons-swirl.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/fx/dragons-zeds.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/gathers/dragons-pepper-bush.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/gathers/dragons-shell-rack.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/icons/dragons-pepper.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/icons/dragons-scale.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/icons/dragons-shell.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-flitling-free.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-flitling.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-great-flitling.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-great-snoozling.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-great-sootling.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-grumblesnore.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-lidling-free.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-lidling.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-snoozling-free.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-snoozling.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-sootling-free.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-sootling.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-zoomling-free.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/monsters/dragons-zoomling.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/npcs/dragons-grumblesnore-calm.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/show/feast-stage.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-egg-nest.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-feast-table.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-flag-taco.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-flag.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-giant-peg.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-giant-taco.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-hanky.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-lettuce-bowl.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-lid.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-mallow.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-pillow.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-plate.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-quilt-heap.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-round-door.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-scorched-rug.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-sign-right.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-sign-up.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-snorehill.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-sock-club.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/things/dragons-taco.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/tiles/hill.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "audio/music/nest.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/snooze.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/trail.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/sfx/dragons-clang.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
+    "path": "audio/sfx/dragons-crunch.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/dragons-flap.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/dragons-pop.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
+    "path": "audio/sfx/dragons-roar.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
+    "path": "audio/sfx/dragons-shake.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/dragons-sneeze.ogg",
+    "source": "bart-squeak-toy"
+  },
+  {
+    "path": "audio/sfx/dragons-snore.ogg",
+    "source": "kenney-rpg-audio"
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "id": "dragons-q-rumble",
+    "title": "What Was That?",
+    "giverNpcId": "elder",
+    "askText": "Did you feel that rumble when the bell rang? There is a little dragon in our fountain. Go and ask it why!",
+    "remindText": "The little dragon is in the fountain, steaming. Go and say hello.",
+    "thanksText": "A big dragon called Grumblesnore, on Snorehill? Oh dear. The trail north of the meadow is open now. Be gentle.",
+    "requires": ["q-bell"],
+    "objectives": [{ "kind": "talk", "npcId": "dragons-puff" }],
+    "reward": { "points": 1, "materials": {}, "coins": 5 }
+  },
+  {
+    "id": "dragons-q-turnips",
+    "title": "Turnip Trouble",
+    "giverNpcId": "farmer",
+    "askText": "Little red dragons keep zooming through my turnips! Stand with me while they come. Three times, I bet.",
+    "remindText": "Here they come! Keep them off my turnips. Gently!",
+    "thanksText": "They zoomed off home with ordinary eyes! My turnips are only a little bit flat.",
+    "failText": "Oof. They flattened me AND the turnips. Shall we try again?",
+    "requires": ["dragons-q-rumble"],
+    "objectives": [{ "kind": "protect", "npcId": "farmer", "monsterId": "dragons-zoomling", "waves": 3, "perWave": 1 }],
+    "reward": { "points": 2, "materials": { "herb": 2 }, "coins": 8 }
+  },
+  {
+    "id": "dragons-q-lids",
+    "title": "Lids, Not Bells",
+    "giverNpcId": "bellkeeper",
+    "askText": "Polite little dragons keep banging saucepan lids at my bell practice. Stay with me while they come, please.",
+    "remindText": "CLANG! There they go again. Keep them away from me, please.",
+    "thanksText": "They said sorry eleven times and went home. So polite. So loud.",
+    "failText": "My ears are ringing. Not in a good way. Shall we try that again?",
+    "requires": ["dragons-q-rumble"],
+    "objectives": [{ "kind": "protect", "npcId": "bellkeeper", "monsterId": "dragons-lidling", "waves": 3, "perWave": 1 }],
+    "reward": { "points": 2, "materials": { "silk": 2 }, "coins": 8 }
+  },
+  {
+    "id": "dragons-q-trail",
+    "title": "Scout the Trail",
+    "giverNpcId": "scout",
+    "askText": "I need a scout on Toasty Trail. Get as far as Wobble Gorge and I will draw it on my map.",
+    "remindText": "Wobble Gorge is at the top of Toasty Trail, past the big Sootling.",
+    "thanksText": "Wobble Gorge! With gaps in it! I am drawing it now. The gaps are the best bit.",
+    "requires": ["dragons-q-rumble"],
+    "objectives": [{ "kind": "reach", "areaId": "dragons-gorge" }],
+    "reward": { "points": 2, "materials": {}, "coins": 10 }
+  },
+  {
+    "id": "dragons-q-soot",
+    "title": "Pop the Swirls",
+    "giverNpcId": "dragons-ash",
+    "askText": "My family still has the Grumble. Bonk four Sootlings gently for me. The swirls pop, I promise.",
+    "remindText": "Four Sootlings, please. Gently. They are toasting everything.",
+    "thanksText": "They are themselves again! They are saying sorry to the grass. It was very toasted.",
+    "requires": ["dragons-q-rumble"],
+    "objectives": [{ "kind": "defeat", "monsterId": "dragons-sootling", "count": 4 }],
+    "reward": { "points": 2, "materials": { "dragons-pepper": 1 }, "coins": 8 }
+  },
+  {
+    "id": "dragons-q-shells",
+    "title": "Toasty Shells",
+    "giverNpcId": "baker",
+    "askText": "The Sootlings toasted every taco shell on the hill. Perfectly! Bring me six for the bakery?",
+    "remindText": "Shells sit on racks up on the trail and in the gorge. Six, please.",
+    "thanksText": "Six perfect shells. Golden. Crunchy. I may have eaten one already. Five is plenty.",
+    "requires": ["dragons-q-rumble"],
+    "objectives": [{ "kind": "collect", "materialId": "dragons-shell", "count": 6 }],
+    "reward": { "points": 2, "materials": { "petal": 2 }, "coins": 10 }
+  },
+  {
+    "id": "dragons-q-peppers",
+    "title": "Hill Peppers",
+    "giverNpcId": "cook",
+    "askText": "Snorehill peppers are the best for tacos. Bring me four and I will start cooking something BIG.",
+    "remindText": "Pepper bushes grow up on Toasty Trail. Four peppers, please.",
+    "thanksText": "Four peppers! Hot, but friendly. Just like me. Now, where is my biggest pan?",
+    "requires": ["dragons-q-rumble"],
+    "objectives": [{ "kind": "collect", "materialId": "dragons-pepper", "count": 4 }],
+    "reward": { "points": 2, "materials": {}, "coins": 10 }
+  },
+  {
+    "id": "dragons-q-lullaby",
+    "title": "Lullaby",
+    "giverNpcId": "dragons-granny",
+    "askText": "I will sing the old lullaby. Swirly-eyed Snoozlings will come to stop me. Keep them off until I finish?",
+    "remindText": "La la loo... keep them off me, dear. La la loo...",
+    "thanksText": "There. Everyone sleeps properly now. The tunnel up to Snorehill Top is open.",
+    "failText": "Oh dear, I lost the tune. Shall we start again from the first verse?",
+    "requires": ["dragons-q-rumble"],
+    "objectives": [{ "kind": "protect", "npcId": "dragons-granny", "monsterId": "dragons-snoozling", "waves": 3, "perWave": 2 }],
+    "reward": { "points": 3, "materials": { "dragons-scale": 2 }, "coins": 12 }
+  },
+  {
+    "id": "dragons-q-big",
+    "title": "The Big Dragon",
+    "giverNpcId": "dragons-granny",
+    "askText": "Grumblesnore is up on Snorehill Top. Bonk his Grumble out of him, and every little dragon goes free.",
+    "remindText": "The tunnel up to Snorehill Top is just behind me, dears. Mind his tail.",
+    "thanksText": "Every little dragon is free! And the big one wanted a hanky. Dark Lord Evil sent a peg instead.",
+    "requires": ["dragons-q-lullaby"],
+    "objectives": [{ "kind": "defeat", "monsterId": "dragons-grumblesnore", "count": 1 }],
+    "reward": { "points": 3, "materials": { "dragons-scale": 3 }, "coins": 20 }
+  },
+  {
+    "id": "dragons-q-feast",
+    "title": "Taco Night",
+    "giverNpcId": "cook",
+    "askText": "Shells, peppers, and a hill full of hungry dragons. Tell Elder Maren to ring the bell. It is TACO NIGHT!",
+    "remindText": "Go on, tell Elder Maren! I cannot hold these tacos much longer.",
+    "thanksText": "Tacos for everyone! Even the big one. Especially the big one. CRUNCH!",
+    "requires": ["dragons-q-big", "dragons-q-shells", "dragons-q-peppers"],
+    "objectives": [{ "kind": "talk", "npcId": "elder" }],
+    "reward": { "points": 3, "materials": {}, "coins": 20 }
+  }
+]

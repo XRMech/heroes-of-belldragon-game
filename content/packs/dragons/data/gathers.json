@@ -1,0 +1,24 @@
+[
+  {
+    "id": "dragons-shell-rack",
+    "name": "Shell Rack",
+    "sprite": "dragons-shell-rack",
+    "materialId": "dragons-shell",
+    "min": 1,
+    "max": 2,
+    "respawnMs": 60000
+  },
+  {
+    "id": "dragons-pepper-bush",
+    "name": "Pepper Bush",
+    "sprite": "dragons-pepper-bush",
+    "materialId": "dragons-pepper",
+    "min": 1,
+    "max": 1,
+    "respawnMs": 60000,
+    "finds": [
+      { "weight": 80 },
+      { "weight": 20, "text": "A pepper winked at you. Peppers do not wink. Probably." }
+    ]
+  }
+]

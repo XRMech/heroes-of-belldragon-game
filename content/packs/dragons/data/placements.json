@@ -1,0 +1,67 @@
+[
+  {
+    "id": "dragons-way-in",
+    "areaId": "meadow",
+    "kind": "exit",
+    "rect": { "x": 704, "y": 32, "w": 96, "h": 32 },
+    "toAreaId": "dragons-trail",
+    "toSpawn": "from-meadow",
+    "requiresQuestId": "dragons-q-rumble"
+  },
+  {
+    "id": "dragons-way-back",
+    "areaId": "meadow",
+    "kind": "player-spawn",
+    "name": "from-trail",
+    "pos": { "x": 752, "y": 112 }
+  },
+  {
+    "id": "dragons-meadow-sign",
+    "areaId": "meadow",
+    "kind": "npc-spawn",
+    "npcId": "dragons-sign-meadow",
+    "pos": { "x": 848, "y": 112 }
+  },
+  {
+    "id": "dragons-fountain",
+    "areaId": "village",
+    "kind": "npc-spawn",
+    "npcId": "dragons-puff",
+    "pos": { "x": 656, "y": 688 }
+  },
+  {
+    "id": "dragons-bell-flag",
+    "areaId": "village",
+    "kind": "npc-spawn",
+    "npcId": "dragons-flag",
+    "pos": { "x": 496, "y": 400 }
+  },
+  {
+    "id": "dragons-zip-spot",
+    "areaId": "village",
+    "kind": "npc-spawn",
+    "npcId": "dragons-zip",
+    "pos": { "x": 400, "y": 848 }
+  },
+  {
+    "id": "dragons-flutter-spot",
+    "areaId": "village",
+    "kind": "npc-spawn",
+    "npcId": "dragons-flutter",
+    "pos": { "x": 752, "y": 432 }
+  },
+  {
+    "id": "dragons-tink-spot",
+    "areaId": "woods",
+    "kind": "npc-spawn",
+    "npcId": "dragons-tink",
+    "pos": { "x": 528, "y": 1040 }
+  },
+  {
+    "id": "dragons-nodkin-spot",
+    "areaId": "fields",
+    "kind": "npc-spawn",
+    "npcId": "dragons-nodkin",
+    "pos": { "x": 464, "y": 272 }
+  }
+]

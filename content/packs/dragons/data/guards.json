@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dragons-trail-guard",
+    "areaId": "dragons-trail",
+    "monsterId": "dragons-great-sootling",
+    "pos": { "x": 752, "y": 400 },
+    "chest": { "pos": { "x": 688, "y": 272 }, "materials": { "dragons-scale": 2, "dragons-pepper": 2, "herb": 2 } },
+    "gate": { "x": 640, "y": 128, "w": 224, "h": 32 }
+  },
+  {
+    "id": "dragons-gorge-guard",
+    "areaId": "dragons-gorge",
+    "monsterId": "dragons-great-flitling",
+    "pos": { "x": 1936, "y": 496 },
+    "chest": { "pos": { "x": 1808, "y": 528 }, "materials": { "dragons-scale": 2, "dragons-shell": 2, "wing": 2 } },
+    "gate": { "x": 2080, "y": 448, "w": 32, "h": 96 }
+  },
+  {
+    "id": "dragons-snooze-guard",
+    "areaId": "dragons-snooze",
+    "monsterId": "dragons-great-snoozling",
+    "pos": { "x": 1424, "y": 464 },
+    "chest": { "pos": { "x": 1296, "y": 496 }, "materials": { "dragons-scale": 3, "silk": 2 } },
+    "gate": { "x": 1504, "y": 416, "w": 32, "h": 96 }
+  }
+]

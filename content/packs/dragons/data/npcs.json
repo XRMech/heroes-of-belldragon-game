@@ -1,0 +1,274 @@
+[
+  {
+    "id": "dragons-puff",
+    "name": "Puff",
+    "sprite": "dragons-sootling-free",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "I got away! The big dragon's Grumble missed me. I hid in your fountain. It is very wet.",
+      "When your bell went DONG, it woke Grumblesnore on Snorehill. Right up his nose, he says.",
+      "He did the Grumble. Swirly eyes on all my friends. Now they do whatever he grumbles.",
+      "Bonk them gently. The swirl pops like a bubble, and they are themselves again."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "dragons-q-feast" },
+        "lines": [
+          "Taco night was the best night. I had eleven. Twelve. Eleven and a bit.",
+          "I live in your fountain now. Elder Maren says it is fine if I stop steaming the fish."
+        ]
+      },
+      {
+        "when": { "questDone": "dragons-q-big" },
+        "lines": [
+          "Everyone is free! Grumblesnore just wanted to sleep. And a hanky. Mostly a hanky.",
+          "Gus Dragon is cooking something. It smells like peppers and toast. My favorite smells."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dragons-flag",
+    "name": "A Purple Flag",
+    "sprite": "dragons-flag",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "Someone stuck a purple flag by the bell. It smells of old socks and dragon breath.",
+      "It says GRUMBLSNORES HILL ALL OF IT. The spelling is not great."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "dragons-q-feast" },
+        "lines": ["Someone has painted over the flag. It says TACO NIGHT: TUESDAYS now."]
+      }
+    ]
+  },
+  {
+    "id": "dragons-sign-meadow",
+    "name": "Signpost",
+    "sprite": "dragons-sign-up",
+    "lines": ["North: Toasty Trail and Snorehill. Mind the smoke. Mind the toast."]
+  },
+  {
+    "id": "dragons-sign-trail",
+    "name": "Signpost",
+    "sprite": "dragons-sign-up",
+    "lines": ["North: Wobble Gorge. South: the meadow. Toast: everywhere."]
+  },
+  {
+    "id": "dragons-sign-gorge",
+    "name": "Signpost",
+    "sprite": "dragons-sign-right",
+    "lines": [
+      "East: the Snoozery. Hop the gaps, or take the bridges.",
+      "Please do not wobble. The gorge does enough wobbling for everyone."
+    ]
+  },
+  {
+    "id": "dragons-ash",
+    "name": "Ash",
+    "sprite": "dragons-sootling-free",
+    "lines": [
+      "Hello! I am Ash. I shook the Grumble off when I sneezed. Sneezing is very useful.",
+      "My brothers and sisters still have swirly eyes. They toast everything. Even the rocks.",
+      "The Great Sootling sits at the top of the trail. He is very proud of his moustache."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "dragons-q-soot" },
+        "lines": [
+          "My family is back! They are saying sorry to the grass. It was very toasted.",
+          "The shells on the racks are toasted perfectly, though. We are good at that bit."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dragons-rug",
+    "name": "Toasted Rug",
+    "sprite": "dragons-scorched-rug",
+    "lines": ["A picnic rug. One corner is toast. Someone had a picnic. Sort of."]
+  },
+  {
+    "id": "dragons-snorehill",
+    "name": "Snorehill",
+    "sprite": "dragons-snorehill",
+    "lines": [
+      "Snorehill. The mossy rock on top has a nose. Rocks do not have noses.",
+      "Every now and then the whole hill goes SNNNRRK. Then it goes quiet."
+    ]
+  },
+  {
+    "id": "dragons-door",
+    "name": "Round Door",
+    "sprite": "dragons-round-door",
+    "lines": ["A round door with a warm light behind it. It says COSY DEN. KNOCK SOFTLY."]
+  },
+  {
+    "id": "dragons-granny",
+    "name": "Granny Nod",
+    "sprite": "dragons-snoozling-free",
+    "lines": [
+      "I am the oldest Snoozling but one. The Grumble did not stick to me. Too many naps.",
+      "There is an old lullaby that sends us all to sleep properly. Grumble or no Grumble.",
+      "The Great one on the stairs is my cousin. He snores like thunder. Mind your ears."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "dragons-q-big" },
+        "lines": [
+          "Everyone is home and nobody has swirly eyes. That calls for a nap. A big one.",
+          "Come and sleep in the Cosy Den any time. Bring socks. The floor is chilly."
+        ]
+      },
+      {
+        "when": { "questDone": "dragons-q-lullaby" },
+        "lines": [
+          "The tunnel to the top is open. Grumblesnore is up there, in his nest.",
+          "He is not wicked, you know. Just very, very grumpy. Bonk the Grumble out of him."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dragons-quilts",
+    "name": "Quilt Heap",
+    "sprite": "dragons-quilt-heap",
+    "lines": ["A heap of quilts. Something in the middle of it is snoring very softly."]
+  },
+  {
+    "id": "dragons-den-snoozling",
+    "name": "Dozy",
+    "sprite": "dragons-snoozling-free",
+    "lines": [
+      "Shh. This is the Cosy Den. Nobody grumbles in here. Not even him.",
+      "Have a lie down on the rug. It is the best rug. I have tested every rug."
+    ]
+  },
+  {
+    "id": "dragons-grumble-calm",
+    "name": "Grumblesnore",
+    "sprite": "npc-dragons-grumblesnore",
+    "onlyWhen": { "questDone": "dragons-q-big" },
+    "lines": [
+      "Hmph. I am sorry about the Grumble. And the flags. And the toasting. Mostly the Grumble.",
+      "This peg is the best present I have had in four hundred years. Ring your bell. Go on.",
+      "I cannot smell a thing. It is LOVELY. I may sleep for another four hundred years."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "dragons-q-feast" },
+        "lines": [
+          "Tacos. I had never had a taco. I have now had three hundred. CRUNCH.",
+          "The little ones say I may come down for taco night. Tuesdays. I shall bring the peg."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dragons-peg",
+    "name": "Giant Peg",
+    "sprite": "dragons-giant-peg",
+    "lines": [
+      "The biggest clothes peg in Belldragon. A note is tied to it.",
+      "The note says: FOR THE NOSE. LENT, NOT GIVEN. D.L. EVIL."
+    ]
+  },
+  {
+    "id": "dragons-nodkin",
+    "name": "Nodkin",
+    "sprite": "dragons-snoozling-free",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "Shh. I ran all the way from Snorehill. Well. I walked. Slowly. With naps.",
+      "The big dragon woke up grumpy and did the Grumble. I slept through it. Lucky me.",
+      "The way to Snorehill is north of the meadow. Past the toast. You will see."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "dragons-q-feast" },
+        "lines": ["I am going to have a nap in these fields. A taco nap. The best kind."]
+      }
+    ]
+  },
+  {
+    "id": "dragons-zip",
+    "name": "Zip",
+    "sprite": "dragons-zoomling-free",
+    "onlyWhen": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "I deliver bread for Baker Pia now! Zoom zoom. The loaves arrive very fast and a bit warm.",
+      "Still late, though. Always late. Pia says early bread is overrated."
+    ]
+  },
+  {
+    "id": "dragons-flutter",
+    "name": "Flutter",
+    "sprite": "dragons-flitling-free",
+    "onlyWhen": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "I fly the post now! Letters, parcels, and one very surprised cat. She asked for it.",
+      "Elder Maren says the village needs a sky-watcher. I am watching the sky. It is up there."
+    ]
+  },
+  {
+    "id": "dragons-tink",
+    "name": "Tink",
+    "sprite": "dragons-lidling-free",
+    "onlyWhen": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "I help Bellkeeper Sela now. I bang my lid at noon. Sorry. I mean CLANG at noon.",
+      "Sela says a lid is not a bell. It is a little bit of a bell. Sorry."
+    ]
+  },
+  {
+    "id": "dragons-mallow",
+    "name": "Toasted Marshmallow",
+    "sprite": "dragons-mallow",
+    "lines": [
+      "Hello! I am a marshmallow. A Sootling sneezed on me.",
+      "I used to be white and fluffy. Now I am golden and crispy. I feel VERY fancy.",
+      "Please do not eat me. I am a signpost now. That way is Wobble Gorge. I think."
+    ]
+  },
+  {
+    "id": "dragons-egg-nest",
+    "name": "Cliff Nest",
+    "sprite": "dragons-egg-nest",
+    "lines": [
+      "A nest made of twigs and one odd sock. A big speckled egg sits in it.",
+      "The egg wobbles. A tiny voice inside says: NOT YET! I am having a nap!",
+      "Somebody has hopped the gap at the end of this path. There is a smell of tacos over there."
+    ]
+  },
+  {
+    "id": "dragons-pillow",
+    "name": "Snoring Pillow",
+    "sprite": "dragons-pillow",
+    "lines": [
+      "A very squashy pillow. It is snoring.",
+      "It mumbles: five more minutes... five more weeks...",
+      "Someone has drawn a face on it. The face is asleep too."
+    ]
+  },
+  {
+    "id": "dragons-sock-club",
+    "name": "Odd Sock Club",
+    "sprite": "dragons-sock-club",
+    "lines": [
+      "A heap of odd socks. Not one of them has a partner.",
+      "A note on top says: ODD SOCK CLUB. NO PAIRS ALLOWED.",
+      "The pink sock with googly eyes is the president. It looks very proud."
+    ]
+  },
+  {
+    "id": "dragons-hanky",
+    "name": "Giant Hanky",
+    "sprite": "dragons-hanky",
+    "lines": [
+      "Grumblesnore's hanky. It is as big as a bedsheet.",
+      "It is pegged up to dry. It is not dry. It will never be dry.",
+      "A label in the corner says: IF FOUND, PLEASE DO NOT GIVE BACK."
+    ]
+  }
+]
