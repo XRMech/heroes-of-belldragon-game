@@ -51,6 +51,26 @@
     "safe": false,
     "mapPos": { "x": 0.22, "y": 0.06 },
     "arriveText": "A nest as big as the village green. Something in it is breathing.",
-    "hearts": { "amount": 15, "chancePct": 15, "hurtChancePct": 50, "hurtBelowPct": 50, "lifeMs": 15000 }
+    "hearts": { "amount": 15, "chancePct": 15, "hurtChancePct": 50, "hurtBelowPct": 50, "lifeMs": 15000 },
+    "helpers": [
+      {
+        "npcId": "dragons-rim-soot",
+        "pos": { "x": 112, "y": 304 },
+        "when": { "flag": "guard:dragons-trail-guard" },
+        "everyMs": 20000
+      },
+      {
+        "npcId": "dragons-rim-flit",
+        "pos": { "x": 944, "y": 304 },
+        "when": { "flag": "guard:dragons-gorge-guard" },
+        "everyMs": 20000
+      },
+      {
+        "npcId": "dragons-rim-snooze",
+        "pos": { "x": 112, "y": 560 },
+        "when": { "flag": "guard:dragons-snooze-guard" },
+        "everyMs": 20000
+      }
+    ]
   }
 ]

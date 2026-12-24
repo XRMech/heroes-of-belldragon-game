@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "dragons-ring",
+    "name": "Smoke Ring",
+    "description": "Puff blows a slow smoke ring at the nearest monster. It stops to watch it go by.",
+    "icon": "art/icons/skill-dragons-ring.png",
+    "cooldownMs": 8000,
+    "effect": { "kind": "stun", "radius": 140, "durationMs": 1400, "nearestOnly": true, "damageMult": 0.4 }
+  }
+]

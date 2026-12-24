@@ -229,8 +229,8 @@
      "type": "monster-spawn",
      "visible": true,
      "width": 0,
-     "x": 336,
-     "y": 784,
+     "x": 400,
+     "y": 848,
      "point": true,
      "properties": [
       {
@@ -246,7 +246,7 @@
       {
        "name": "radius",
        "type": "int",
-       "value": 48
+       "value": 40
       }
      ]
     },
@@ -409,6 +409,35 @@
      "id": 18,
      "name": "",
      "rotation": 0,
+     "type": "monster-spawn",
+     "visible": true,
+     "width": 0,
+     "x": 1168,
+     "y": 656,
+     "point": true,
+     "properties": [
+      {
+       "name": "monsterId",
+       "type": "string",
+       "value": "dragons-lidling"
+      },
+      {
+       "name": "count",
+       "type": "int",
+       "value": 2
+      },
+      {
+       "name": "radius",
+       "type": "int",
+       "value": 40
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 19,
+     "name": "",
+     "rotation": 0,
      "type": "gather-spawn",
      "visible": true,
      "width": 0,
@@ -425,7 +454,7 @@
     },
     {
      "height": 0,
-     "id": 19,
+     "id": 20,
      "name": "",
      "rotation": 0,
      "type": "gather-spawn",
@@ -444,7 +473,7 @@
     },
     {
      "height": 0,
-     "id": 20,
+     "id": 21,
      "name": "",
      "rotation": 0,
      "type": "gather-spawn",
@@ -463,7 +492,7 @@
     },
     {
      "height": 0,
-     "id": 21,
+     "id": 22,
      "name": "",
      "rotation": 0,
      "type": "gather-spawn",
@@ -482,7 +511,7 @@
     },
     {
      "height": 0,
-     "id": 22,
+     "id": 23,
      "name": "",
      "rotation": 0,
      "type": "gather-spawn",
@@ -508,7 +537,7 @@
   }
  ],
  "nextlayerid": 5,
- "nextobjectid": 23,
+ "nextobjectid": 24,
  "orientation": "orthogonal",
  "renderorder": "right-down",
  "tiledversion": "1.12.2",

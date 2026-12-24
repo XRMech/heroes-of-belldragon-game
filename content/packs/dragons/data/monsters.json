@@ -14,7 +14,16 @@
     "drops": [{ "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }],
     "description": "A little soot dragon with the Grumble. Blows smoke rings. Very proud.",
     "sightText": "Look at my smoke ring! LOOK at it! ...Hey, no bonking!",
-    "cleanText": "Why am I holding this flag? Whose flag is this?"
+    "cleanText": "Why am I holding this flag? Whose flag is this?",
+    "shotSprite": "fx-dragons-smoke-ring",
+    "freed": {
+      "sprite": "dragons-sootling-free",
+      "lines": [
+        "Can I help? I do excellent rings. Eight out of ten.",
+        "Home for a nap. Wake me if anyone wants a ring.",
+        "I'm off to cheer! Watch THIS cheer!"
+      ]
+    }
   },
   {
     "id": "dragons-zoomling",
@@ -31,7 +40,15 @@
     "drops": [{ "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }],
     "description": "A tiny red dragon who is always late. Zooms in a line. Step aside!",
     "sightText": "Can't stop! Late! Late for... what am I late for?",
-    "cleanText": "I was zooming for HIM? I'd rather zoom for tacos."
+    "cleanText": "I was zooming for HIM? I'd rather zoom for tacos.",
+    "freed": {
+      "sprite": "dragons-zoomling-free",
+      "lines": [
+        "Sorry-sorry-sorry! Can I help? I'm FAST at helping!",
+        "Home! For a nap! A fast nap! Sorry!",
+        "I'll go and cheer! Sorry I bumped you! Twice!"
+      ]
+    }
   },
   {
     "id": "dragons-snoozling",
@@ -48,7 +65,15 @@
     "drops": [{ "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }],
     "description": "A sleepy lavender dragon. Snores so hard it knocks you over.",
     "sightText": "Zzz... I am awake. I am VERY awake. Zzz...",
-    "cleanText": "I had the oddest dream. A big green nose was in it."
+    "cleanText": "I had the oddest dream. A big green nose was in it.",
+    "freed": {
+      "sprite": "dragons-snoozling-free",
+      "lines": [
+        "Is it morning? I'll help. After a yawn.",
+        "Back to bed for me. Night night. Or day day.",
+        "Did I miss something? I'll go and cheer, quietly."
+      ]
+    }
   },
   {
     "id": "dragons-lidling",
@@ -65,7 +90,16 @@
     "drops": [{ "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }],
     "description": "A polite green dragon with a saucepan lid. Bangs it like a gong.",
     "sightText": "Sorry! So sorry! I have to bonk you. CLANG! Sorry!",
-    "cleanText": "I should give this lid back to the inn. Sorry, lid."
+    "cleanText": "I should give this lid back to the inn. Sorry, lid.",
+    "frontBlockPct": 60,
+    "freed": {
+      "sprite": "dragons-lidling-free",
+      "lines": [
+        "Oh, thank you. May I help? Politely?",
+        "I'll take this lid home. Then a nap. Excuse me.",
+        "I shall cheer for you. Ding! Ding! That's me."
+      ]
+    }
   },
   {
     "id": "dragons-flitling",
@@ -82,7 +116,16 @@
     "drops": [{ "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }],
     "description": "A pink dragon who never lands. Swoops down, then flutters off.",
     "sightText": "Wheee! Up here! ...Oh. I am meant to bonk you.",
-    "cleanText": "My wings feel like MY wings again. Wheee!"
+    "cleanText": "My wings feel like MY wings again. Wheee!",
+    "aloft": true,
+    "freed": {
+      "sprite": "dragons-flitling-free",
+      "lines": [
+        "I'll help! Secret: I'm good at helping. Don't tell!",
+        "Home for a nap. Shh, that's a secret too.",
+        "Off to cheer! I can't keep THAT a secret either!"
+      ]
+    }
   },
   {
     "id": "dragons-great-sootling",
@@ -107,23 +150,31 @@
     "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 2, "max": 3 }],
     "description": "The biggest Sootling, with a soot moustache. Blows rings as big as you.",
     "sightText": "Admire my moustache. It is made of SMOKE.",
-    "cleanText": "My moustache! It was only ever soot, was it?"
+    "cleanText": "My moustache! It was only ever soot, was it?",
+    "shotSprite": "fx-dragons-smoke-ring",
+    "freed": {
+      "lines": [
+        "I'll sit by the big nest and cheer. Biggest cheer!",
+        "Home. Nap. A big nap for a big dragon.",
+        "A ten out of ten bonk! I'll help up on the top!"
+      ]
+    }
   },
   {
     "id": "dragons-great-flitling",
     "name": "Great Flitling",
     "sprite": "dragons-great-flitling",
-    "maxHealth": 760,
+    "maxHealth": 320,
     "attack": 8,
     "defense": 1,
     "speed": 70,
     "behavior": "boss",
-    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 30, "width": 20, "windupMs": 500, "recoverMs": 800, "knockback": 16 },
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 30, "width": 20, "windupMs": 500, "recoverMs": 2000, "knockback": 16 },
     "sightRange": 200,
     "bossPattern": [
       {
         "atHealthPctBelow": 50,
-        "attack": { "kind": "thrust", "damageMult": 1.1, "range": 34, "width": 24, "windupMs": 500, "recoverMs": 800, "knockback": 18 },
+        "attack": { "kind": "thrust", "damageMult": 1.1, "range": 34, "width": 24, "windupMs": 500, "recoverMs": 2000, "knockback": 18 },
         "summon": { "monsterId": "dragons-flitling", "count": 2 },
         "text": "Swoop squad! SWOOP!"
       }
@@ -132,7 +183,15 @@
     "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 2, "max": 3 }],
     "description": "A big pink dragon with enormous wings. Lands only to bonk.",
     "sightText": "I have the biggest wings on the whole hill. Watch!",
-    "cleanText": "I can land! I forgot I could land. Ground is nice."
+    "cleanText": "I can land! I forgot I could land. Ground is nice.",
+    "aloft": true,
+    "freed": {
+      "lines": [
+        "I'll fly up to the nest and help. That's a promise!",
+        "Home for a nap. Secret nap. Everyone will know.",
+        "Up top I'll cheer for you! Shh! I mean HOORAY!"
+      ]
+    }
   },
   {
     "id": "dragons-great-snoozling",
@@ -157,7 +216,14 @@
     "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 2, "max": 3 }],
     "description": "The oldest Snoozling, under a patchwork quilt. Snores like thunder.",
     "sightText": "Do not wake me. I sleep on these stairs. On purpose.",
-    "cleanText": "Have I been on the stairs all week? Oh, my back!"
+    "cleanText": "Have I been on the stairs all week? Oh, my back!",
+    "freed": {
+      "lines": [
+        "I'll help, dears. I'll sit up top and hum nicely.",
+        "Off to bed. A proper bed. Not a stair.",
+        "Up to the nest I go. Somebody carry me? No? Fine."
+      ]
+    }
   },
   {
     "id": "dragons-grumblesnore",
@@ -195,6 +261,7 @@
     "description": "A huge mossy dragon the clean bell woke up. Grumpy. VERY grumpy.",
     "sightText": "WHO rang that bell? It went right up my NOSE!",
     "cleanText": "...Has anyone got a hanky? A big one?",
+    "shotSprite": "fx-dragons-bubble",
     "goneWhen": { "questDone": "dragons-q-big" }
   }
 ]

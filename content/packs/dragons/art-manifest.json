@@ -1,5 +1,9 @@
 [
   {
+    "path": "art/companions/dragons-puff-friend.png",
+    "source": "family-dragons"
+  },
+  {
     "path": "art/fx/dragons-bubble.png",
     "source": "family-dragons"
   },
@@ -41,6 +45,10 @@
   },
   {
     "path": "art/icons/dragons-shell.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/icons/skill-dragons-ring.png",
     "source": "family-dragons"
   },
   {

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "dragons-feast",
+    "name": "the taco feast",
+    "trigger": { "questDone": "dragons-q-feast" },
+    "stage": "art/show/feast-stage.png",
+    "seenHint": "feast-seen",
+    "credits": true,
+    "pages": [
+      {
+        "speaker": "elder",
+        "text": "Everyone! Gather round! Tacos first. Then a speech. Then a nap.",
+        "enter": ["dragons-feast-table"]
+      },
+      {
+        "speaker": "baker",
+        "text": "Baked them myself. Not socks this time. I checked.",
+        "enter": ["dragons-shell-rack"]
+      },
+      {
+        "text": "The Sootlings toast the shells, one puff each. Each one waits for its score.",
+        "enter": ["dragons-sootling-free"],
+        "sound": "dragons-pop"
+      },
+      {
+        "speaker": "cook",
+        "text": "Well done! VERY well done. The filling, I mean."
+      },
+      {
+        "text": "The Zoomlings hand round the plates. The plates arrive before the tacos. Twice.",
+        "enter": ["dragons-zoomling-free", "dragons-plate"]
+      },
+      {
+        "text": "A Snoozling is found asleep in the lettuce. Everyone agrees to eat round it.",
+        "enter": ["dragons-snoozling-free", "dragons-lettuce-bowl"]
+      },
+      {
+        "speaker": "innkeeper",
+        "text": "My lid! Back, with a little bow. Thank you, dear. *ding*",
+        "enter": ["dragons-lidling-free"],
+        "sound": "dragons-clang"
+      },
+      {
+        "text": "A Flitling hovers over the cheese. It is not stealing. It is just looking, with its mouth.",
+        "enter": ["dragons-flitling-free"],
+        "sound": "dragons-flap"
+      },
+      {
+        "speaker": "farmer",
+        "text": "The turnips have voted. They will NOT be a topping."
+      },
+      {
+        "speaker": "evil-home",
+        "text": "Mine PLAIN. NO sauce. ...Fine. One sauce. NOBODY watches."
+      },
+      {
+        "speaker": "dragons-grumble-calm",
+        "text": "One taco the size of a cart. He takes off his peg to smell it... AH-BLOOP! Bubbles!",
+        "enter": ["npc-dragons-grumblesnore", "dragons-giant-taco"],
+        "sound": "dragons-sneeze"
+      },
+      { "thanks": true },
+      {
+        "text": "CRUNCH!",
+        "big": true,
+        "enter": ["dragons-taco"],
+        "sound": "dragons-crunch"
+      },
+      {
+        "speaker": "scout",
+        "text": "Look! I drew him on the hill, RIGHT there. A Bell and a Dragon. Belldragon!"
+      },
+      {
+        "speaker": "elder",
+        "text": "The bell's soft ding was a dragon lullaby. From now on it rings on Tuesdays. Nap time."
+      }
+    ],
+    "after": [
+      {
+        "text": "Something on Snorehill has woken up. Elder Maren looks worried.",
+        "when": { "from": { "questDone": "q-bell" }, "until": { "questDone": "dragons-q-big" } }
+      },
+      {
+        "text": "The dragons are home. Say hello on the green.",
+        "when": { "from": { "questDone": "dragons-q-feast" } }
+      },
+      {
+        "text": "Snorehill is open. Grumblesnore likes visitors now.",
+        "when": { "from": { "questDone": "dragons-q-feast" } }
+      },
+      {
+        "text": "Taco night is Tuesdays.",
+        "when": { "from": { "questDone": "dragons-q-feast" } }
+      }
+    ]
+  }
+]

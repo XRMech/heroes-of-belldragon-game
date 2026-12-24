@@ -1,0 +1,182 @@
+[
+  {
+    "npcId": "elder",
+    "when": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "Tacos, a speech and a nap. The best day in three hundred years.",
+      "Nobody has a dragon, dear. But you can ask one if it wants to be friends.",
+      "The bell rings softly on Tuesdays now. Everyone sleeps in. Even me. Especially me."
+    ]
+  },
+  {
+    "npcId": "elder",
+    "when": { "questDone": "dragons-q-rumble" },
+    "lines": [
+      "A note on the fountain. \"PROPERTY OF DRAGONS.\" I read it with dignity. Then I had a nap.",
+      "The little dragons are under a spell. A hum called the Grumble. A good bonk rings louder.",
+      "Be gentle with them, dear. They do not want to be stinky. It is the hum talking."
+    ]
+  },
+  {
+    "npcId": "scout",
+    "when": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "I DREW him. On my map. Three hundred years ago someone else did too. We were BOTH right.",
+      "A Zoomling raced me to the well. It won. Then it said sorry four times.",
+      "Next I am drawing a map of where every dragon naps. It is mostly everywhere."
+    ]
+  },
+  {
+    "npcId": "scout",
+    "when": { "questDone": "dragons-q-rumble" },
+    "lines": [
+      "I DREW a dragon on that hill! Right THERE! Nobody listened!",
+      "The Toasty Trail starts at the top of the meadow. Follow the smell of toast.",
+      "Wobble Gorge has gaps you can jump. Or bridges. Bridges are for people with sense."
+    ]
+  },
+  {
+    "npcId": "farmer",
+    "when": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "The Zoomlings race round the field now. On the PATH. We made a deal.",
+      "The big turnip still keeps score. A Zoomling is winning. The turnip is cross.",
+      "No dragon is a topping and no turnip is a topping. Everybody is happy."
+    ]
+  },
+  {
+    "npcId": "farmer",
+    "when": { "questDone": "dragons-q-rumble" },
+    "lines": [
+      "The turnips are furious. The big one is keeping score anyway.",
+      "Zoomlings! Round and round my field! It is a racetrack now, apparently.",
+      "Step aside when one runs at you. They cannot stop. They are very sorry about it."
+    ]
+  },
+  {
+    "npcId": "bellkeeper",
+    "when": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "A Lidling comes to practise with me now. Ding. Ding. It is getting quite good.",
+      "Soft dings on Tuesdays. That is the lullaby. I wrote it down this time.",
+      "The Road Bell has never been so polished. The Lidlings use their lids as dusters."
+    ]
+  },
+  {
+    "npcId": "bellkeeper",
+    "when": { "questDone": "dragons-q-rumble" },
+    "lines": [
+      "Dong. DONG. That is not even a tune.",
+      "Lidlings by the Road Bell, banging their lids out of time. My poor ears.",
+      "A bonk on the lid just goes Clang. Go round to the side, dear, or wait for the bash."
+    ]
+  },
+  {
+    "npcId": "baker",
+    "when": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "A Sootling asked if it could help at my oven. I said yes. Perfect crust, every time.",
+      "Taco shells. Baked. NOT socks. I check twice now.",
+      "Taco night is Tuesdays. Bring a dragon. Ask it first."
+    ]
+  },
+  {
+    "npcId": "baker",
+    "when": { "questDone": "dragons-q-rumble" },
+    "lines": [
+      "Little dragons toast things for fun. Shells, mostly. Very crispy shells.",
+      "If I had six toasted shells I could make... tacos. Yes. I think tacos.",
+      "Something keeps puffing smoke at my window. It wants a score out of ten."
+    ]
+  },
+  {
+    "npcId": "cook",
+    "when": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "They still call me Uncle. I have given up. Uncle Gus it is.",
+      "Well done! VERY well done. The filling, I mean. And you. Mostly the filling.",
+      "A dragon minds the inn's door now. It says hello to everyone. Twice."
+    ]
+  },
+  {
+    "npcId": "cook",
+    "when": { "questDone": "dragons-q-rumble" },
+    "lines": [
+      "Little dragons keep calling me Uncle. Dragon is my NAME. I have told them. Twice.",
+      "Bring me hill peppers and I will make a filling worth waking up for.",
+      "When it is all over, come and see me. I am planning something. It involves tacos."
+    ]
+  },
+  {
+    "npcId": "innkeeper",
+    "when": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "My lid came back with a bow. Such a polite little dragon.",
+      "The inn is full of napping dragons. They pay in warm feet.",
+      "Taco night is Tuesdays. Don't tell the turnips."
+    ]
+  },
+  {
+    "npcId": "innkeeper",
+    "when": { "questDone": "dragons-q-rumble" },
+    "lines": [
+      "Half my saucepan lids have gone. Borrowed, I think. By someone small and worried.",
+      "Dragons! In Belldragon! Well, the name did say.",
+      "If you find a Lidling, tell it I'm not cross. Only lidless."
+    ]
+  },
+  {
+    "npcId": "pedlar",
+    "when": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "I sold a dragon a bar of soap. It ate it. It said thank you. Bubbles for a week.",
+      "Dragon-sized pegs! Grumblesnore wants a spare. I'm sold out.",
+      "Fizz's Wares: now with toasting forks. Sootlings don't need them. People do."
+    ]
+  },
+  {
+    "npcId": "pedlar",
+    "when": { "questDone": "dragons-q-rumble" },
+    "lines": [
+      "I tried to sell the dragons soap. It went how you would expect.",
+      "Pegs, hankies, ear muffs. Something tells me someone big has a sniffle.",
+      "Business is booming. Mostly the hanky business."
+    ]
+  },
+  {
+    "npcId": "child",
+    "when": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "I asked a dragon if it wanted to be friends. It said YES! It was always going to.",
+      "My dragon friend's name is Fizzle. It is not mine. It's my FRIEND. There's a difference.",
+      "Can dragons come to school? I asked. Elder Maren said ask the dragons."
+    ]
+  },
+  {
+    "npcId": "child",
+    "when": { "questDone": "dragons-q-rumble" },
+    "lines": [
+      "Can I have one? A dragon? A little one?",
+      "Elder Maren says nobody has a dragon. But you can ASK one to be friends!",
+      "The one on the fountain blew a smoke ring at me. It was a seven out of ten."
+    ]
+  },
+  {
+    "npcId": "evil-home",
+    "when": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "A dragon helps on my washing line now. It dries socks with one puff. I am NOT impressed.",
+      "My PEG. The big one. He is wearing it. I want it BACK. ...He can keep it. For now.",
+      "One sauce. ONE. And I did not enjoy it. Much."
+    ]
+  },
+  {
+    "npcId": "evil-home",
+    "when": { "questDone": "dragons-q-rumble" },
+    "lines": [
+      "FINALLY. SOMEBODY ELSE IS THE PROBLEM.",
+      "Dragons? Stinky? Amateurs. I had a whole CASTLE of laundry.",
+      "If you need a giant peg, I have one. I want it back. Don't laugh."
+    ]
+  }
+]

@@ -15,7 +15,8 @@
         "when": { "questDone": "dragons-q-feast" },
         "lines": [
           "Taco night was the best night. I had eleven. Twelve. Eleven and a bit.",
-          "I live in your fountain now. Elder Maren says it is fine if I stop steaming the fish."
+          "I live in your fountain now. Elder Maren says it is fine if I stop steaming the fish.",
+          "Can I come with you sometimes? On adventures? Ask Dolly's basket at the inn. I'll be in it."
         ]
       },
       {
@@ -41,6 +42,70 @@
         "when": { "questDone": "dragons-q-feast" },
         "lines": ["Someone has painted over the flag. It says TACO NIGHT: TUESDAYS now."]
       }
+    ]
+  },
+  {
+    "id": "dragons-rim-soot",
+    "name": "Sir Puffington",
+    "sprite": "dragons-sootling-free",
+    "onlyWhen": { "flag": "guard:dragons-trail-guard" },
+    "lines": [
+      "Here's a heart! A ten out of ten heart! Go on, grab it!",
+      "I used to be the Great Sootling. Now I'm the Great Cheerer.",
+      "Bonk him on the nose! Gently! He's had a hard week."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "dragons-q-big" },
+        "lines": [
+          "We did it! Well, you did it. I cheered. Cheering is very important.",
+          "My moustache was only soot all along. I'm growing a real one. Any day now."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dragons-rim-flit",
+    "name": "Flicker",
+    "sprite": "dragons-flitling-free",
+    "onlyWhen": { "flag": "guard:dragons-gorge-guard" },
+    "lines": [
+      "Heart coming! Don't tell anyone it was me. Everyone, it was me!",
+      "I used to guard the gorge. Now I guard snacks. Mostly from myself.",
+      "Wait until he rests, then bonk. That's the secret. Oops, said it."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "dragons-q-big" },
+        "lines": ["Big secret: he's actually really nice. Everybody knows now. Hooray!"]
+      }
+    ]
+  },
+  {
+    "id": "dragons-rim-snooze",
+    "name": "Nana Duvet",
+    "sprite": "dragons-snoozling-free",
+    "onlyWhen": { "flag": "guard:dragons-snooze-guard" },
+    "lines": [
+      "Have a heart, dear. Have two. No, one at a time, I'm old.",
+      "I slept on that stair for a week. This rim is much comfier.",
+      "Step out of his rings, dear. Then bonk while he breathes in."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "dragons-q-big" },
+        "lines": ["He just needed a proper nap and a hanky. Don't we all, dear."]
+      }
+    ]
+  },
+  {
+    "id": "dragons-flag-taco",
+    "name": "A Taco Flag",
+    "sprite": "dragons-flag-taco",
+    "lines": [
+      "The purple flag has been painted over. It says TACO NIGHT: TUESDAYS.",
+      "Someone drew a taco on it. It has a face. The taco looks very happy.",
+      "Underneath, in small letters: ALL DRAGONS WELCOME. ALSO PEOPLE."
     ]
   },
   {

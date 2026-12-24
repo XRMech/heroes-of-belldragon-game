@@ -34,7 +34,16 @@
     "areaId": "village",
     "kind": "npc-spawn",
     "npcId": "dragons-flag",
-    "pos": { "x": 496, "y": 400 }
+    "pos": { "x": 496, "y": 400 },
+    "when": { "from": { "questDone": "q-bell" }, "until": { "questDone": "dragons-q-feast" } }
+  },
+  {
+    "id": "dragons-taco-flag",
+    "areaId": "village",
+    "kind": "npc-spawn",
+    "npcId": "dragons-flag-taco",
+    "pos": { "x": 496, "y": 400 },
+    "when": { "from": { "questDone": "dragons-q-feast" } }
   },
   {
     "id": "dragons-zip-spot",
@@ -62,6 +71,48 @@
     "areaId": "fields",
     "kind": "npc-spawn",
     "npcId": "dragons-nodkin",
-    "pos": { "x": 464, "y": 272 }
+    "pos": { "x": 464, "y": 272 },
+    "when": { "from": { "questDone": "q-bell" }, "until": { "questDone": "dragons-q-feast" } }
+  },
+  {
+    "id": "dragons-rim-soot-spot",
+    "areaId": "dragons-nest",
+    "kind": "npc-spawn",
+    "npcId": "dragons-rim-soot",
+    "pos": { "x": 112, "y": 304 }
+  },
+  {
+    "id": "dragons-rim-flit-spot",
+    "areaId": "dragons-nest",
+    "kind": "npc-spawn",
+    "npcId": "dragons-rim-flit",
+    "pos": { "x": 944, "y": 304 }
+  },
+  {
+    "id": "dragons-rim-snooze-spot",
+    "areaId": "dragons-nest",
+    "kind": "npc-spawn",
+    "npcId": "dragons-rim-snooze",
+    "pos": { "x": 112, "y": 560 }
+  },
+  {
+    "id": "dragons-meadow-zoom",
+    "areaId": "meadow",
+    "kind": "monster-spawn",
+    "monsterId": "dragons-zoomling",
+    "pos": { "x": 560, "y": 480 },
+    "count": 3,
+    "radius": 80,
+    "when": { "from": { "questDone": "q-bell" }, "until": { "questDone": "dragons-q-big" } }
+  },
+  {
+    "id": "dragons-woods-lids",
+    "areaId": "woods",
+    "kind": "monster-spawn",
+    "monsterId": "dragons-lidling",
+    "pos": { "x": 624, "y": 1136 },
+    "count": 3,
+    "radius": 80,
+    "when": { "from": { "questDone": "q-bell" }, "until": { "questDone": "dragons-q-big" } }
   }
 ]

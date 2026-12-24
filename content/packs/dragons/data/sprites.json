@@ -1,4 +1,26 @@
 {
+  "companion-dragons-puff-friend": {
+    "sheet": "art/companions/dragons-puff-friend.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move": {
+        "row": 0,
+        "frames": 2,
+        "fps": 4
+      },
+      "cheer": {
+        "row": 1,
+        "frames": 2,
+        "fps": 6
+      }
+    }
+  },
   "dragons-egg-nest": {
     "sheet": "art/things/dragons-egg-nest.png",
     "frameW": 48,

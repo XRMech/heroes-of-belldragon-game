@@ -369,6 +369,35 @@
      "id": 17,
      "name": "",
      "rotation": 0,
+     "type": "monster-spawn",
+     "visible": true,
+     "width": 0,
+     "x": 976,
+     "y": 464,
+     "point": true,
+     "properties": [
+      {
+       "name": "monsterId",
+       "type": "string",
+       "value": "dragons-lidling"
+      },
+      {
+       "name": "count",
+       "type": "int",
+       "value": 2
+      },
+      {
+       "name": "radius",
+       "type": "int",
+       "value": 40
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 18,
+     "name": "",
+     "rotation": 0,
      "type": "gather-spawn",
      "visible": true,
      "width": 0,
@@ -382,6 +411,25 @@
        "value": "dragons-shell-rack"
       }
      ]
+    },
+    {
+     "height": 0,
+     "id": 19,
+     "name": "snooze-fort",
+     "rotation": 0,
+     "type": "rest-spot",
+     "visible": true,
+     "width": 0,
+     "x": 240,
+     "y": 336,
+     "point": true,
+     "properties": [
+      {
+       "name": "look",
+       "type": "string",
+       "value": "blanket"
+      }
+     ]
     }
    ],
    "opacity": 1,
@@ -392,7 +440,7 @@
   }
  ],
  "nextlayerid": 5,
- "nextobjectid": 18,
+ "nextobjectid": 20,
  "orientation": "orthogonal",
  "renderorder": "right-down",
  "tiledversion": "1.12.2",

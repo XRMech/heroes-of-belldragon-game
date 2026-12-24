@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "dragons-puff-friend",
+    "name": "Puff",
+    "description": "The Sootling from the fountain. After the feast it asked if it could come along. You said yes.",
+    "sprite": "companion-dragons-puff-friend",
+    "moves": "walks",
+    "strength": { "defense": 1 },
+    "skillId": "dragons-ring",
+    "aid": {
+      "name": "Warm Puff",
+      "description": "When a monster bumps you, Puff puffs warm smoke and it gets pushed back.",
+      "cooldownMs": 15000,
+      "trigger": "hurtClose",
+      "effect": { "kind": "pushBack", "distance": 48 }
+    },
+    "onlyWhen": { "questDone": "dragons-q-feast" }
+  }
+]

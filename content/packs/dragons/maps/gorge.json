@@ -199,6 +199,25 @@
      "id": 10,
      "name": "",
      "rotation": 0,
+     "type": "gather-spawn",
+     "visible": true,
+     "width": 0,
+     "x": 1712,
+     "y": 336,
+     "point": true,
+     "properties": [
+      {
+       "name": "gatherId",
+       "type": "string",
+       "value": "dragons-pepper-bush"
+      }
+     ]
+    },
+    {
+     "height": 0,
+     "id": 11,
+     "name": "",
+     "rotation": 0,
      "type": "monster-spawn",
      "visible": true,
      "width": 0,
@@ -225,7 +244,7 @@
     },
     {
      "height": 0,
-     "id": 11,
+     "id": 12,
      "name": "",
      "rotation": 0,
      "type": "monster-spawn",
@@ -254,7 +273,7 @@
     },
     {
      "height": 0,
-     "id": 12,
+     "id": 13,
      "name": "",
      "rotation": 0,
      "type": "monster-spawn",
@@ -283,7 +302,7 @@
     },
     {
      "height": 0,
-     "id": 13,
+     "id": 14,
      "name": "",
      "rotation": 0,
      "type": "gather-spawn",
@@ -302,7 +321,7 @@
     },
     {
      "height": 0,
-     "id": 14,
+     "id": 15,
      "name": "",
      "rotation": 0,
      "type": "gather-spawn",
@@ -328,7 +347,7 @@
   }
  ],
  "nextlayerid": 5,
- "nextobjectid": 15,
+ "nextobjectid": 16,
  "orientation": "orthogonal",
  "renderorder": "right-down",
  "tiledversion": "1.12.2",
