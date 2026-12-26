@@ -744,6 +744,30 @@
         "z": 5,
         "ramp": "cloth"
       }
+    ],
+    "fills": "cape"
+  },
+  {
+    "id": "extra-corset",
+    "slot": "extra",
+    "name": "Lace Corset",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/extra-corset.png",
+    "ramp": "wardrobe",
+    "z": 24,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/lace-corset-{body}.png",
+        "z": 25,
+        "ramp": "trim",
+        "trim": true
+      }
     ]
   },
   {
@@ -1311,6 +1335,30 @@
     "sheet": "art/lpc/neck-cape-tie-{body}.png",
     "ramp": "wardrobe",
     "z": 50
+  },
+  {
+    "id": "neck-scarf",
+    "slot": "neck",
+    "name": "Striped Scarf",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/neck-scarf.png",
+    "ramp": "wardrobe",
+    "z": 50,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/stripes-scarf-{body}.png",
+        "z": 51,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
   },
   {
     "id": "cape-plain",

@@ -724,6 +724,10 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/extra-corset.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/extra-glasses.png",
     "source": "ulpc"
   },
@@ -889,6 +893,10 @@
   },
   {
     "path": "art/lpc/neck-ruffle-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/neck-scarf.png",
     "source": "ulpc"
   },
   {
@@ -1344,6 +1352,10 @@
     "source": "world-tiles"
   },
   {
+    "path": "art/wardrobe/lace-corset-female.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/wardrobe/lace-long-female.png",
     "source": "ulpc"
   },
@@ -1373,6 +1385,14 @@
   },
   {
     "path": "art/wardrobe/lace-vest-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stripes-scarf-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stripes-scarf-male.png",
     "source": "ulpc"
   },
   {

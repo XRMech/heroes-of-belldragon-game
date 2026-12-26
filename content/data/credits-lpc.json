@@ -74,13 +74,13 @@
   {
     "item": "[ulpc] body/tail/cat",
     "author": "JaidynReiman",
-    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "licence": "GPL 3.0",
     "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
   },
   {
     "item": "[ulpc] body/tail/fluffy",
     "author": "JaidynReiman",
-    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "licence": "GPL 3.0",
     "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
   },
   {
@@ -92,7 +92,7 @@
   {
     "item": "[ulpc] body/tail/wolf",
     "author": "JaidynReiman",
-    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "licence": "GPL 3.0",
     "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
   },
   {
@@ -182,7 +182,7 @@
   {
     "item": "[ulpc] feet/boots/fold",
     "author": "JaidynReiman",
-    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "licence": "GPL 3.0",
     "url": "https://opengameart.org/content/lpc-kimono-relm"
   },
   {
@@ -200,7 +200,7 @@
   {
     "item": "[ulpc] feet/boots/rimmed",
     "author": "JaidynReiman",
-    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "licence": "GPL 3.0",
     "url": "https://opengameart.org/content/lpc-kimono-relm"
   },
   {
@@ -356,13 +356,13 @@
   {
     "item": "[ulpc] head/ears/avyon",
     "author": "JaidynReiman",
-    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "licence": "GPL 3.0",
     "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
   },
   {
     "item": "[ulpc] head/ears/cat",
     "author": "JaidynReiman",
-    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "licence": "GPL 3.0",
     "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
   },
   {
@@ -374,7 +374,7 @@
   {
     "item": "[ulpc] head/ears/wolf",
     "author": "JaidynReiman",
-    "licence": "OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0",
+    "licence": "GPL 3.0",
     "url": "https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites"
   },
   {
@@ -510,6 +510,12 @@
     "url": "https://opengameart.org/content/lpc-pirates"
   },
   {
+    "item": "[ulpc] neck/scarf",
+    "author": "Nila122, JaidynReiman, Johannes Sjölund (wulax), Stephen Challener (Redshrike)",
+    "licence": "CC-BY-SA 3.0, GPL 2.0, GPL 3.0",
+    "url": "https://opengameart.org/content/more-lpc-clothes-and-hair"
+  },
+  {
     "item": "[ulpc] neck/tie/bowtie",
     "author": "JaidynReiman, bluecarrot16, Thane Brimhall (pennomi), laetissima, Makrohn",
     "licence": "CC-BY-SA 3.0, GPL 3.0",
@@ -532,6 +538,12 @@
     "author": "bluecarrot16, ElizaWy, Lanea Zimmerman (Sharm)",
     "licence": "OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0",
     "url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles"
+  },
+  {
+    "item": "[ulpc] torso/clothes/corset",
+    "author": "ElizaWy, Nila122",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": "https://opengameart.org/content/lpc-clothes-and-hair"
   },
   {
     "item": "[ulpc] torso/clothes/longsleeve/laced",
