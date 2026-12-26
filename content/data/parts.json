@@ -777,5 +777,734 @@
     "sheet": "art/lpc/extra-glasses.png",
     "ramp": null,
     "z": 75
+  },
+  {
+    "id": "top-lace-long",
+    "slot": "top",
+    "name": "Lace Long Sleeves",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-lace-long-{body}.png",
+    "ramp": "wardrobe",
+    "z": 22,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/lace-long-{body}.png",
+        "z": 23,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "top-lace-short",
+    "slot": "top",
+    "name": "Lace Short Sleeves",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-lace-short-{body}.png",
+    "ramp": "wardrobe",
+    "z": 22,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/lace-short-{body}.png",
+        "z": 23,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "top-lace-vest",
+    "slot": "top",
+    "name": "Lace Sleeveless",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-lace-vest-{body}.png",
+    "ramp": "wardrobe",
+    "z": 22,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/lace-vest-{body}.png",
+        "z": 23,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "top-blouse",
+    "slot": "top",
+    "name": "Blouse",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-blouse.png",
+    "ramp": "wardrobe",
+    "z": 22
+  },
+  {
+    "id": "top-blouse-long",
+    "slot": "top",
+    "name": "Long Blouse",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-blouse-long.png",
+    "ramp": "wardrobe",
+    "z": 22
+  },
+  {
+    "id": "top-tunic",
+    "slot": "top",
+    "name": "Tunic",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-tunic.png",
+    "ramp": "wardrobe",
+    "z": 22
+  },
+  {
+    "id": "top-laced",
+    "slot": "top",
+    "name": "Laced Shirt",
+    "bodies": [
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-laced.png",
+    "ramp": "wardrobe",
+    "z": 22
+  },
+  {
+    "id": "top-laced-vest",
+    "slot": "top",
+    "name": "Laced Vest",
+    "bodies": [
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-laced-vest.png",
+    "ramp": "wardrobe",
+    "z": 22
+  },
+  {
+    "id": "top-bodice",
+    "slot": "top",
+    "name": "Bodice Dress",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-bodice.png",
+    "ramp": "wardrobe",
+    "z": 27
+  },
+  {
+    "id": "top-sash-dress",
+    "slot": "top",
+    "name": "Sash Dress",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-sash-dress.png",
+    "ramp": "wardrobe",
+    "z": 20
+  },
+  {
+    "id": "top-slit-dress",
+    "slot": "top",
+    "name": "Slit Dress",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-slit-dress.png",
+    "ramp": "wardrobe",
+    "z": 20
+  },
+  {
+    "id": "bottom-lace-skirt",
+    "slot": "bottom",
+    "name": "Lace Skirt",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-lace-skirt-{body}.png",
+    "ramp": "wardrobe",
+    "z": 15,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/lace-skirt-{body}.png",
+        "z": 16,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "bottom-pleated",
+    "slot": "bottom",
+    "name": "Pleated Skirt",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-pleated-{body}.png",
+    "ramp": "wardrobe",
+    "z": 15
+  },
+  {
+    "id": "bottom-slit-skirt",
+    "slot": "bottom",
+    "name": "Slit Skirt",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-slit-skirt.png",
+    "ramp": "wardrobe",
+    "z": 15
+  },
+  {
+    "id": "bottom-long-skirt",
+    "slot": "bottom",
+    "name": "Long Skirt",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-long-skirt.png",
+    "ramp": "wardrobe",
+    "z": 15
+  },
+  {
+    "id": "bottom-straight",
+    "slot": "bottom",
+    "name": "Straight Skirt",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-straight.png",
+    "ramp": "wardrobe",
+    "z": 15
+  },
+  {
+    "id": "legs-tights",
+    "slot": "legs",
+    "name": "Tights",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/legs-tights-{body}.png",
+    "ramp": "wardrobe",
+    "z": 11
+  },
+  {
+    "id": "legs-knee-socks",
+    "slot": "legs",
+    "name": "Knee Socks",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/legs-knee-socks-{body}.png",
+    "ramp": "wardrobe",
+    "z": 11
+  },
+  {
+    "id": "legs-ankle-socks",
+    "slot": "legs",
+    "name": "Ankle Socks",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/legs-ankle-socks-{body}.png",
+    "ramp": "wardrobe",
+    "z": 11
+  },
+  {
+    "id": "legs-striped",
+    "slot": "legs",
+    "name": "Striped Stockings",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/legs-striped-{body}.png",
+    "ramp": "wardrobe",
+    "z": 11,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/stripes-socks-{body}.png",
+        "z": 11,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "legs-striped-tights",
+    "slot": "legs",
+    "name": "Striped Tights",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/legs-striped-tights-{body}.png",
+    "ramp": "wardrobe",
+    "z": 11,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/stripes-tights-{body}.png",
+        "z": 11,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "shoes-fold-boots",
+    "slot": "shoes",
+    "name": "Folded Boots",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/shoes-fold-boots-{body}.png",
+    "ramp": "wardrobe",
+    "z": 17
+  },
+  {
+    "id": "shoes-cuff-boots",
+    "slot": "shoes",
+    "name": "Cuffed Boots",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/shoes-cuff-boots-{body}.png",
+    "ramp": "wardrobe",
+    "z": 17
+  },
+  {
+    "id": "shoes-tall-boots",
+    "slot": "shoes",
+    "name": "Tall Boots",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/shoes-tall-boots-{body}.png",
+    "ramp": "wardrobe",
+    "z": 17
+  },
+  {
+    "id": "shoes-slippers",
+    "slot": "shoes",
+    "name": "Slippers",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/shoes-slippers-{body}.png",
+    "ramp": "wardrobe",
+    "z": 12
+  },
+  {
+    "id": "shoes-flats",
+    "slot": "shoes",
+    "name": "Flat Shoes",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/shoes-flats-{body}.png",
+    "ramp": "wardrobe",
+    "z": 12
+  },
+  {
+    "id": "neck-bow",
+    "slot": "neck",
+    "name": "Big Bow",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/neck-bow.png",
+    "ramp": "wardrobe",
+    "z": 50
+  },
+  {
+    "id": "neck-bowtie",
+    "slot": "neck",
+    "name": "Bow Tie",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/neck-bowtie.png",
+    "ramp": "wardrobe",
+    "z": 50
+  },
+  {
+    "id": "neck-ruffle",
+    "slot": "neck",
+    "name": "Ruffle Collar",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/neck-ruffle-{body}.png",
+    "ramp": "wardrobe",
+    "z": 50
+  },
+  {
+    "id": "neck-cravat",
+    "slot": "neck",
+    "name": "Cravat",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/neck-cravat-{body}.png",
+    "ramp": "wardrobe",
+    "z": 50
+  },
+  {
+    "id": "neck-cape-tie",
+    "slot": "neck",
+    "name": "Cape Tie",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/neck-cape-tie-{body}.png",
+    "ramp": "wardrobe",
+    "z": 50
+  },
+  {
+    "id": "cape-plain",
+    "slot": "cape",
+    "name": "Cape",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/cape-plain.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      {
+        "sheet": "art/lpc/cape-plain-l1.png",
+        "z": 5,
+        "ramp": "wardrobe"
+      }
+    ]
+  },
+  {
+    "id": "cape-tattered",
+    "slot": "cape",
+    "name": "Tattered Cape",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/cape-tattered.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      {
+        "sheet": "art/lpc/cape-tattered-l1.png",
+        "z": 5,
+        "ramp": "wardrobe"
+      }
+    ]
+  },
+  {
+    "id": "cape-trimmed",
+    "slot": "cape",
+    "name": "Trimmed Cape",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/cape-trimmed.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      {
+        "sheet": "art/lpc/cape-trimmed-l1.png",
+        "z": 5,
+        "ramp": "wardrobe"
+      },
+      {
+        "sheet": "art/lpc/cape-trimmed-l2.png",
+        "z": 51,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "hat-pointed",
+    "slot": "hat",
+    "name": "Pointed Hat",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hat-pointed.png",
+    "ramp": "wardrobe",
+    "z": 90,
+    "layers": [
+      {
+        "sheet": "art/lpc/hat-pointed-l1.png",
+        "z": 92,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "hat-starry",
+    "slot": "hat",
+    "name": "Starry Hat",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hat-starry.png",
+    "ramp": "wardrobe",
+    "z": 90
+  },
+  {
+    "id": "hat-moon",
+    "slot": "hat",
+    "name": "Moon Hat",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hat-moon.png",
+    "ramp": "wardrobe",
+    "z": 90
+  },
+  {
+    "id": "hat-top",
+    "slot": "hat",
+    "name": "Top Hat",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hat-top.png",
+    "ramp": "wardrobe",
+    "z": 90
+  },
+  {
+    "id": "hat-bowler",
+    "slot": "hat",
+    "name": "Round Hat",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hat-bowler.png",
+    "ramp": "wardrobe",
+    "z": 90
+  },
+  {
+    "id": "hat-hood",
+    "slot": "hat",
+    "name": "Hood",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hat-hood.png",
+    "ramp": "wardrobe",
+    "z": 90
+  },
+  {
+    "id": "extra-lace-cuffs",
+    "slot": "extra",
+    "name": "Lace Cuffs",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/extra-lace-cuffs-{body}.png",
+    "ramp": "wardrobe",
+    "z": 40
   }
 ]

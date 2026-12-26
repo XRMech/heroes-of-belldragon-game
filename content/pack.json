@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "startAreaId": "village",
   "weapons": ["data/weapons.json"],
   "forms": ["data/forms-first.json", "data/forms-made.json"],
