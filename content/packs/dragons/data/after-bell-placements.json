@@ -1,0 +1,25 @@
+[
+  { "id": "dragons-ab-taco-stand", "areaId": "village", "kind": "npc-spawn", "npcId": "dragons-ab-taco-stand", "pos": { "x": 608, "y": 720 }, "when": { "from": { "questDone": "dragons-q-feast" } } },
+  { "id": "dragons-ab-peg-helper", "areaId": "village", "kind": "npc-spawn", "npcId": "dragons-ab-pegger", "pos": { "x": 176, "y": 880 }, "when": { "from": { "questDone": "dragons-q-feast" } } },
+  { "id": "dragons-ab-snack-snoozer", "areaId": "village", "kind": "npc-spawn", "npcId": "dragons-ab-snacker", "pos": { "x": 528, "y": 784 }, "when": { "from": { "questDone": "dragons-q-feast" } } },
+
+  { "id": "dragons-ab-trail-boss", "areaId": "dragons-trail", "kind": "monster-spawn", "monsterId": "dragons-ab-party-soot", "pos": { "x": 1296, "y": 336 }, "count": 1, "radius": 0, "when": { "from": { "flag": "again:dragons-trail" } } },
+  { "id": "dragons-ab-trail-soot", "areaId": "dragons-trail", "kind": "monster-spawn", "monsterId": "dragons-sootling", "pos": { "x": 400, "y": 848 }, "count": 3, "radius": 40, "when": { "from": { "flag": "again:dragons-trail" } } },
+  { "id": "dragons-ab-trail-soot-2", "areaId": "dragons-trail", "kind": "monster-spawn", "monsterId": "dragons-sootling", "pos": { "x": 1104, "y": 528 }, "count": 2, "radius": 40, "when": { "from": { "flag": "again:dragons-trail" } } },
+  { "id": "dragons-ab-trail-zoom", "areaId": "dragons-trail", "kind": "monster-spawn", "monsterId": "dragons-zoomling", "pos": { "x": 976, "y": 432 }, "count": 2, "radius": 40, "when": { "from": { "flag": "again:dragons-trail" } } },
+  { "id": "dragons-ab-trail-lid", "areaId": "dragons-trail", "kind": "monster-spawn", "monsterId": "dragons-lidling", "pos": { "x": 1168, "y": 656 }, "count": 2, "radius": 40, "when": { "from": { "flag": "again:dragons-trail" } } },
+  { "id": "dragons-ab-trail-flit", "areaId": "dragons-trail", "kind": "monster-spawn", "monsterId": "dragons-flitling", "pos": { "x": 400, "y": 304 }, "count": 2, "radius": 40, "when": { "from": { "flag": "again:dragons-trail" } } },
+
+  { "id": "dragons-ab-gorge-boss", "areaId": "dragons-gorge", "kind": "monster-spawn", "monsterId": "dragons-ab-itty-flit", "pos": { "x": 1456, "y": 336 }, "count": 1, "radius": 0, "when": { "from": { "flag": "again:dragons-gorge" } } },
+  { "id": "dragons-ab-gorge-flit", "areaId": "dragons-gorge", "kind": "monster-spawn", "monsterId": "dragons-flitling", "pos": { "x": 976, "y": 336 }, "count": 3, "radius": 48, "when": { "from": { "flag": "again:dragons-gorge" } } },
+  { "id": "dragons-ab-gorge-zoom", "areaId": "dragons-gorge", "kind": "monster-spawn", "monsterId": "dragons-zoomling", "pos": { "x": 1616, "y": 496 }, "count": 3, "radius": 48, "when": { "from": { "flag": "again:dragons-gorge" } } },
+
+  { "id": "dragons-ab-snooze-boss", "areaId": "dragons-snooze", "kind": "monster-spawn", "monsterId": "dragons-ab-huge-snooze", "pos": { "x": 1072, "y": 304 }, "count": 1, "radius": 0, "when": { "from": { "flag": "again:dragons-snooze" } } },
+  { "id": "dragons-ab-snooze-snooz", "areaId": "dragons-snooze", "kind": "monster-spawn", "monsterId": "dragons-snoozling", "pos": { "x": 784, "y": 304 }, "count": 3, "radius": 48, "when": { "from": { "flag": "again:dragons-snooze" } } },
+  { "id": "dragons-ab-snooze-lid", "areaId": "dragons-snooze", "kind": "monster-spawn", "monsterId": "dragons-lidling", "pos": { "x": 560, "y": 464 }, "count": 2, "radius": 48, "when": { "from": { "flag": "again:dragons-snooze" } } },
+  { "id": "dragons-ab-snooze-soot", "areaId": "dragons-snooze", "kind": "monster-spawn", "monsterId": "dragons-sootling", "pos": { "x": 976, "y": 464 }, "count": 2, "radius": 48, "when": { "from": { "flag": "again:dragons-snooze" } } },
+
+  { "id": "dragons-ab-nest-boss", "areaId": "dragons-nest", "kind": "monster-spawn", "monsterId": "dragons-ab-half-snore", "pos": { "x": 400, "y": 300 }, "count": 2, "radius": 32, "when": { "from": { "flag": "again:dragons-nest" } } },
+  { "id": "dragons-ab-nest-soot", "areaId": "dragons-nest", "kind": "monster-spawn", "monsterId": "dragons-sootling", "pos": { "x": 800, "y": 400 }, "count": 2, "radius": 64, "when": { "from": { "flag": "again:dragons-nest" } } },
+  { "id": "dragons-ab-nest-zoom", "areaId": "dragons-nest", "kind": "monster-spawn", "monsterId": "dragons-zoomling", "pos": { "x": 250, "y": 420 }, "count": 2, "radius": 64, "when": { "from": { "flag": "again:dragons-nest" } } }
+]

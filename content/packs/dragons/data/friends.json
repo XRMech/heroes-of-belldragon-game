@@ -1,0 +1,67 @@
+[
+  {
+    "monsterId": "dragons-sootling",
+    "snack": "dragons-pepper",
+    "run": "zoom",
+    "lines": [
+      "Look at my smoke ring! LOOK at it! ...Oh. It has gone. Look at THIS one!",
+      "Eight out of ten for that stroke. Nine, if you do it again.",
+      "I do the best rings on the green. Ask anyone. Anyone? Hello?",
+      "A hill pepper would give my next ring a real kick. Just a thought."
+    ],
+    "yum": "Pepper! Whoosh! That one was a TEN OUT OF TEN ring!",
+    "nope": "Oh, not for me. But thank you! I will blow you a ring instead."
+  },
+  {
+    "monsterId": "dragons-zoomling",
+    "snack": "stinger",
+    "run": "zoom",
+    "lines": [
+      "Sorry-sorry-sorry! Late! No wait, I am early. Hello!",
+      "I am zooming on the spot. This is the new me. Zoom.",
+      "Stroke me fast! No, slow! No, fast! You pick! I'm fine!",
+      "Something zingy might make me even faster. Not that I need it. Zoom!"
+    ],
+    "yum": "Zing! ZOOM! Sorry! I did a lap! Did you see?",
+    "nope": "Sorry-sorry, that is not my thing! Thank you! Zoom!"
+  },
+  {
+    "monsterId": "dragons-snoozling",
+    "snack": "dragons-shell",
+    "run": "nap",
+    "lines": [
+      "Zzz... I am awake. I am VERY awake. Zzz...",
+      "That is the nicest stroke I have had all... zzz... all week.",
+      "I snore less now. Only a little. Hear that? ...No? Good.",
+      "A toasted shell would be a lovely bedtime snack. Zzz."
+    ],
+    "yum": "A toasty shell! Mmm. Cosy. Zzz... thank you...",
+    "nope": "Hm? No thanks. Back to my nap. But thank you! Zzz."
+  },
+  {
+    "monsterId": "dragons-lidling",
+    "snack": "wood",
+    "run": "waddle",
+    "lines": [
+      "Oh, hello! Excuse me. CLANG! Sorry, that is just my lid saying hello.",
+      "I am practising being less clangy. CLANG. Sorry. Less clangy.",
+      "Thank you for stroking me. I would stroke you back, but I would clang.",
+      "Something woody to chew on would be lovely. Excuse me."
+    ],
+    "yum": "An oak branch! How kind! CLANG! Sorry! Happy clang!",
+    "nope": "Oh, I could not possibly. Thank you, though! Politely."
+  },
+  {
+    "monsterId": "dragons-flitling",
+    "snack": "wing",
+    "run": "flutter",
+    "lines": [
+      "Wheee! Up here! Oh, I am meant to say hello. HELLO!",
+      "I have not landed all day! Well, now. A bit. Wheee!",
+      "Secret: I love being stroked. Shh. Do not tell the others.",
+      "A soft feather is the best sort of snack for a flitty dragon."
+    ],
+    "yum": "A feather! Wheee! I did a loop! Two loops!",
+    "nope": "Ooh, no thank you! But look, a loop for you!"
+  }
+]

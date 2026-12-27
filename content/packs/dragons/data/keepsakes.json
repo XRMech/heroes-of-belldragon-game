@@ -16,5 +16,50 @@
     "place": "wall",
     "gift": { "questDone": "dragons-q-feast" },
     "talk": { "line": "The poster says TACO NIGHT. Your tummy says, again, please.", "sound": "bonk-pop" }
+  },
+  {
+    "id": "dragons-fr-soot",
+    "name": "Sootling's Drawing",
+    "description": "A crayon picture of a small grey dragon and its best smoke ring. Ten out of ten.",
+    "sprite": "dragons-keepsake-fr-sootling",
+    "place": "shelf",
+    "gift": { "friend": "dragons-sootling" },
+    "talk": { "line": "Look at my ring! LOOK at it! says the picture, quietly.", "sound": "hello", "wobble": true }
+  },
+  {
+    "id": "dragons-fr-zoom",
+    "name": "Zoomling's Drawing",
+    "description": "A crayon picture of a red dragon, drawn with lots of speed lines. Slightly smudged.",
+    "sprite": "dragons-keepsake-fr-zoomling",
+    "place": "shelf",
+    "gift": { "friend": "dragons-zoomling" },
+    "talk": { "line": "Sorry-sorry! The picture moved. Just a bit.", "sound": "bonk-squeak", "wobble": true }
+  },
+  {
+    "id": "dragons-fr-snooze",
+    "name": "Snoozling's Drawing",
+    "description": "A crayon picture of a lavender dragon, mid-nap. There are lots of Zs.",
+    "sprite": "dragons-keepsake-fr-snoozling",
+    "place": "shelf",
+    "gift": { "friend": "dragons-snoozling" },
+    "talk": { "line": "Zzz. The picture is awake. VERY awake. Zzz.", "sound": "nap", "wobble": true }
+  },
+  {
+    "id": "dragons-fr-lid",
+    "name": "Lidling's Drawing",
+    "description": "A crayon picture of a polite green dragon holding a saucepan lid. Excuse me.",
+    "sprite": "dragons-keepsake-fr-lidling",
+    "place": "shelf",
+    "gift": { "friend": "dragons-lidling" },
+    "talk": { "line": "Clang! Sorry! A very small, very polite clang.", "sound": "bonk-clonk", "wobble": true }
+  },
+  {
+    "id": "dragons-fr-flit",
+    "name": "Flitling's Drawing",
+    "description": "A crayon picture of a pink dragon, mid-loop. It has still not landed.",
+    "sprite": "dragons-keepsake-fr-flitling",
+    "place": "shelf",
+    "gift": { "friend": "dragons-flitling" },
+    "talk": { "line": "Wheee! The picture does a loop, then pretends it didn't.", "sound": "giggle", "wobble": true }
   }
 ]

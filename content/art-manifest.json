@@ -1,5 +1,57 @@
 [
   {
+    "path": "art/after-bell/ab-glimmer-trio.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/ab-half-maw.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/ab-hat-wing.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/ab-sock-spot.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/ab-teeny-king.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/furnishing-ab-helpings.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/keepsake-ab-strong-note.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/keepsake-ab-teeny-crown.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/keepsake-ab-whiff-sock.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/thing-ab-bunting.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/thing-ab-evil-wall.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/thing-ab-signpost-new.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/after-bell/thing-ab-washing-full.png",
+    "source": "family-tools"
+  },
+  {
     "path": "art/cauldron/bottle.png",
     "source": "family-cauldron"
   },
@@ -128,6 +180,10 @@
     "source": "family-tools"
   },
   {
+    "path": "art/furnishings/racepost.png",
+    "source": "family-friends"
+  },
+  {
     "path": "art/furnishings/shelf.png",
     "source": "world-tiles"
   },
@@ -226,6 +282,10 @@
   {
     "path": "art/icons/crystal.png",
     "source": "icons-496"
+  },
+  {
+    "path": "art/icons/evil-sock.png",
+    "source": "family-tools"
   },
   {
     "path": "art/icons/fang.png",
@@ -562,6 +622,46 @@
   {
     "path": "art/keepsakes/flag-line.png",
     "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/fr-burrower.png",
+    "source": "family-friends"
+  },
+  {
+    "path": "art/keepsakes/fr-buzzer.png",
+    "source": "family-friends"
+  },
+  {
+    "path": "art/keepsakes/fr-duskwing.png",
+    "source": "family-friends"
+  },
+  {
+    "path": "art/keepsakes/fr-glimmer.png",
+    "source": "family-friends"
+  },
+  {
+    "path": "art/keepsakes/fr-grubling.png",
+    "source": "family-friends"
+  },
+  {
+    "path": "art/keepsakes/fr-knotscale.png",
+    "source": "family-friends"
+  },
+  {
+    "path": "art/keepsakes/fr-mossblob.png",
+    "source": "family-friends"
+  },
+  {
+    "path": "art/keepsakes/fr-peeper.png",
+    "source": "family-friends"
+  },
+  {
+    "path": "art/keepsakes/fr-snapbloom.png",
+    "source": "family-friends"
+  },
+  {
+    "path": "art/keepsakes/fr-straysock.png",
+    "source": "family-friends"
   },
   {
     "path": "art/keepsakes/framed-sock.png",

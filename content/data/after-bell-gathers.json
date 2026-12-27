@@ -1,0 +1,11 @@
+[
+  {
+    "id": "ab-lost-sock",
+    "name": "Lost Sock",
+    "sprite": "ab-sock-spot",
+    "materialId": "evil-sock",
+    "min": 1,
+    "max": 1,
+    "respawnMs": 120000
+  }
+]

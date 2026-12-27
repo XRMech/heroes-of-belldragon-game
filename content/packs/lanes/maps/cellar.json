@@ -247,6 +247,11 @@
        "name": "radius",
        "type": "int",
        "value": 0
+      },
+      {
+       "name": "once",
+       "type": "bool",
+       "value": true
       }
      ]
     },

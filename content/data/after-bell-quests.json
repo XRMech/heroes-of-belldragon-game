@@ -1,0 +1,151 @@
+[
+  {
+    "id": "ab-q-sock",
+    "title": "My Other Sock",
+    "giverNpcId": "evil-home",
+    "askText": "I have pegged out 316 socks. Its partner is MISSING. Black, lace top. Last seen running off to Whisperwood.",
+    "thanksText": "My sock! Hello, Captain Whiff, here is your other half. Do not tell anyone I cried. On the towel.",
+    "requires": ["q-bell"],
+    "objectives": [{ "kind": "collect", "materialId": "evil-sock", "count": 1 }],
+    "reward": { "points": 3, "materials": {}, "coins": 12 },
+    "remindText": "A black sock with a lace top. In Whisperwood, hiding in the long grass by the bat roost. Sneaky thing."
+  },
+  {
+    "id": "ab-q-note",
+    "title": "A Very Stern Note",
+    "giverNpcId": "evil-home",
+    "askText": "Take this note to the Big Turnip in the Tangle Fields. It is VERY strongly worded. It says 'hello'.",
+    "thanksText": "He read it? Did he cry? He did not? ...Next time I shall use capital letters.",
+    "requires": ["ab-q-sock"],
+    "objectives": [{ "kind": "talk", "npcId": "big-turnip" }],
+    "reward": { "points": 2, "materials": {}, "coins": 6 },
+    "remindText": "The Big Turnip. Tangle Fields, near the start. Do not let him pull you into a debate.",
+    "repeat": { "coins": 3 }
+  },
+  {
+    "id": "ab-q-wall",
+    "title": "The Wall, Properly",
+    "giverNpcId": "evil-home",
+    "askText": "My wall has a smudge. A SMUDGE. Go and look at it properly. Then look at it again. Properly.",
+    "thanksText": "You looked at it properly? Twice? Good. It is perfect. I shall fret about it again tomorrow.",
+    "requires": ["ab-q-sock"],
+    "objectives": [{ "kind": "talk", "npcId": "evil-wall" }],
+    "reward": { "points": 2, "materials": {}, "coins": 6 },
+    "remindText": "My wall is right beside my washing line. The smudge is bottom left. You cannot miss it. I can't.",
+    "repeat": { "coins": 3 }
+  },
+  {
+    "id": "ab-q-toast",
+    "title": "Toast, Not Burnt",
+    "giverNpcId": "evil-home",
+    "askText": "Ask Gus at the inn for toast. Not too burnt. A LITTLE burnt. Evil-burnt. He knows.",
+    "thanksText": "Toast! Exactly as burnt as my heart used to be. Delicious. Do not watch me eat it.",
+    "requires": ["ab-q-sock"],
+    "objectives": [{ "kind": "talk", "npcId": "cook" }],
+    "reward": { "points": 2, "materials": {}, "coins": 5 },
+    "remindText": "Gus who makes the food. Inside the Bell and Dragon, the inn at the top left. Say 'evil-burnt'.",
+    "repeat": { "coins": 3 }
+  },
+  {
+    "id": "ab-q-pegs",
+    "title": "Peg Shortage",
+    "giverNpcId": "evil-home",
+    "askText": "317 socks and three pegs. The maths is not on my side. Bring three bits of wood. I shall whittle.",
+    "thanksText": "Pegs! I shall whittle them with my evil whittling knife. It is a spoon. Thank you.",
+    "requires": ["ab-q-sock"],
+    "objectives": [{ "kind": "collect", "materialId": "wood", "count": 3 }],
+    "reward": { "points": 2, "materials": {}, "coins": 5 },
+    "remindText": "Three bits of wood. Fallen branches in the meadow and the woods. Not the signpost. He complained.",
+    "repeat": { "coins": 3 }
+  },
+  {
+    "id": "ab-q-well",
+    "title": "A Joke for the Well",
+    "giverNpcId": "evil-home",
+    "askText": "The Old Well is my best friend. He is sad. Tell him a joke. Not a good one. He prefers bad ones.",
+    "thanksText": "He laughed? I heard an echo of a laugh. That counts. Dark Places club is back ON.",
+    "requires": ["ab-q-sock"],
+    "objectives": [{ "kind": "talk", "npcId": "well" }],
+    "reward": { "points": 2, "materials": {}, "coins": 5 },
+    "remindText": "The Old Well, by the washing line, bottom left of the village. Lean in. Not too far.",
+    "repeat": { "coins": 3 }
+  },
+  {
+    "id": "ab-q-bunny",
+    "title": "A Very Small Favor",
+    "giverNpcId": "evil-home",
+    "askText": "There is a dust bunny in your loft. Tell it I am sorry. For the dust. All of it. For 300 years.",
+    "thanksText": "It forgave me? It sneezed? A sneeze is a kind of yes. I shall take it.",
+    "requires": ["ab-q-sock"],
+    "objectives": [{ "kind": "talk", "npcId": "dust-bunny" }],
+    "reward": { "points": 2, "materials": {}, "coins": 5 },
+    "remindText": "The Heroes' Loft, the house at the bottom left. The dust bunny lives under something. Fluffily.",
+    "repeat": { "coins": 3 }
+  },
+  {
+    "id": "ab-q-duck",
+    "title": "The Splashed Towel",
+    "giverNpcId": "evil-home",
+    "askText": "A blob splashed my mint towel. I want SIX meadow blobs bonked clean. Make the meadow grubby at the board.",
+    "thanksText": "Six clean blobs! My towel is avenged. It was the most evil towel. Now it is the most minty.",
+    "requires": ["ab-q-sock"],
+    "objectives": [{ "kind": "defeat", "monsterId": "mossblob", "count": 6 }],
+    "reward": { "points": 3, "materials": { "gel": 2 }, "coins": 12 },
+    "remindText": "The meadow is clean now. Use the Second Helpings board by the cauldron to make it grubby again."
+  },
+  {
+    "id": "ab-q-echo",
+    "title": "Shout Into the Cave",
+    "giverNpcId": "evil-home",
+    "askText": "Go to the Glowcave and shout 'DARK LORD EVIL IS LOVELY NOW'. The echo rock will tell everyone.",
+    "thanksText": "It echoed? Lovely, lovely, lovely? ...I am not blushing. It is the lavender.",
+    "requires": ["ab-q-duck"],
+    "objectives": [{ "kind": "talk", "npcId": "echo-rock" }],
+    "reward": { "points": 3, "materials": {}, "coins": 8 },
+    "remindText": "The echo rock is just inside the Glowcave, at the very start. It loves a shout."
+  },
+  {
+    "id": "ab-q-gerald",
+    "title": "Where Is Gerald?",
+    "giverNpcId": "evil-home",
+    "askText": "Pia's bun, Gerald, owes me a postcard. Find him. He is always somewhere. Usually somewhere odd.",
+    "thanksText": "You found Gerald? Did he say anything? He never does. He is a bun. I respect that.",
+    "requires": ["ab-q-echo"],
+    "objectives": [{ "kind": "talk", "npcId": "gerald" }],
+    "reward": { "points": 3, "materials": {}, "coins": 8 },
+    "remindText": "Gerald turns up everywhere. Try the top right of the village first. Then everywhere else."
+  },
+  {
+    "id": "ab-q-crown",
+    "title": "Polish My Crown",
+    "giverNpcId": "evil-home",
+    "askText": "I have a crown for laundry days. It is dull. Bring two crystals so I can make it sparkly. Evil-sparkly.",
+    "thanksText": "Sparkly! Fear my crown! It is for folding towels in. Very fearsome folding.",
+    "requires": ["ab-q-gerald"],
+    "objectives": [{ "kind": "collect", "materialId": "crystal", "count": 2 }],
+    "reward": { "points": 3, "materials": {}, "coins": 10 },
+    "remindText": "Two crystals. The Tangle Fields and the Glowcave have shiny crystal rocks. Bonk them."
+  },
+  {
+    "id": "ab-q-teeny",
+    "title": "The Teeny Problem",
+    "giverNpcId": "evil-home",
+    "askText": "A TINY pumpkin king is ruling the Tangle Fields. He kicks my ankles. Make the fields grubby and bonk him.",
+    "thanksText": "He is clean and he said sorry to my ankles. He left his crown. It is teeny. Put it in your loft.",
+    "requires": ["ab-q-crown"],
+    "objectives": [{ "kind": "defeat", "monsterId": "ab-teeny-king", "count": 1 }],
+    "reward": { "points": 5, "materials": { "kingseed": 1 }, "coins": 20 },
+    "remindText": "Use the Second Helpings board to make the Tangle Fields grubby. The teeny king is where the big one was."
+  },
+  {
+    "id": "ab-q-hats",
+    "title": "Hats Off",
+    "giverNpcId": "evil-home",
+    "askText": "A duskwing in Whisperwood is wearing a hat BIGGER than my crown. Unacceptable. Bonk it off. Then her.",
+    "thanksText": "Hat off and the bat is clean! Only I may wear fancy things on my head. And Captain Whiff.",
+    "requires": ["ab-q-teeny"],
+    "objectives": [{ "kind": "defeat", "monsterId": "ab-dame-wing", "count": 1 }],
+    "reward": { "points": 5, "materials": { "wing": 2 }, "coins": 15 },
+    "remindText": "Make Whisperwood grubby at the board. Bonk the floppy hat off, then clean the cross bat under it."
+  }
+]

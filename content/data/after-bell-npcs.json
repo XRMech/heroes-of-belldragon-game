@@ -1,0 +1,69 @@
+[
+  {
+    "id": "evil-wall",
+    "name": "The Evil Wall",
+    "sprite": "thing-ab-evil-wall",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "A wall. Scrubbed so hard it squeaks. Someone has painted '10/10' on it. Twice.",
+      "There is one tiny smudge, bottom left. It might be a smudge. It might be a very small snail.",
+      "A note is pinned on: 'DO NOT LEAN. DO NOT LOOK. DO NOT LOOK AT THE SMUDGE.'"
+    ]
+  },
+  {
+    "id": "bunting",
+    "name": "Bunting",
+    "sprite": "thing-ab-bunting",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "Flags! Every color in Belldragon, and one mint one. Guess whose.",
+      "The bunting flaps in the clean breeze. It smells of soap and, faintly, of toast.",
+      "Somebody has written 'HOORAY' on one flag and 'hooray (grumble)' on another."
+    ]
+  },
+  {
+    "id": "signpost-fresh",
+    "name": "Signpost",
+    "sprite": "thing-ab-signpost-new",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "Freshly painted! Mind the wet bits. East: adventure, now with less smell. West: home.",
+      "Potions: Fizz's shop, the house south-east, under the SHOP sign. I say it nicer now.",
+      "Somebody painted a heart on me. I am pretending not to have noticed. I have noticed."
+    ]
+  },
+  {
+    "id": "washing-full",
+    "name": "Washing Line",
+    "sprite": "thing-ab-washing-full",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "Socks! A towel! A very small vest! I am FULL. This is the best day of my life. Again.",
+      "Dark Lord Evil pegs me out every morning. He hums. He thinks nobody hears him humming.",
+      "The mint towel is his. He says it is evil. It is very soft. That is not very evil."
+    ]
+  },
+  {
+    "id": "retired-king",
+    "name": "The Gourd King",
+    "sprite": "gourdking",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "I am the village greeter now. Welcome! Kneel if you like. Nobody has to. Nobody does.",
+      "A teeny pumpkin has crowned himself in my old fields. Kids today. Bonk him for me, gently.",
+      "I grow pumpkins now. Small ones. Polite ones. None of them wants a crown. I checked.",
+      "Clean is lovely. I can see my own toes. I have ten. I counted them twice to be sure."
+    ]
+  },
+  {
+    "id": "polish-maw",
+    "name": "Deepmaw",
+    "sprite": "ab-half-maw",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": [
+      "I polish the Great Bell every morning. From the inside. It is cosy in there. *ding*",
+      "My hiccups are gone! Mostly. *hic* ...That one was on purpose. For old times' sake.",
+      "Two little worms in the cave are hiccuping like I used to. Cousins. Bonk them clean, please."
+    ]
+  }
+]

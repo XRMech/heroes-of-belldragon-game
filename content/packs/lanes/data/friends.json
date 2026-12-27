@@ -1,0 +1,41 @@
+[
+  {
+    "monsterId": "lanes-smudge",
+    "snack": "gel",
+    "run": "hop",
+    "lines": [
+      "I used to be soot on a wall. Now I am a happy spot on the grass.",
+      "Be careful, I leave a tiny smudge. Only a tiny one. A friendly smudge.",
+      "I have eyes now! I will use them to look at you. Hello!",
+      "Something gooey would help me stay a nice round shape."
+    ],
+    "yum": "Gooey! I feel very round and very happy!",
+    "nope": "Hm, no thank you. But I will think of you when I smudge."
+  },
+  {
+    "monsterId": "lanes-lintmoth",
+    "snack": "lanes-sock",
+    "run": "flutter",
+    "lines": [
+      "I smell of spring! Can you smell it? Spring! Spring!",
+      "I am made of one thousand pockets. All of them are happy.",
+      "Flutter flutter. That is moth for 'please do that again'.",
+      "A lost sock would make a lovely snack. The fluffy ones, ideally."
+    ],
+    "yum": "A sock! Flutter, flutter, flutter! A WHOLE sock!",
+    "nope": "Flutter? No thank you. But what lovely fluff you have!"
+  },
+  {
+    "monsterId": "lanes-wriggler",
+    "snack": "silk",
+    "run": "scurry",
+    "lines": [
+      "Wriggle wriggle. That means hello. Wriggle.",
+      "I used to live in a plughole. The green has a MUCH better view.",
+      "Stroke the wiggly end. No, the other wiggly end. Yes!",
+      "I would love something silky and soft to wriggle in."
+    ],
+    "yum": "Silk! Wriggle wriggle wriggle! I am very comfy now!",
+    "nope": "Wriggle, no thank you. But please keep stroking!"
+  }
+]

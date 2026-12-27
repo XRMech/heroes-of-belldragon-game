@@ -85,6 +85,14 @@
       "y": 0.6
     },
     "arriveText": "Sunny, yes. Also a bit squelchy today. Mind the blobs.",
+    "helping": {
+      "after": { "questDone": "q-bell" },
+      "name": "Sunny Meadow",
+      "blurb": "Every blob stuck into one enormous, very slow blob.",
+      "boss": "ab-big-blob",
+      "firstCoins": 40,
+      "coins": 10
+    },
     "hearts": {
       "amount": 10,
       "chancePct": 8,
@@ -105,6 +113,14 @@
       "y": 0.48
     },
     "arriveText": "The trees are whispering. Today it is mostly 'phew'.",
+    "helping": {
+      "after": { "questDone": "q-bell" },
+      "name": "Whisperwood",
+      "blurb": "A grand bat in a floppy hat. Bonk the hat off first!",
+      "boss": "ab-hat-wing",
+      "firstCoins": 45,
+      "coins": 10
+    },
     "hearts": {
       "amount": 10,
       "chancePct": 8,
@@ -125,6 +141,14 @@
       "y": 0.3
     },
     "arriveText": "Somewhere ahead, a very large pumpkin is practicing a speech.",
+    "helping": {
+      "after": { "questDone": "q-bell" },
+      "name": "Tangle Fields",
+      "blurb": "A teeny, very fast Gourd King. Mind your ankles.",
+      "boss": "ab-teeny-king",
+      "firstCoins": 50,
+      "coins": 12
+    },
     "hearts": {
       "amount": 15,
       "chancePct": 8,
@@ -145,6 +169,14 @@
       "y": 0.8
     },
     "arriveText": "It glows. And something in here keeps hiccuping chimes.",
+    "helping": {
+      "after": { "questDone": "q-bell" },
+      "name": "Glowcave",
+      "blurb": "Two half-size Deepmaws, hiccuping in turns.",
+      "boss": "ab-half-maw",
+      "firstCoins": 50,
+      "coins": 12
+    },
     "hearts": {
       "amount": 15,
       "chancePct": 8,
@@ -165,6 +197,14 @@
       "y": 0.12
     },
     "arriveText": "The stairs are deep in socks. Breathe through your mouth.",
+    "helping": {
+      "after": { "questDone": "q-bell" },
+      "name": "Old Bell Tower",
+      "blurb": "Three little Glimmers at the top. Always together.",
+      "boss": "ab-glimmer-trio",
+      "firstCoins": 55,
+      "coins": 12
+    },
     "hearts": {
       "amount": 15,
       "chancePct": 8,

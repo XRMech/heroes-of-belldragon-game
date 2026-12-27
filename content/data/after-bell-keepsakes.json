@@ -1,0 +1,26 @@
+[
+  {
+    "id": "whiff-sock",
+    "name": "Captain Whiff",
+    "description": "The captain of Dark Lord Evil's 317 socks, in a tiny hat. Now with his other half.",
+    "sprite": "keepsake-ab-whiff-sock",
+    "place": "wall",
+    "gift": { "questDone": "ab-q-sock" }
+  },
+  {
+    "id": "strong-note",
+    "name": "Strongly Worded Note",
+    "description": "It says 'hello'. Underlined three times. Framed, by a turnip, who sent it back.",
+    "sprite": "keepsake-ab-strong-note",
+    "place": "wall",
+    "gift": { "questDone": "ab-q-note" }
+  },
+  {
+    "id": "teeny-crown",
+    "name": "Teeny Crown",
+    "description": "A crown for a very small king. It fits on one finger. He says sorry about the ankles.",
+    "sprite": "keepsake-ab-teeny-crown",
+    "place": "shelf",
+    "gift": { "questDone": "ab-q-teeny" }
+  }
+]

@@ -1,0 +1,175 @@
+[
+  {
+    "id": "dragons-ab-party-soot",
+    "name": "Party-Hat Sootling",
+    "sprite": "dragons-ab-party-soot",
+    "maxHealth": 420,
+    "attack": 7,
+    "defense": 1,
+    "speed": 30,
+    "behavior": "boss",
+    "becomes": "dragons-ab-bare-soot",
+    "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 240, "width": 20, "windupMs": 800, "recoverMs": 1000, "knockback": 16, "projectileSpeed": 120 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "projectile", "damageMult": 1, "range": 250, "width": 22, "windupMs": 750, "recoverMs": 950, "knockback": 18, "projectileSpeed": 130 },
+        "text": "Nobody bonks the birthday dragon! It is not my birthday."
+      }
+    ],
+    "points": 0,
+    "drops": [],
+    "description": "A great sootling at a party nobody invited it to. Bonk the hat off.",
+    "sightText": "It is my party! I will puff if I want to!",
+    "cleanText": "My HAT! It had a bobble and everything!",
+    "shotSprite": "fx-dragons-smoke-ring",
+    "freed": {
+      "lines": [
+        "Off to find a new hat. A sensible one. With a bobble.",
+        "I'll go home and puff some tidy rings. Party's over.",
+        "Hats off to you! Sorry. Too soon?"
+      ]
+    }
+  },
+  {
+    "id": "dragons-ab-bare-soot",
+    "name": "Hatless Sootling",
+    "sprite": "dragons-ab-bare-soot",
+    "maxHealth": 1100,
+    "attack": 6,
+    "defense": 1,
+    "speed": 34,
+    "behavior": "boss",
+    "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 250, "width": 22, "windupMs": 750, "recoverMs": 950, "knockback": 18, "projectileSpeed": 130 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 60,
+        "attack": { "kind": "projectile", "damageMult": 1.2, "range": 260, "width": 24, "windupMs": 700, "recoverMs": 900, "knockback": 20, "projectileSpeed": 140 },
+        "summon": { "monsterId": "dragons-sootling", "count": 1 },
+        "text": "Guests! Puff at them! It is still a party!"
+      },
+      {
+        "atHealthPctBelow": 25,
+        "attack": { "kind": "burst", "damageMult": 1, "range": 80, "width": 80, "windupMs": 900, "recoverMs": 900, "knockback": 40 },
+        "text": "Fine. The party is over. Grump."
+      }
+    ],
+    "points": 6,
+    "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 3, "max": 4 }],
+    "description": "Without the hat it is just a very cross, very sooty dragon.",
+    "sightText": "You popped my party. I shall pop YOU. With smoke.",
+    "cleanText": "Clean scales! That is a much better present.",
+    "shotSprite": "fx-dragons-smoke-ring",
+    "freed": {
+      "lines": [
+        "I'll throw a proper party. You're invited. Bring a bonk.",
+        "Home for cake. Smoky cake. My favorite.",
+        "Thank you for cleaning me. Best party ever, really."
+      ]
+    }
+  },
+  {
+    "id": "dragons-ab-itty-flit",
+    "name": "Itty Great Flitling",
+    "sprite": "dragons-ab-itty-flit",
+    "maxHealth": 900,
+    "attack": 7,
+    "defense": 1,
+    "speed": 150,
+    "behavior": "boss",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 26, "width": 20, "windupMs": 450, "recoverMs": 1500, "knockback": 14 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "thrust", "damageMult": 1.1, "range": 28, "width": 22, "windupMs": 450, "recoverMs": 1400, "knockback": 16 },
+        "summon": { "monsterId": "dragons-flitling", "count": 2 },
+        "text": "Swoop squad! The small swoop squad!"
+      }
+    ],
+    "points": 6,
+    "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 2, "max": 3 }],
+    "description": "The biggest flitling, shrunk in the wash. Still thinks it is huge.",
+    "sightText": "I have the biggest wings on the hill! ...Teeny ones.",
+    "cleanText": "I am small AND clean. Small is good. Small fits in pockets.",
+    "aloft": true,
+    "freed": {
+      "lines": [
+        "I'll zip home. Very fast. Watch! ...Did you see?",
+        "Small and speedy. I shall deliver the taco orders.",
+        "Thank you! I'll grow back. Probably. One day."
+      ]
+    }
+  },
+  {
+    "id": "dragons-ab-huge-snooze",
+    "name": "Enormous Snoozling",
+    "sprite": "dragons-ab-huge-snooze",
+    "maxHealth": 1800,
+    "attack": 7,
+    "defense": 2,
+    "speed": 10,
+    "behavior": "boss",
+    "attackSpec": { "kind": "burst", "damageMult": 1, "range": 96, "width": 96, "windupMs": 1300, "recoverMs": 1200, "knockback": 32 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 65,
+        "attack": { "kind": "burst", "damageMult": 1.1, "range": 104, "width": 104, "windupMs": 1250, "recoverMs": 1200, "knockback": 36 },
+        "summon": { "monsterId": "dragons-snoozling", "count": 2 },
+        "text": "Little ones... come and nap... on the heroes..."
+      },
+      {
+        "atHealthPctBelow": 30,
+        "attack": { "kind": "burst", "damageMult": 1.2, "range": 112, "width": 112, "windupMs": 1200, "recoverMs": 1100, "knockback": 40 },
+        "text": "I am NOT awake. This is a dream. A bonky dream."
+      }
+    ],
+    "points": 8,
+    "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 3, "max": 5 }],
+    "description": "A snoozling that slept so long it grew. Very, very slow.",
+    "sightText": "Zzz... a hero... zzz... I shall get up... next week...",
+    "cleanText": "Is it morning? I feel lovely and small. ...Ish.",
+    "freed": {
+      "lines": [
+        "Back to bed. A bigger bed. Somebody find me a bigger bed.",
+        "Thank you, dears. I'll snore more quietly now. Promise.",
+        "I'll roll home. Rolling is like walking, but lying down."
+      ]
+    }
+  },
+  {
+    "id": "dragons-ab-half-snore",
+    "name": "Half Grumblesnore",
+    "sprite": "dragons-ab-half-snore",
+    "maxHealth": 1000,
+    "attack": 5,
+    "defense": 3,
+    "speed": 45,
+    "behavior": "boss",
+    "attackSpec": { "kind": "arc", "damageMult": 1, "range": 60, "width": 130, "windupMs": 800, "recoverMs": 900, "knockback": 40 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "burst", "damageMult": 1, "range": 80, "width": 80, "windupMs": 1100, "recoverMs": 1000, "knockback": 48 },
+        "summon": { "monsterId": "dragons-zoomling", "count": 1 },
+        "text": "This is HALF my hill. I was asleep on it FIRST."
+      }
+    ],
+    "points": 6,
+    "drops": [{ "materialId": "dragons-scale", "chance": 1, "min": 2, "max": 3 }],
+    "description": "Two grumpy little cousins of Grumblesnore. Twice the grumble.",
+    "sightText": "WHO rang that bell? We BOTH want to know!",
+    "cleanText": "...Have you got half a hanky? A small one?",
+    "freed": {
+      "lines": [
+        "Half a nap for me. The other half for my cousin.",
+        "We'll go and sit with Uncle Grumble. Grumpily.",
+        "Thank you. That was half nice. Fine. All nice."
+      ]
+    }
+  }
+]

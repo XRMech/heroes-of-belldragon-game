@@ -1,0 +1,132 @@
+[
+  {
+    "monsterId": "mossblob",
+    "snack": "gel",
+    "run": "bounce",
+    "lines": [
+      "Boing! Did you see that? I bounced a WHOLE inch!",
+      "I used to be grimy. Now I am a minty, bouncy puddle. Ahhh.",
+      "Ooh, that tickles! Do the wobbly bit at the back.",
+      "I keep dreaming of something gooey. Just saying. Boing."
+    ],
+    "yum": "Gooey! Mmm! That is my very favourite!",
+    "nope": "Hm. Not gooey enough. But thank you for thinking of me!"
+  },
+  {
+    "monsterId": "grubling",
+    "snack": "silk",
+    "run": "waddle",
+    "lines": [
+      "I am fierce. I am VERY fierce. Please keep stroking me.",
+      "Nibble nibble. Is that a leaf? No? Hm. Nibble anyway.",
+      "One day I will be a butterfly. Or a moth. Whichever is fluffier.",
+      "Something soft and silky would make today perfect."
+    ],
+    "yum": "Silky! Nibble nibble! I am a very happy caterpillar!",
+    "nope": "I am fierce, not fussy, but... no. Thank you anyway."
+  },
+  {
+    "monsterId": "buzzer",
+    "snack": "stinger",
+    "run": "zoom",
+    "lines": [
+      "Bzzz! Sorry about before. I was in a bit of a mood.",
+      "Bzzz. Calm now. Bzzzzz. Calmer than that, even.",
+      "Do you have anything with a zing? Bzz. Asking for a bee.",
+      "Honey and sunshine and a good stroke. Bzzz. Perfect."
+    ],
+    "yum": "ZING! Bzzz! That was exactly the right amount of zing!",
+    "nope": "Bzz. Close, but no zing. Still, what a kind thought!"
+  },
+  {
+    "monsterId": "duskwing",
+    "snack": "wing",
+    "run": "flutter",
+    "lines": [
+      "Good evening! Or morning. I never know. Lovely manners now!",
+      "Squeak! That is bat for 'thank you very much'.",
+      "I used to screech all night. Now I just hum. Hmmm.",
+      "A fluffy feather is the nicest thing to find. Just saying."
+    ],
+    "yum": "A feather! How thoughtful! Squeak, squeak, squeak!",
+    "nope": "Squeak? Not quite. But what lovely manners you have!"
+  },
+  {
+    "monsterId": "knotscale",
+    "snack": "fang",
+    "run": "scurry",
+    "lines": [
+      "I am untying myself. Slowly. It is going very well.",
+      "Hsss, but a friendly one. Hsss-hello!",
+      "You can stroke the knot bit. It likes that.",
+      "I could really crunch on something. Hsss. Something sharp."
+    ],
+    "yum": "Crunch! Hsss! I am knot-tied-up with happiness!",
+    "nope": "Hsss. Not crunchy. But I am glad you asked."
+  },
+  {
+    "monsterId": "snapbloom",
+    "snack": "petal",
+    "run": "nap",
+    "lines": [
+      "I can WALK now! Slowly. Zzz. Where was I going?",
+      "Sunshine and a stroke. I could stay here until I turn into a seed.",
+      "I used to spit seeds. Now I just smile. Smile, smile.",
+      "A fresh petal would be lovely. A snap petal, if you have one."
+    ],
+    "yum": "A petal! Snap, snap! Thank you, thank you!",
+    "nope": "Oh, that is not for flowers. Thank you for the thought!"
+  },
+  {
+    "monsterId": "peeper",
+    "snack": "wisp",
+    "run": "bounce",
+    "lines": [
+      "I can see EVERYTHING from here. Hello! Hello! Hello!",
+      "A little breeze would be nice. A little stroke is nicer.",
+      "I have never been this clean. I may float away with joy.",
+      "Something sparkly in the air would be perfect. A wisp, maybe."
+    ],
+    "yum": "Wisp dust! It sparkles in my eyes! Wheee!",
+    "nope": "Hm. Not sparkly enough. But what a kind person you are!"
+  },
+  {
+    "monsterId": "burrower",
+    "snack": "ore",
+    "run": "waddle",
+    "lines": [
+      "Hello! Up here! No, further up. There. Hello!",
+      "I only dig for fun now. I dug a very small hole just for you.",
+      "Mole fact: I can stroke myself with my own paws. It is not as nice.",
+      "A bit of iron ore to nibble on would make my whole week."
+    ],
+    "yum": "Ore! Oh, glorious ore! Crunch crunch crunch!",
+    "nope": "Hm. Not rocky enough. Thank you, though! Hole offer still stands."
+  },
+  {
+    "monsterId": "glimmer",
+    "snack": "crystal",
+    "run": "flutter",
+    "lines": [
+      "I am glowing! Can you tell? I am glowing a bit more!",
+      "Strokes make me shine. This is a scientific fact. I made it up.",
+      "I light up the whole green at night. You are welcome!",
+      "A glow crystal to snack on would make me brighter than ever."
+    ],
+    "yum": "A crystal! I am the brightest I have ever been!",
+    "nope": "Hm. Not shiny enough. But your thought was very bright!"
+  },
+  {
+    "monsterId": "straysock",
+    "snack": "herb",
+    "run": "hop",
+    "lines": [
+      "Hop. Hop. It is so nice and roomy out here! Hop!",
+      "I am looking for my other half. Or a washing line. Either.",
+      "Stroke my stripy bit. No, the other stripy bit. Perfect.",
+      "I could do with something fresh and herby. I smell a bit of bell."
+    ],
+    "yum": "Herbs! Fresh as a clean line on a sunny day! Hop hop!",
+    "nope": "Hop. No thank you. But I will remember you offered!"
+  }
+]

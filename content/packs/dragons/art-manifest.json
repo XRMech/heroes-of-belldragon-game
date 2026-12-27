@@ -1,5 +1,21 @@
 [
   {
+    "path": "art/after-bell/dragons-ab-half-snore.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/after-bell/dragons-ab-itty-flit.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/after-bell/dragons-ab-party-soot.png",
+    "source": "family-dragons"
+  },
+  {
+    "path": "art/after-bell/dragons-thing-ab-taco-stand.png",
+    "source": "family-dragons"
+  },
+  {
     "path": "art/companions/dragons-puff-friend.png",
     "source": "family-dragons"
   },
@@ -58,6 +74,26 @@
   {
     "path": "art/keepsakes/dragons-taco-poster.png",
     "source": "family-dragons"
+  },
+  {
+    "path": "art/keepsakes/fr-dragons-flitling.png",
+    "source": "family-friends-dragons"
+  },
+  {
+    "path": "art/keepsakes/fr-dragons-lidling.png",
+    "source": "family-friends-dragons"
+  },
+  {
+    "path": "art/keepsakes/fr-dragons-snoozling.png",
+    "source": "family-friends-dragons"
+  },
+  {
+    "path": "art/keepsakes/fr-dragons-sootling.png",
+    "source": "family-friends-dragons"
+  },
+  {
+    "path": "art/keepsakes/fr-dragons-zoomling.png",
+    "source": "family-friends-dragons"
   },
   {
     "path": "art/monsters/dragons-flitling-free.png",

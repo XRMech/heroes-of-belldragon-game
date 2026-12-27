@@ -117,6 +117,18 @@
       }
     }
   },
+  "brook-keepsake-fr-crab": {
+    "sheet": "art/keepsakes/fr-brook-crab.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "brook-keepsake-singing-shell": {
     "sheet": "art/keepsakes/brook-singing-shell.png",
     "frameW": 24,

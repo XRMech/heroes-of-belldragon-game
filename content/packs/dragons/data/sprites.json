@@ -21,6 +21,343 @@
       }
     }
   },
+  "dragons-ab-bare-soot": {
+    "sheet": "art/monsters/dragons-great-sootling.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-ab-half-snore": {
+    "sheet": "art/after-bell/dragons-ab-half-snore.png",
+    "frameW": 96,
+    "frameH": 96,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-ab-huge-snooze": {
+    "sheet": "art/monsters/dragons-snoozling.png",
+    "frameW": 64,
+    "frameH": 64,
+    "scale": 3,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-ab-itty-flit": {
+    "sheet": "art/after-bell/dragons-ab-itty-flit.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "dragons-ab-party-soot": {
+    "sheet": "art/after-bell/dragons-ab-party-soot.png",
+    "frameW": 128,
+    "frameH": 188,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
   "dragons-egg-nest": {
     "sheet": "art/things/dragons-egg-nest.png",
     "frameW": 48,
@@ -614,6 +951,66 @@
   "dragons-keepsake-egg-light": {
     "sheet": "art/keepsakes/dragons-egg-light.png",
     "frameW": 26,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-keepsake-fr-flitling": {
+    "sheet": "art/keepsakes/fr-dragons-flitling.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-keepsake-fr-lidling": {
+    "sheet": "art/keepsakes/fr-dragons-lidling.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-keepsake-fr-snoozling": {
+    "sheet": "art/keepsakes/fr-dragons-snoozling.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-keepsake-fr-sootling": {
+    "sheet": "art/keepsakes/fr-dragons-sootling.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-keepsake-fr-zoomling": {
+    "sheet": "art/keepsakes/fr-dragons-zoomling.png",
+    "frameW": 28,
     "frameH": 28,
     "anims": {
       "idle": {
@@ -1384,6 +1781,33 @@
         "fps": 1
       },
       "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-thing-ab-taco-stand": {
+    "sheet": "art/after-bell/dragons-thing-ab-taco-stand.png",
+    "frameW": 48,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
         "row": 0,
         "frames": 1,
         "fps": 1

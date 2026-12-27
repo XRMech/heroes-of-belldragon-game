@@ -91,5 +91,12 @@
     "name": "Old Bubbly",
     "sprite": "furnishing-cauldron",
     "line": "I was the village wash tub once. Same bubbles, more fizz! Drop something in, dearie."
+  },
+  {
+    "id": "village-racepost",
+    "kind": "racepost",
+    "name": "Green Post",
+    "sprite": "furnishing-racepost",
+    "line": "Friends on the green like a snack, a stroke and a good race. Chalk board's here for the winners!"
   }
 ]

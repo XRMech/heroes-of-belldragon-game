@@ -1,0 +1,9 @@
+[
+  {
+    "id": "evil-sock",
+    "name": "Lace-Top Sock",
+    "icon": "art/icons/evil-sock.png",
+    "description": "A black sock with a lace top. It belongs to somebody very evil. And very fussy.",
+    "rare": true
+  }
+]

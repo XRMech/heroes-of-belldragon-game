@@ -7,5 +7,14 @@
     "place": "shelf",
     "price": 26,
     "talk": { "line": "You hold it to your ear. Splish, splash, la la la. The brook still remembers you.", "sound": "wave" }
+  },
+  {
+    "id": "brook-fr-crab",
+    "name": "Crab's Drawing",
+    "description": "A crayon picture of a crab going sideways, very forwards.",
+    "sprite": "brook-keepsake-fr-crab",
+    "place": "shelf",
+    "gift": { "friend": "brook-crab" },
+    "talk": { "line": "Snip snip! That means thank you, in crab.", "sound": "bonk-squeak", "wobble": true }
   }
 ]

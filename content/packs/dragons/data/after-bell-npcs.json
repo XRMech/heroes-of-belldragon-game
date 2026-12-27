@@ -1,0 +1,35 @@
+[
+  {
+    "id": "dragons-ab-taco-stand",
+    "name": "Taco Stand",
+    "sprite": "dragons-thing-ab-taco-stand",
+    "onlyWhen": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "TACOS! Every day now. A little sootling toasts the shells. Gently. Mostly gently.",
+      "Today's special: the Grumble Wrap. It is a taco that sighs when you bite it.",
+      "A sign says 'NO DRAGONS BEHIND THE COUNTER'. A small dragon is behind the counter."
+    ]
+  },
+  {
+    "id": "dragons-ab-pegger",
+    "name": "Pip",
+    "sprite": "dragons-zoomling-free",
+    "onlyWhen": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "I help Dark Lord Evil peg socks! I am VERY fast at pegging. And at dropping.",
+      "He says I am his 'evil apprentice'. I do not know what evil is. It sounds like socks.",
+      "Three hundred and seventeen socks! I counted! Then I lost count! Then I counted again!"
+    ]
+  },
+  {
+    "id": "dragons-ab-snacker",
+    "name": "Toasty",
+    "sprite": "dragons-sootling-free",
+    "onlyWhen": { "questDone": "dragons-q-feast" },
+    "lines": [
+      "I toast the taco shells. Not too much. A puff, a puff, and DONE.",
+      "Gus says my toast is better than his. Gus is crying a bit. Happy crying.",
+      "Some places got grubby again for fun. Grubby for FUN! You people are funny."
+    ]
+  }
+]

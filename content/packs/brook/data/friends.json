@@ -1,0 +1,15 @@
+[
+  {
+    "monsterId": "brook-crab",
+    "snack": "brook-shell",
+    "run": "scurry",
+    "lines": [
+      "I am going forwards. Look! Sideways! Forwards! Same thing.",
+      "Snip snip! That is crab for 'that is so nice'.",
+      "The grass is not as wet as the brook, but it is not as pinchy either.",
+      "A singing shell would be the best present. They hum so nicely."
+    ],
+    "yum": "A singing shell! Snip! Hum! I love it!",
+    "nope": "Snip? No thank you. Not a shell. But snip for trying!"
+  }
+]

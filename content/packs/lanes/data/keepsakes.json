@@ -1,0 +1,29 @@
+[
+  {
+    "id": "lanes-fr-smudge",
+    "name": "Smudge's Drawing",
+    "description": "A crayon picture of a round, dark friend with eyes. A tiny smudge got on the corner.",
+    "sprite": "lanes-keepsake-fr-smudge",
+    "place": "shelf",
+    "gift": { "friend": "lanes-smudge" },
+    "talk": { "line": "Hello! says the picture, and leaves a friendly smudge on your thumb.", "sound": "hello", "wobble": true }
+  },
+  {
+    "id": "lanes-fr-moth",
+    "name": "Lintmoth's Drawing",
+    "description": "A crayon picture of a fluffy moth. It smells faintly of spring.",
+    "sprite": "lanes-keepsake-fr-lintmoth",
+    "place": "shelf",
+    "gift": { "friend": "lanes-lintmoth" },
+    "talk": { "line": "Flutter, flutter. It smells like spring in here now.", "sound": "wave", "wobble": true }
+  },
+  {
+    "id": "lanes-fr-wriggle",
+    "name": "Wriggler's Drawing",
+    "description": "A crayon picture of a long blue wriggler, wriggling happily across the page.",
+    "sprite": "lanes-keepsake-fr-wriggler",
+    "place": "shelf",
+    "gift": { "friend": "lanes-wriggler" },
+    "talk": { "line": "Wriggle wriggle. The picture waves its tail.", "sound": "giggle", "wobble": true }
+  }
+]

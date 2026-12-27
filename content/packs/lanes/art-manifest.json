@@ -8,6 +8,18 @@
     "source": "family-lanes"
   },
   {
+    "path": "art/keepsakes/fr-lanes-lintmoth.png",
+    "source": "family-friends-lanes"
+  },
+  {
+    "path": "art/keepsakes/fr-lanes-smudge.png",
+    "source": "family-friends-lanes"
+  },
+  {
+    "path": "art/keepsakes/fr-lanes-wriggler.png",
+    "source": "family-friends-lanes"
+  },
+  {
     "path": "art/monsters/lanes-hamper.png",
     "source": "family-lanes"
   },

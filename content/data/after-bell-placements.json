@@ -1,0 +1,41 @@
+[
+  { "id": "ab-say-signpost", "areaId": "village", "kind": "npc-spawn", "npcId": "signpost-fresh", "pos": { "x": 912, "y": 400 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-say-washing", "areaId": "village", "kind": "npc-spawn", "npcId": "washing-full", "pos": { "x": 176, "y": 816 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-say-washing-2", "areaId": "village", "kind": "npc-spawn", "npcId": "washing-full", "pos": { "x": 1072, "y": 848 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-say-evil-wall", "areaId": "village", "kind": "npc-spawn", "npcId": "evil-wall", "pos": { "x": 1200, "y": 912 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-say-bunting", "areaId": "village", "kind": "npc-spawn", "npcId": "bunting", "pos": { "x": 656, "y": 336 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-say-bunting-2", "areaId": "village", "kind": "npc-spawn", "npcId": "bunting", "pos": { "x": 1040, "y": 336 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-say-king", "areaId": "village", "kind": "npc-spawn", "npcId": "retired-king", "pos": { "x": 1184, "y": 304 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-say-maw", "areaId": "village", "kind": "npc-spawn", "npcId": "polish-maw", "pos": { "x": 624, "y": 304 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-helpings-board", "areaId": "village", "kind": "furnishing", "furnishingId": "helpings-board", "pos": { "x": 880, "y": 528 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-lost-sock", "areaId": "woods", "kind": "gather-spawn", "gatherId": "ab-lost-sock", "pos": { "x": 600, "y": 560 }, "when": { "from": { "questDone": "q-bell" } } },
+
+  { "id": "ab-meadow-boss", "areaId": "meadow", "kind": "monster-spawn", "monsterId": "ab-big-blob", "pos": { "x": 1616, "y": 1232 }, "count": 1, "radius": 0, "when": { "from": { "flag": "again:meadow" } } },
+  { "id": "ab-meadow-blobs", "areaId": "meadow", "kind": "monster-spawn", "monsterId": "mossblob", "pos": { "x": 656, "y": 976 }, "count": 4, "radius": 96, "when": { "from": { "flag": "again:meadow" } } },
+  { "id": "ab-meadow-buzz", "areaId": "meadow", "kind": "monster-spawn", "monsterId": "buzzer", "pos": { "x": 1456, "y": 400 }, "count": 3, "radius": 96, "when": { "from": { "flag": "again:meadow" } } },
+  { "id": "ab-meadow-peep", "areaId": "meadow", "kind": "monster-spawn", "monsterId": "peeper", "pos": { "x": 400, "y": 1168 }, "count": 2, "radius": 96, "when": { "from": { "flag": "again:meadow" } } },
+  { "id": "ab-meadow-grubs", "areaId": "meadow", "kind": "monster-spawn", "monsterId": "grubling", "pos": { "x": 976, "y": 400 }, "count": 3, "radius": 96, "when": { "from": { "flag": "again:meadow" } } },
+
+  { "id": "ab-woods-boss", "areaId": "woods", "kind": "monster-spawn", "monsterId": "ab-hat-wing", "pos": { "x": 976, "y": 976 }, "count": 1, "radius": 0, "when": { "from": { "flag": "again:woods" } } },
+  { "id": "ab-woods-wings", "areaId": "woods", "kind": "monster-spawn", "monsterId": "duskwing", "pos": { "x": 656, "y": 496 }, "count": 3, "radius": 96, "when": { "from": { "flag": "again:woods" } } },
+  { "id": "ab-woods-knots", "areaId": "woods", "kind": "monster-spawn", "monsterId": "knotscale", "pos": { "x": 1424, "y": 592 }, "count": 3, "radius": 96, "when": { "from": { "flag": "again:woods" } } },
+  { "id": "ab-woods-glim", "areaId": "woods", "kind": "monster-spawn", "monsterId": "glimmer", "pos": { "x": 816, "y": 1232 }, "count": 2, "radius": 96, "when": { "from": { "flag": "again:woods" } } },
+  { "id": "ab-woods-snap", "areaId": "woods", "kind": "monster-spawn", "monsterId": "snapbloom", "pos": { "x": 272, "y": 208 }, "count": 1, "radius": 96, "when": { "from": { "flag": "again:woods" } } },
+
+  { "id": "ab-fields-boss", "areaId": "fields", "kind": "monster-spawn", "monsterId": "ab-teeny-king", "pos": { "x": 1584, "y": 624 }, "count": 1, "radius": 0, "when": { "from": { "flag": "again:fields" } } },
+  { "id": "ab-fields-peep", "areaId": "fields", "kind": "monster-spawn", "monsterId": "peeper", "pos": { "x": 496, "y": 912 }, "count": 3, "radius": 96, "when": { "from": { "flag": "again:fields" } } },
+  { "id": "ab-fields-burrow", "areaId": "fields", "kind": "monster-spawn", "monsterId": "burrower", "pos": { "x": 848, "y": 464 }, "count": 3, "radius": 96, "when": { "from": { "flag": "again:fields" } } },
+  { "id": "ab-fields-knots", "areaId": "fields", "kind": "monster-spawn", "monsterId": "knotscale", "pos": { "x": 400, "y": 1232 }, "count": 2, "radius": 96, "when": { "from": { "flag": "again:fields" } } },
+  { "id": "ab-fields-wings", "areaId": "fields", "kind": "monster-spawn", "monsterId": "duskwing", "pos": { "x": 976, "y": 1232 }, "count": 3, "radius": 96, "when": { "from": { "flag": "again:fields" } } },
+
+  { "id": "ab-cave-boss", "areaId": "cave", "kind": "monster-spawn", "monsterId": "ab-half-maw", "pos": { "x": 3600, "y": 560 }, "count": 2, "radius": 48, "when": { "from": { "flag": "again:cave" } } },
+  { "id": "ab-cave-wings", "areaId": "cave", "kind": "monster-spawn", "monsterId": "duskwing", "pos": { "x": 688, "y": 336 }, "count": 3, "radius": 48, "when": { "from": { "flag": "again:cave" } } },
+  { "id": "ab-cave-glim", "areaId": "cave", "kind": "monster-spawn", "monsterId": "glimmer", "pos": { "x": 1552, "y": 464 }, "count": 3, "radius": 32, "when": { "from": { "flag": "again:cave" } } },
+  { "id": "ab-cave-burrow", "areaId": "cave", "kind": "monster-spawn", "monsterId": "burrower", "pos": { "x": 2640, "y": 432 }, "count": 3, "radius": 32, "when": { "from": { "flag": "again:cave" } } },
+
+  { "id": "ab-tower-boss", "areaId": "tower", "kind": "monster-spawn", "monsterId": "ab-glimmer-trio", "pos": { "x": 3312, "y": 176 }, "count": 3, "radius": 32, "when": { "from": { "flag": "again:tower" } } },
+  { "id": "ab-tower-peep", "areaId": "tower", "kind": "monster-spawn", "monsterId": "peeper", "pos": { "x": 560, "y": 560 }, "count": 3, "radius": 32, "when": { "from": { "flag": "again:tower" } } },
+  { "id": "ab-tower-glim", "areaId": "tower", "kind": "monster-spawn", "monsterId": "glimmer", "pos": { "x": 1040, "y": 432 }, "count": 2, "radius": 32, "when": { "from": { "flag": "again:tower" } } },
+  { "id": "ab-tower-knots", "areaId": "tower", "kind": "monster-spawn", "monsterId": "knotscale", "pos": { "x": 2512, "y": 368 }, "count": 3, "radius": 32, "when": { "from": { "flag": "again:tower" } } },
+  { "id": "ab-tower-peep-2", "areaId": "tower", "kind": "monster-spawn", "monsterId": "peeper", "pos": { "x": 2864, "y": 208 }, "count": 2, "radius": 32, "when": { "from": { "flag": "again:tower" } } }
+]

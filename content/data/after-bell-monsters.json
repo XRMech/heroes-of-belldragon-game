@@ -1,0 +1,185 @@
+[
+  {
+    "id": "ab-big-blob",
+    "name": "Enormous Mossblob",
+    "sprite": "ab-big-blob",
+    "maxHealth": 2000,
+    "attack": 9,
+    "defense": 3,
+    "speed": 14,
+    "behavior": "boss",
+    "attackSpec": { "kind": "burst", "damageMult": 1, "range": 92, "width": 92, "windupMs": 1000, "recoverMs": 800, "knockback": 64 },
+    "sightRange": 420,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 70,
+        "attack": { "kind": "burst", "damageMult": 1.1, "range": 100, "width": 100, "windupMs": 1000, "recoverMs": 800, "knockback": 72 },
+        "summon": { "monsterId": "mossblob", "count": 2 },
+        "text": "Babies! Mummy is BUSY being enormous!"
+      },
+      {
+        "atHealthPctBelow": 40,
+        "attack": { "kind": "projectile", "damageMult": 1, "range": 320, "width": 22, "windupMs": 900, "recoverMs": 700, "knockback": 32, "projectileSpeed": 180 },
+        "summon": { "monsterId": "mossblob", "count": 2 },
+        "text": "Gel ball! It is mostly sneeze. Sorry."
+      },
+      {
+        "atHealthPctBelow": 15,
+        "attack": { "kind": "burst", "damageMult": 1.3, "range": 110, "width": 110, "windupMs": 1100, "recoverMs": 800, "knockback": 80 },
+        "text": "I am too big to be this tired."
+      }
+    ],
+    "points": 8,
+    "drops": [
+      { "materialId": "gel", "chance": 1, "min": 4, "max": 6 },
+      { "materialId": "petal", "chance": 1, "min": 2, "max": 3 }
+    ],
+    "description": "Every blob in the meadow, stuck together. Very slow. Very, VERY big.",
+    "sightText": "Squelch. ...Squelch. Give me a minute. SQUELCH.",
+    "cleanText": "Oh! We are lots of little blobs again. Bye!"
+  },
+  {
+    "id": "ab-hat-wing",
+    "name": "Floppy-Hat Duskwing",
+    "sprite": "ab-hat-wing",
+    "maxHealth": 520,
+    "attack": 8,
+    "defense": 2,
+    "speed": 70,
+    "behavior": "boss",
+    "becomes": "ab-dame-wing",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 26, "width": 22, "windupMs": 500, "recoverMs": 700, "knockback": 16 },
+    "sightRange": 300,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "thrust", "damageMult": 1, "range": 28, "width": 24, "windupMs": 500, "recoverMs": 700, "knockback": 20 },
+        "text": "Mind the brim! It is very wide! And wobbly!"
+      }
+    ],
+    "points": 0,
+    "drops": [],
+    "description": "A grand duskwing in a grand hat. Bonk the hat off first.",
+    "sightText": "Admire my hat. It is for a WEDDING. Mine. Probably.",
+    "cleanText": "MY HAT! That was my BEST hat!"
+  },
+  {
+    "id": "ab-dame-wing",
+    "name": "Duskwing Dame",
+    "sprite": "ab-dame-wing",
+    "maxHealth": 1400,
+    "attack": 9,
+    "defense": 2,
+    "speed": 95,
+    "behavior": "boss",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 28, "width": 22, "windupMs": 450, "recoverMs": 650, "knockback": 16 },
+    "sightRange": 320,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 60,
+        "attack": { "kind": "thrust", "damageMult": 1.2, "range": 30, "width": 24, "windupMs": 450, "recoverMs": 650, "knockback": 24 },
+        "summon": { "monsterId": "duskwing", "count": 2 },
+        "text": "Hatless! In PUBLIC! Bridesmaids, assist!"
+      },
+      {
+        "atHealthPctBelow": 25,
+        "attack": { "kind": "burst", "damageMult": 1.1, "range": 70, "width": 70, "windupMs": 700, "recoverMs": 700, "knockback": 48 },
+        "text": "Fine. FINE. I shall flap about crossly."
+      }
+    ],
+    "points": 8,
+    "drops": [
+      { "materialId": "wing", "chance": 1, "min": 3, "max": 4 },
+      { "materialId": "silk", "chance": 1, "min": 2, "max": 3 }
+    ],
+    "description": "Without the hat she is just as grand. And twice as cross.",
+    "sightText": "You owe me a hat. A BIGGER one.",
+    "cleanText": "Clean wings. Better than any hat. Do not tell her."
+  },
+  {
+    "id": "ab-teeny-king",
+    "name": "Teeny Gourd King",
+    "sprite": "ab-teeny-king",
+    "maxHealth": 1400,
+    "attack": 7,
+    "defense": 2,
+    "speed": 120,
+    "behavior": "boss",
+    "attackSpec": { "kind": "arc", "damageMult": 1, "range": 30, "width": 120, "windupMs": 450, "recoverMs": 550, "knockback": 24 },
+    "sightRange": 420,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 70,
+        "attack": { "kind": "arc", "damageMult": 1.1, "range": 32, "width": 140, "windupMs": 450, "recoverMs": 500, "knockback": 28 },
+        "summon": { "monsterId": "grubling", "count": 2 },
+        "text": "Tiny but MIGHTY! Mostly tiny."
+      },
+      {
+        "atHealthPctBelow": 35,
+        "attack": { "kind": "projectile", "damageMult": 1, "range": 280, "width": 12, "windupMs": 500, "recoverMs": 500, "knockback": 16, "projectileSpeed": 300 },
+        "text": "Seeds of doom! Small doom. Doomlet."
+      }
+    ],
+    "points": 8,
+    "drops": [
+      { "materialId": "kingseed", "chance": 1, "min": 1, "max": 1 },
+      { "materialId": "petal", "chance": 1, "min": 2, "max": 3 }
+    ],
+    "description": "A pumpkin seed that crowned itself. Small. VERY fast.",
+    "sightText": "KNEEL! ...Lower. LOWER. I am down HERE.",
+    "cleanText": "I shall be a very small, very clean king."
+  },
+  {
+    "id": "ab-half-maw",
+    "name": "Half-Size Deepmaw",
+    "sprite": "ab-half-maw",
+    "maxHealth": 900,
+    "attack": 8,
+    "defense": 3,
+    "speed": 55,
+    "behavior": "boss",
+    "attackSpec": { "kind": "thrust", "damageMult": 1.1, "range": 44, "width": 36, "windupMs": 750, "recoverMs": 650, "knockback": 48 },
+    "sightRange": 480,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "burst", "damageMult": 1.1, "range": 72, "width": 72, "windupMs": 900, "recoverMs": 700, "knockback": 56 },
+        "text": "*hic* ...*hic* (that was my twin)"
+      }
+    ],
+    "points": 5,
+    "drops": [
+      { "materialId": "crystal", "chance": 1, "min": 2, "max": 3 }
+    ],
+    "description": "Two worms, each half a Deepmaw. They hiccup in turns.",
+    "sightText": "*hic* DI-- *hic* --NG.",
+    "cleanText": "*burp* Half a ding. Pardon me. Pardon US."
+  },
+  {
+    "id": "ab-glimmer-trio",
+    "name": "Glimmer Triplet",
+    "sprite": "ab-glimmer-trio",
+    "maxHealth": 1000,
+    "attack": 10,
+    "defense": 2,
+    "speed": 100,
+    "behavior": "boss",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 26, "width": 24, "windupMs": 500, "recoverMs": 750, "knockback": 16 },
+    "sightRange": 320,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "burst", "damageMult": 1, "range": 60, "width": 60, "windupMs": 700, "recoverMs": 800, "knockback": 32 },
+        "text": "One of us is the oldest. We forget which."
+      }
+    ],
+    "points": 4,
+    "drops": [
+      { "materialId": "wisp", "chance": 1, "min": 2, "max": 3 },
+      { "materialId": "crystal", "chance": 0.5, "min": 1, "max": 1 }
+    ],
+    "description": "Three little lights in three little grimy hoods. Always together.",
+    "sightText": "Poke! Poke! POKE! (We take turns.)",
+    "cleanText": "Glowing! All three of us! In a row!"
+  }
+]

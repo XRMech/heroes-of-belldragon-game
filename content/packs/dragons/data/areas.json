@@ -8,6 +8,14 @@
     "safe": false,
     "mapPos": { "x": 0.38, "y": 0.35 },
     "arriveText": "The grass is toasted. The rocks are toasted. It smells like breakfast.",
+    "helping": {
+      "after": { "questDone": "dragons-q-feast" },
+      "name": "Toasty Trail",
+      "blurb": "A great sootling in a party hat. Bonk the hat off first!",
+      "boss": "dragons-ab-party-soot",
+      "firstCoins": 45,
+      "coins": 10
+    },
     "hearts": { "amount": 10, "chancePct": 10, "hurtChancePct": 35, "hurtBelowPct": 50, "lifeMs": 15000 }
   },
   {
@@ -19,6 +27,14 @@
     "safe": false,
     "mapPos": { "x": 0.32, "y": 0.22 },
     "arriveText": "A sandy ledge with gaps in it. Hop them, or take the wobbly bridges.",
+    "helping": {
+      "after": { "questDone": "dragons-q-feast" },
+      "name": "Wobble Gorge",
+      "blurb": "The great flitling, shrunk in the wash. Teeny and zippy.",
+      "boss": "dragons-ab-itty-flit",
+      "firstCoins": 45,
+      "coins": 10
+    },
     "hearts": { "amount": 10, "chancePct": 10, "hurtChancePct": 35, "hurtBelowPct": 50, "lifeMs": 15000 }
   },
   {
@@ -30,6 +46,14 @@
     "safe": false,
     "mapPos": { "x": 0.26, "y": 0.14 },
     "arriveText": "Warm caves full of quilts. Somebody is snoring. Everybody is snoring.",
+    "helping": {
+      "after": { "questDone": "dragons-q-feast" },
+      "name": "The Snoozery",
+      "blurb": "A snoozling that slept so long it grew ENORMOUS.",
+      "boss": "dragons-ab-huge-snooze",
+      "firstCoins": 50,
+      "coins": 12
+    },
     "hearts": { "amount": 10, "chancePct": 10, "hurtChancePct": 35, "hurtBelowPct": 50, "lifeMs": 15000 }
   },
   {
@@ -51,6 +75,14 @@
     "safe": false,
     "mapPos": { "x": 0.22, "y": 0.06 },
     "arriveText": "A nest as big as the village green. Something in it is breathing.",
+    "helping": {
+      "after": { "questDone": "dragons-q-feast" },
+      "name": "Snorehill Top",
+      "blurb": "Two half-size Grumblesnores. Twice the grumble.",
+      "boss": "dragons-ab-half-snore",
+      "firstCoins": 55,
+      "coins": 12
+    },
     "hearts": { "amount": 15, "chancePct": 15, "hurtChancePct": 50, "hurtBelowPct": 50, "lifeMs": 15000 },
     "helpers": [
       {

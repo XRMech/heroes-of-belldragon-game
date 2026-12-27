@@ -156,5 +156,95 @@
     "place": "shelf",
     "gift": { "questDone": "q-bell" },
     "talk": { "line": "Bong! A small, brave bong. Somewhere the big bell is very proud of it.", "sound": "bell", "wobble": true }
+  },
+  {
+    "id": "fr-mossblob",
+    "name": "Mossblob's Drawing",
+    "description": "A crayon picture of a minty puddle with a big smile. Signed with a wobbly blob.",
+    "sprite": "keepsake-fr-mossblob",
+    "place": "shelf",
+    "gift": { "friend": "mossblob" },
+    "talk": { "line": "Boing! The little puddle in the picture is waving at you.", "sound": "bonk-squeak", "wobble": true }
+  },
+  {
+    "id": "fr-grubling",
+    "name": "Grubling's Drawing",
+    "description": "A crayon picture of a very fierce caterpillar. It is smiling, which spoils it a bit.",
+    "sprite": "keepsake-fr-grubling",
+    "place": "shelf",
+    "gift": { "friend": "grubling" },
+    "talk": { "line": "Fierce! Very fierce! ...Nibble nibble, says the picture.", "sound": "giggle", "wobble": true }
+  },
+  {
+    "id": "fr-buzzer",
+    "name": "Buzzer's Drawing",
+    "description": "A crayon picture of a stripy bee, drawn very fast.",
+    "sprite": "keepsake-fr-buzzer",
+    "place": "shelf",
+    "gift": { "friend": "buzzer" },
+    "talk": { "line": "Bzzz. The picture is calm now. Mostly.", "sound": "hello", "wobble": true }
+  },
+  {
+    "id": "fr-duskwing",
+    "name": "Duskwing's Drawing",
+    "description": "A crayon picture of a bat with lovely manners. It is tipping its tiny hat.",
+    "sprite": "keepsake-fr-duskwing",
+    "place": "shelf",
+    "gift": { "friend": "duskwing" },
+    "talk": { "line": "Good evening! Or morning. The bat in the picture never knows either.", "sound": "hello", "wobble": true }
+  },
+  {
+    "id": "fr-knotscale",
+    "name": "Knotscale's Drawing",
+    "description": "A crayon picture of a snake with only one small knot left in it.",
+    "sprite": "keepsake-fr-knotscale",
+    "place": "shelf",
+    "gift": { "friend": "knotscale" },
+    "talk": { "line": "Hsss. That is the friendly kind of hiss.", "sound": "giggle", "wobble": true }
+  },
+  {
+    "id": "fr-snapbloom",
+    "name": "Snapbloom's Drawing",
+    "description": "A crayon picture of a sunflower out for a walk.",
+    "sprite": "keepsake-fr-snapbloom",
+    "place": "shelf",
+    "gift": { "friend": "snapbloom" },
+    "talk": { "line": "Snap, snap! The sunflower in the picture is taking its time.", "sound": "wave", "wobble": true }
+  },
+  {
+    "id": "fr-peeper",
+    "name": "Peeper's Drawing",
+    "description": "A crayon picture of a fluffy puff with the biggest eyes.",
+    "sprite": "keepsake-fr-peeper",
+    "place": "shelf",
+    "gift": { "friend": "peeper" },
+    "talk": { "line": "Hello! Hello! Hello! It can see you from the shelf.", "sound": "hello", "wobble": true }
+  },
+  {
+    "id": "fr-burrower",
+    "name": "Burrower's Drawing",
+    "description": "A crayon picture of a mole beside a very small, very neat hole.",
+    "sprite": "keepsake-fr-burrower",
+    "place": "shelf",
+    "gift": { "friend": "burrower" },
+    "talk": { "line": "The mole pokes its nose out of the paper and says hello.", "sound": "wave", "wobble": true }
+  },
+  {
+    "id": "fr-glimmer",
+    "name": "Glimmer's Drawing",
+    "description": "A crayon picture of a little light, coloured in yellow so hard the paper glows.",
+    "sprite": "keepsake-fr-glimmer",
+    "place": "shelf",
+    "gift": { "friend": "glimmer" },
+    "talk": { "line": "The picture glows a little brighter. Just for you.", "sound": "heart", "wobble": true }
+  },
+  {
+    "id": "fr-straysock",
+    "name": "Straysock's Drawing",
+    "description": "A crayon picture of a stripy sock, happily hopping. It has found a washing line.",
+    "sprite": "keepsake-fr-straysock",
+    "place": "shelf",
+    "gift": { "friend": "straysock" },
+    "talk": { "line": "Hop, hop. Clean at last, and not in a bell.", "sound": "bonk-squeak", "wobble": true }
   }
 ]

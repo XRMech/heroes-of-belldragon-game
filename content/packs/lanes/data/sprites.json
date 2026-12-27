@@ -437,6 +437,42 @@
       }
     }
   },
+  "lanes-keepsake-fr-lintmoth": {
+    "sheet": "art/keepsakes/fr-lanes-lintmoth.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-keepsake-fr-smudge": {
+    "sheet": "art/keepsakes/fr-lanes-smudge.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-keepsake-fr-wriggler": {
+    "sheet": "art/keepsakes/fr-lanes-wriggler.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "lanes-line": {
     "sheet": "art/gathers/lanes-line.png",
     "frameW": 64,
