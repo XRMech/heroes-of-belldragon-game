@@ -1,0 +1,247 @@
+[
+  {
+    "id": "tumble-tower",
+    "name": "The Tumble Tower",
+    "hallAreaId": "tumble-hall",
+    "homeSpawn": "home",
+    "upExit": "up",
+    "roomSpawn": "start",
+    "rooms": [
+      {
+        "areaId": "tumble-f-suds-steps",
+        "kind": "fight"
+      },
+      {
+        "areaId": "tumble-f-sock-drawer",
+        "kind": "fight"
+      },
+      {
+        "areaId": "tumble-f-grub-cellar",
+        "kind": "fight"
+      },
+      {
+        "areaId": "tumble-f-buzz-roof",
+        "kind": "fight"
+      },
+      {
+        "areaId": "tumble-f-crab-tubs",
+        "kind": "fight",
+        "fromFloor": 2
+      },
+      {
+        "areaId": "tumble-f-smudge-loft",
+        "kind": "fight",
+        "fromFloor": 3
+      },
+      {
+        "areaId": "tumble-f-knot-cellar",
+        "kind": "fight",
+        "fromFloor": 4
+      },
+      {
+        "areaId": "tumble-f-wriggle-yard",
+        "kind": "fight",
+        "fromFloor": 3
+      },
+      {
+        "areaId": "tumble-f-peeper-loft",
+        "kind": "fight",
+        "fromFloor": 7
+      },
+      {
+        "areaId": "tumble-f-burrow-den",
+        "kind": "fight",
+        "fromFloor": 11
+      },
+      {
+        "areaId": "tumble-f-snap-garden",
+        "kind": "fight",
+        "fromFloor": 8
+      },
+      {
+        "areaId": "tumble-f-glimmer-baths",
+        "kind": "fight",
+        "fromFloor": 14
+      },
+      {
+        "areaId": "tumble-j-bubble-bath",
+        "kind": "jump"
+      },
+      {
+        "areaId": "tumble-j-broken-boards",
+        "kind": "jump"
+      },
+      {
+        "areaId": "tumble-j-goo-moat",
+        "kind": "jump"
+      },
+      {
+        "areaId": "tumble-j-pond-hop",
+        "kind": "jump"
+      },
+      {
+        "areaId": "tumble-j-stepping-tubs",
+        "kind": "jump",
+        "fromFloor": 4
+      },
+      {
+        "areaId": "tumble-s-bell-attic",
+        "kind": "switch"
+      },
+      {
+        "areaId": "tumble-s-ring-cellar",
+        "kind": "switch"
+      },
+      {
+        "areaId": "tumble-s-roof-bells",
+        "kind": "switch"
+      },
+      {
+        "areaId": "tumble-s-wash-bells",
+        "kind": "switch",
+        "fromFloor": 2
+      },
+      {
+        "areaId": "tumble-s-maze-bells",
+        "kind": "switch",
+        "fromFloor": 5
+      },
+      {
+        "areaId": "tumble-g-basket-wash",
+        "kind": "guard",
+        "guard": {
+          "npcId": "tumble-basket",
+          "monsterId": "mossblob",
+          "waves": 3,
+          "perWave": 2
+        }
+      },
+      {
+        "areaId": "tumble-g-basket-attic",
+        "kind": "guard",
+        "fromFloor": 3,
+        "guard": {
+          "npcId": "tumble-basket",
+          "monsterId": "lanes-lintmoth",
+          "waves": 3,
+          "perWave": 3
+        }
+      },
+      {
+        "areaId": "tumble-g-basket-roof",
+        "kind": "guard",
+        "fromFloor": 6,
+        "guard": {
+          "npcId": "tumble-basket",
+          "monsterId": "grubling",
+          "waves": 4,
+          "perWave": 2
+        }
+      },
+      {
+        "areaId": "tumble-t-lost-socks",
+        "kind": "treat"
+      },
+      {
+        "areaId": "tumble-t-bubble-pantry",
+        "kind": "treat"
+      },
+      {
+        "areaId": "tumble-t-roof-picnic",
+        "kind": "treat"
+      },
+      {
+        "areaId": "tumble-r-airing-cupboard",
+        "kind": "rest"
+      },
+      {
+        "areaId": "tumble-r-boiler-nook",
+        "kind": "rest"
+      },
+      {
+        "areaId": "tumble-r-roof-bench",
+        "kind": "rest"
+      },
+      {
+        "areaId": "tumble-b-lint-lump",
+        "kind": "boss"
+      },
+      {
+        "areaId": "tumble-b-suds-peeper",
+        "kind": "boss"
+      },
+      {
+        "areaId": "tumble-b-hamperpillar",
+        "kind": "boss",
+        "fromFloor": 10
+      },
+      {
+        "areaId": "tumble-b-mangle-knot",
+        "kind": "boss",
+        "fromFloor": 15
+      }
+    ],
+    "bossEvery": 5,
+    "restUntil": 20,
+    "prizes": [
+      {
+        "coins": 30,
+        "materials": {
+          "gel": 3,
+          "silk": 2
+        }
+      },
+      {
+        "coins": 40,
+        "materials": {
+          "lanes-sock": 2,
+          "wing": 2
+        }
+      },
+      {
+        "coins": 50,
+        "materials": {
+          "petal": 3,
+          "wisp": 2
+        }
+      },
+      {
+        "coins": 60,
+        "materials": {
+          "brook-shell": 2,
+          "fang": 3
+        }
+      },
+      {
+        "coins": 70,
+        "materials": {
+          "crystal": 2,
+          "ore": 3
+        }
+      },
+      {
+        "coins": 80,
+        "materials": {
+          "silk": 4,
+          "crystal": 2
+        }
+      }
+    ],
+    "healthPctPerFloor": 6,
+    "healthMaxPct": 400,
+    "extraEvery": 6,
+    "extraMax": 3,
+    "milestones": [
+      3,
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "chalk": {
+      "x": 96,
+      "y": 48
+    }
+  }
+]

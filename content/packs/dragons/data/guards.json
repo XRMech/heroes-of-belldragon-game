@@ -12,7 +12,7 @@
     "areaId": "dragons-gorge",
     "monsterId": "dragons-great-flitling",
     "pos": { "x": 1936, "y": 496 },
-    "chest": { "pos": { "x": 1808, "y": 528 }, "materials": { "dragons-scale": 2, "dragons-shell": 2, "wing": 2 } },
+    "chest": { "pos": { "x": 1808, "y": 528 }, "materials": { "dragons-scale": 2, "dragons-shell": 2, "wing": 2 }, "treasure": "dragons-t-dragon-hood" },
     "gate": { "x": 2080, "y": 448, "w": 32, "h": 96 }
   },
   {

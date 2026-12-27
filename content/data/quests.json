@@ -48,7 +48,8 @@
       "materials": {
         "herb": 3
       },
-      "coins": 3
+      "coins": 3,
+      "treasure": "t-patched-hat"
     },
     "remindText": "Three Sun Herbs, from the green patches in the Sunny Meadow. East gate. I will be here. Napping."
   },
@@ -128,7 +129,8 @@
         "wing": 3,
         "fang": 3
       },
-      "coins": 4
+      "coins": 4,
+      "treasure": "t-starry-skirt"
     },
     "remindText": "The Whisperwood is east along the road. Just walk in. The turnips have a bet on it."
   },
@@ -154,7 +156,8 @@
         "ore": 2,
         "petal": 3
       },
-      "coins": 7
+      "coins": 7,
+      "treasure": "t-two-tone-skirt"
     },
     "remindText": "Five grimy Duskwings, right here in the Whisperwood. Shh. Four hundred and... bother."
   },
@@ -238,7 +241,8 @@
         "wisp": 4,
         "stinger": 4
       },
-      "coins": 23
+      "coins": 23,
+      "treasure": "t-two-tone-top"
     },
     "remindText": "East along the road, into the Tangle Fields. The Gourd King sits in the pumpkin ring. He will announce himself."
   },

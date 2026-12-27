@@ -1,0 +1,95 @@
+[
+  {
+    "id": "tumble-keeper",
+    "name": "Auntie Spindle",
+    "sprite": "npc-tumble-keeper",
+    "lines": [
+      "Welcome to the Tumble Tower! I keep the drum. The drum keeps me busy.",
+      "Every time somebody climbs, the great drum gives a spin and the rooms tumble round. New order every time!",
+      "It got clogged with grime years ago. Now the grime spins round with the rooms. Cheeky stuff.",
+      "Up the stairs to climb. If you get knocked flat, the drum just tumbles you back down here. No harm done.",
+      "Every fifth floor there is a big grime with a prize. Lost washing ends up with them, somehow.",
+      "I chalk the highest floor on the board. Climb higher and I get to use more chalk. I love chalk."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "tower:tumble-tower:reached:30" },
+        "lines": [
+          "Thirty floors! The drum has started humming your name. Well, humming. It might be your name.",
+          "I had to stand on a stool to chalk that one. Then on a box on the stool.",
+          "There is no top, you know. The drum just keeps finding more rooms. I think it likes you."
+        ]
+      },
+      {
+        "when": { "flag": "tower:tumble-tower:reached:20" },
+        "lines": [
+          "Twenty floors! I have never seen the grime look so worried.",
+          "Past twenty the rests get rarer. Bring snacks. And bravery. Mostly snacks.",
+          "My chalk is getting short. Proud short, though."
+        ]
+      },
+      {
+        "when": { "flag": "tower:tumble-tower:reached:15" },
+        "lines": [
+          "Fifteen floors! The Mangle Knot lives up there somewhere. It is all tangles and no manners.",
+          "The higher you go, the bigger the grime gets. Very rude of it.",
+          "Rest rooms have a way home, if your legs get wobbly."
+        ]
+      },
+      {
+        "when": { "flag": "tower:tumble-tower:reached:10" },
+        "lines": [
+          "Ten floors! I needed a second stick of chalk for that one.",
+          "Somewhere up there the Hamperpillar is munching socks. Stop it, please. They are my socks.",
+          "Remember: rest rooms come after the big grimes. Lie down, feel better."
+        ]
+      },
+      {
+        "when": { "flag": "tower:tumble-tower:reached:5" },
+        "lines": [
+          "Floor five! You met a big grime! Did it have my good tea towel? It always has my good tea towel.",
+          "After every big grime there is a rest room. Have a lie-down. You earned it.",
+          "The rooms will be different next time. The drum never gets bored."
+        ]
+      },
+      {
+        "when": { "flag": "tower:tumble-tower:reached:3" },
+        "lines": [
+          "Floor three already! The drum gave a happy little clunk.",
+          "Ring all the bells in a bell room and the stairs unlock. Bonk them or just give them a press.",
+          "In a basket room, keep the grime off the clean washing. I just folded that."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tumble-lost-box",
+    "name": "Lost-and-Found Box",
+    "sprite": "tumble-lost-box",
+    "lines": [
+      "LOST AND FOUND. Mostly found. Mostly socks.",
+      "Anything the big grimes were hiding gets found up the tower. Clothes, coins, the odd button.",
+      "A note at the bottom says: 'If found, please return my left mitten.' No name. Very mysterious."
+    ]
+  },
+  {
+    "id": "tumble-basket",
+    "name": "Basket of Clean Washing",
+    "sprite": "tumble-basket",
+    "lines": [
+      "Freshly washed and folded. Please keep the grime away! It is very keen on clean things.",
+      "Smells like sunshine. The grime does not like sunshine. The grime does not like you either.",
+      "I am just a basket. I cannot run. That is why I need you."
+    ]
+  },
+  {
+    "id": "tumble-sign",
+    "name": "Tower Sign",
+    "sprite": "tumble-sign",
+    "lines": [
+      "THE TUMBLE TOWER. Rooms rearranged daily. And hourly. And whenever somebody climbs.",
+      "Through the door: the hall, Auntie Spindle and a lot of stairs.",
+      "Please wipe your feet. The tower has enough grime already."
+    ]
+  }
+]

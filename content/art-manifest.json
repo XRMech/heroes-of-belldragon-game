@@ -588,11 +588,27 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/bottom-moon-skirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-moon-skirt-male.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/bottom-pants-female.png",
     "source": "ulpc"
   },
   {
     "path": "art/lpc/bottom-pants-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-patch-skirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-patch-skirt-male.png",
     "source": "ulpc"
   },
   {
@@ -624,7 +640,39 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/bottom-starry-skirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-starry-skirt-male.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/bottom-straight.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-two-tone-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-two-tone-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/cape-glitter-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/cape-glitter.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/cape-moons-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/cape-moons.png",
     "source": "ulpc"
   },
   {
@@ -633,6 +681,22 @@
   },
   {
     "path": "art/lpc/cape-plain.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/cape-scales-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/cape-scales.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/cape-starry-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/cape-starry.png",
     "source": "ulpc"
   },
   {
@@ -740,6 +804,14 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/extra-taco-apron-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/extra-taco-apron-male.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/eyes-female.png",
     "source": "ulpc"
   },
@@ -792,6 +864,10 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/hat-dragon-hood.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/hat-hood.png",
     "source": "ulpc"
   },
@@ -800,11 +876,19 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/hat-patched.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/hat-pointed-l1.png",
     "source": "ulpc"
   },
   {
     "path": "art/lpc/hat-pointed.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/hat-star-pointed.png",
     "source": "ulpc"
   },
   {
@@ -832,11 +916,27 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/legs-dotty-socks-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/legs-dotty-socks-male.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/legs-knee-socks-female.png",
     "source": "ulpc"
   },
   {
     "path": "art/lpc/legs-knee-socks-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/legs-starry-tights-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/legs-starry-tights-male.png",
     "source": "ulpc"
   },
   {
@@ -897,6 +997,10 @@
   },
   {
     "path": "art/lpc/neck-scarf.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/neck-starry-scarf.png",
     "source": "ulpc"
   },
   {
@@ -1008,6 +1112,10 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/top-glitter.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/top-lace-long-female.png",
     "source": "ulpc"
   },
@@ -1048,7 +1156,27 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/top-moon-dress.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-patchwork-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-patchwork-male.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/top-sash-dress.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-scale-vest-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-scale-vest-male.png",
     "source": "ulpc"
   },
   {
@@ -1081,6 +1209,14 @@
   },
   {
     "path": "art/lpc/top-tunic.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-two-tone-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/top-two-tone-male.png",
     "source": "ulpc"
   },
   {
@@ -1352,6 +1488,38 @@
     "source": "world-tiles"
   },
   {
+    "path": "art/wardrobe/dots-apron-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/dots-apron-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/dots-socks-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/dots-socks-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/half-skirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/half-skirt-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/half-top-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/half-top-male.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/wardrobe/lace-corset-female.png",
     "source": "ulpc"
   },
@@ -1385,6 +1553,126 @@
   },
   {
     "path": "art/wardrobe/lace-vest-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/moons-cape-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/moons-cape-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/moons-dress-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/moons-skirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/moons-skirt-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/patches-hat-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/patches-hat-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/patches-skirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/patches-skirt-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/patches-top-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/patches-top-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/scales-cape-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/scales-cape-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/scales-hood-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/scales-hood-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/scales-vest-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/scales-vest-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/sparkle-blouse-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/sparkle-cape-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/sparkle-cape-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stars-cape-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stars-cape-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stars-hat-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stars-hat-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stars-scarf-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stars-scarf-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stars-skirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stars-skirt-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stars-tights-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/stars-tights-male.png",
     "source": "ulpc"
   },
   {

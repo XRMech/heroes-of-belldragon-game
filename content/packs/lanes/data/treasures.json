@@ -1,0 +1,20 @@
+[
+  {
+    "id": "lanes-t-dotty-socks",
+    "name": "Polka-Dot Socks",
+    "description": "Clean socks with spots on. Both of them match!",
+    "parts": ["legs-dotty-socks"]
+  },
+  {
+    "id": "lanes-t-patch-top",
+    "name": "Patchwork Top",
+    "description": "A top mended with bright patches from the wash line.",
+    "parts": ["top-patchwork"]
+  },
+  {
+    "id": "lanes-t-patch-skirt",
+    "name": "Patchwork Skirt",
+    "description": "A skirt of patches, found at the bottom of the big hamper.",
+    "parts": ["bottom-patch-skirt"]
+  }
+]

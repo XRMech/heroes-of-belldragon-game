@@ -1,0 +1,416 @@
+{
+  "npc-tumble-keeper": {
+    "sheet": "art/npcs/tumble-keeper.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "tumble-basket": {
+    "sheet": "art/things/tumble-basket.png",
+    "frameW": 48,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "tumble-hamperpillar": {
+    "sheet": "art/monsters/tumble-hamperpillar.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "tumble-heap": {
+    "sheet": "art/gathers/tumble-heap.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "ready": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "spent": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "tumble-lint-lump": {
+    "sheet": "art/monsters/tumble-lint-lump.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "tumble-lost-box": {
+    "sheet": "art/things/tumble-lost-box.png",
+    "frameW": 48,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "tumble-mangle-knot": {
+    "sheet": "art/monsters/tumble-mangle-knot.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 4,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "tumble-sign": {
+    "sheet": "art/things/tumble-sign.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "tumble-suds-peeper": {
+    "sheet": "art/monsters/tumble-suds-peeper.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 4,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 2,
+        "fps": 8
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 2,
+        "fps": 8
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 2,
+        "fps": 8
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 2,
+        "fps": 8
+      }
+    }
+  },
+  "tumble-switch": {
+    "sheet": "art/gathers/tumble-switch.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "ready": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "spent": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  }
+}

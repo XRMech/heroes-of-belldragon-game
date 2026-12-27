@@ -11,7 +11,7 @@
       { "kind": "defeat", "monsterId": "brook-crab", "count": 3 },
       { "kind": "collect", "materialId": "brook-shell", "count": 2 }
     ],
-    "reward": { "points": 2, "materials": { "herb": 2 }, "coins": 4 },
+    "reward": { "points": 2, "materials": { "herb": 2 }, "coins": 4, "treasure": "brook-t-starry-scarf" },
     "remindText": "Through the gap in the hedge, south of me. Three crabs, two shells. Mind your toes."
   }
 ]

@@ -8,7 +8,7 @@
     "thanksText": "A big dragon called Grumblesnore, on Snorehill? Oh dear. The trail north of the meadow is open now. Be gentle.",
     "requires": ["q-bell"],
     "objectives": [{ "kind": "talk", "npcId": "dragons-puff" }],
-    "reward": { "points": 1, "materials": {}, "coins": 5 }
+    "reward": { "points": 1, "materials": {}, "coins": 5, "treasure": "dragons-t-scale-vest" }
   },
   {
     "id": "dragons-q-turnips",
@@ -110,6 +110,6 @@
     "thanksText": "Tacos for everyone! Even the big one. Especially the big one. CRUNCH!",
     "requires": ["dragons-q-big", "dragons-q-shells", "dragons-q-peppers"],
     "objectives": [{ "kind": "talk", "npcId": "elder" }],
-    "reward": { "points": 3, "materials": {}, "coins": 20 }
+    "reward": { "points": 3, "materials": {}, "coins": 20, "treasure": "dragons-t-taco-apron" }
   }
 ]

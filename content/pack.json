@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "startAreaId": "village",
   "weapons": ["data/weapons.json"],
   "forms": ["data/forms-first.json", "data/forms-made.json"],
@@ -23,6 +23,7 @@
   "parts": ["data/parts.json"],
   "ramps": ["data/ramps.json"],
   "animals": ["data/animals.json"],
+  "treasures": ["data/treasures.json"],
   "credits": ["data/credits.json", "data/credits-lpc.json", "data/credits-assets.json"],
   "sprites": "data/sprites.json",
   "sounds": "data/sounds.json"

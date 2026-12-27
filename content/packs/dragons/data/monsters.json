@@ -136,6 +136,7 @@
     "defense": 1,
     "speed": 30,
     "behavior": "boss",
+    "prize": "dragons-t-dragon-gold",
     "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 240, "width": 20, "windupMs": 800, "recoverMs": 1000, "knockback": 16, "projectileSpeed": 110 },
     "sightRange": 220,
     "bossPattern": [
@@ -234,6 +235,7 @@
     "defense": 4,
     "speed": 40,
     "behavior": "boss",
+    "prize": "dragons-t-scale-cape",
     "attackSpec": { "kind": "arc", "damageMult": 1, "range": 90, "width": 140, "windupMs": 800, "recoverMs": 900, "knockback": 48 },
     "sightRange": 300,
     "bossPattern": [

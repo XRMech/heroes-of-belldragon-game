@@ -281,6 +281,7 @@
     "defense": 3,
     "speed": 40,
     "behavior": "boss",
+    "prize": "t-moon-skirt",
     "attackSpec": {
       "kind": "arc",
       "damageMult": 1,
@@ -405,6 +406,7 @@
     "defense": 4,
     "speed": 40,
     "behavior": "boss",
+    "prize": "t-moon-dress",
     "attackSpec": {
       "kind": "thrust",
       "damageMult": 1.2,
@@ -500,6 +502,7 @@
     "defense": 5,
     "speed": 40,
     "behavior": "boss",
+    "prize": "t-pearl",
     "attackSpec": {
       "kind": "arc",
       "damageMult": 1,

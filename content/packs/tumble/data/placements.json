@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tumble-way-in",
+    "areaId": "village",
+    "kind": "exit",
+    "rect": { "x": 448, "y": 896, "w": 64, "h": 32 },
+    "toAreaId": "tumble-hall",
+    "toSpawn": "door",
+    "requiresQuestId": "q-blobs",
+    "door": "down"
+  },
+  {
+    "id": "tumble-way-back",
+    "areaId": "village",
+    "kind": "player-spawn",
+    "name": "from-tumble-hall",
+    "pos": { "x": 480, "y": 832 }
+  },
+  {
+    "id": "tumble-village-sign",
+    "areaId": "village",
+    "kind": "npc-spawn",
+    "npcId": "tumble-sign",
+    "pos": { "x": 560, "y": 864 }
+  }
+]

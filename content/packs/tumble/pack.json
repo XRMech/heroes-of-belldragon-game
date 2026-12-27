@@ -1,0 +1,84 @@
+{
+  "pack": {
+    "id": "tumble",
+    "name": "The Tumble Tower",
+    "version": 1,
+    "description": "The old wash tower south of the village: its great drum tumbles the rooms into a new order every climb.",
+    "requires": {
+      "base": 12,
+      "brook": 6,
+      "lanes": 4
+    },
+    "enabled": true,
+    "overrides": {},
+    "renames": {}
+  },
+  "weapons": [
+    "data/weapons.json"
+  ],
+  "forms": [
+    "data/forms.json"
+  ],
+  "skillNodes": [
+    "data/skill-nodes.json"
+  ],
+  "skills": [
+    "data/skills.json"
+  ],
+  "monsters": [
+    "data/monsters.json"
+  ],
+  "materials": [
+    "data/materials.json"
+  ],
+  "gathers": [
+    "data/gathers.json"
+  ],
+  "npcs": [
+    "data/npcs.json"
+  ],
+  "quests": [
+    "data/quests.json"
+  ],
+  "areas": [
+    "data/areas.json"
+  ],
+  "companions": [
+    "data/companions.json"
+  ],
+  "parts": [
+    "data/parts.json"
+  ],
+  "ramps": [
+    "data/ramps.json"
+  ],
+  "animals": [
+    "data/animals.json"
+  ],
+  "placements": [
+    "data/placements.json"
+  ],
+  "heroAnims": [
+    "data/hero-anims.json"
+  ],
+  "animRules": [
+    "data/anim-rules.json"
+  ],
+  "items": [
+    "data/items.json"
+  ],
+  "shops": [
+    "data/shops.json"
+  ],
+  "guards": [
+    "data/guards.json"
+  ],
+  "towers": [
+    "data/towers.json"
+  ],
+  "credits": [
+    "data/credits.json"
+  ],
+  "sprites": "data/sprites.json",
+  "sounds": "data/sounds.json"
+}

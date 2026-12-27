@@ -1554,5 +1554,503 @@
     "sheet": "art/lpc/extra-lace-cuffs-{body}.png",
     "ramp": "wardrobe",
     "z": 40
+  },
+  {
+    "id": "cape-starry",
+    "slot": "cape",
+    "name": "Starry Cloak",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/cape-starry.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      {
+        "sheet": "art/lpc/cape-starry-l1.png",
+        "z": 5,
+        "ramp": "wardrobe"
+      },
+      {
+        "sheet": "art/wardrobe/stars-cape-{body}.png",
+        "z": 48,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "cape-moons",
+    "slot": "cape",
+    "name": "Moon-and-Star Cape",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/cape-moons.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      {
+        "sheet": "art/lpc/cape-moons-l1.png",
+        "z": 5,
+        "ramp": "wardrobe"
+      },
+      {
+        "sheet": "art/wardrobe/moons-cape-{body}.png",
+        "z": 48,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "cape-glitter",
+    "slot": "cape",
+    "name": "Glitter Cape",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/cape-glitter.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      {
+        "sheet": "art/lpc/cape-glitter-l1.png",
+        "z": 5,
+        "ramp": "wardrobe"
+      },
+      {
+        "sheet": "art/wardrobe/sparkle-cape-{body}.png",
+        "z": 48,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "cape-scales",
+    "slot": "cape",
+    "name": "Dragon-Scale Cape",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/cape-scales.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      {
+        "sheet": "art/lpc/cape-scales-l1.png",
+        "z": 5,
+        "ramp": "wardrobe"
+      },
+      {
+        "sheet": "art/wardrobe/scales-cape-{body}.png",
+        "z": 48,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "hat-patched",
+    "slot": "hat",
+    "name": "Patched Witch Hat",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hat-patched.png",
+    "ramp": "wardrobe",
+    "z": 90,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/patches-hat-{body}.png",
+        "z": 91,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "hat-star-pointed",
+    "slot": "hat",
+    "name": "Star-Speckled Hat",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hat-star-pointed.png",
+    "ramp": "wardrobe",
+    "z": 90,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/stars-hat-{body}.png",
+        "z": 91,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "hat-dragon-hood",
+    "slot": "hat",
+    "name": "Dragon Hood",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hat-dragon-hood.png",
+    "ramp": "wardrobe",
+    "z": 90,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/scales-hood-{body}.png",
+        "z": 91,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "bottom-starry-skirt",
+    "slot": "bottom",
+    "name": "Starry Skirt",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-starry-skirt-{body}.png",
+    "ramp": "wardrobe",
+    "z": 15,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/stars-skirt-{body}.png",
+        "z": 16,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "bottom-moon-skirt",
+    "slot": "bottom",
+    "name": "Moonlit Long Skirt",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-moon-skirt-{body}.png",
+    "ramp": "wardrobe",
+    "z": 15,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/moons-skirt-{body}.png",
+        "z": 16,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "bottom-two-tone",
+    "slot": "bottom",
+    "name": "Two-Tone Skirt",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-two-tone-{body}.png",
+    "ramp": "wardrobe",
+    "z": 15,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/half-skirt-{body}.png",
+        "z": 16,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "bottom-patch-skirt",
+    "slot": "bottom",
+    "name": "Patchwork Skirt",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-patch-skirt-{body}.png",
+    "ramp": "wardrobe",
+    "z": 15,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/patches-skirt-{body}.png",
+        "z": 16,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "top-two-tone",
+    "slot": "top",
+    "name": "Two-Tone Top",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-two-tone-{body}.png",
+    "ramp": "wardrobe",
+    "z": 22,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/half-top-{body}.png",
+        "z": 23,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "top-glitter",
+    "slot": "top",
+    "name": "Glitter Blouse",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-glitter.png",
+    "ramp": "wardrobe",
+    "z": 22,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/sparkle-blouse-{body}.png",
+        "z": 23,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "top-patchwork",
+    "slot": "top",
+    "name": "Patchwork Top",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-patchwork-{body}.png",
+    "ramp": "wardrobe",
+    "z": 22,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/patches-top-{body}.png",
+        "z": 23,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "top-scale-vest",
+    "slot": "top",
+    "name": "Dragon-Scale Vest",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-scale-vest-{body}.png",
+    "ramp": "wardrobe",
+    "z": 22,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/scales-vest-{body}.png",
+        "z": 23,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "top-moon-dress",
+    "slot": "top",
+    "name": "Moon Dress",
+    "bodies": [
+      "female"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/top-moon-dress.png",
+    "ramp": "wardrobe",
+    "z": 27,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/moons-dress-{body}.png",
+        "z": 28,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "legs-starry-tights",
+    "slot": "legs",
+    "name": "Starry Tights",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/legs-starry-tights-{body}.png",
+    "ramp": "wardrobe",
+    "z": 11,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/stars-tights-{body}.png",
+        "z": 11,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "legs-dotty-socks",
+    "slot": "legs",
+    "name": "Polka-Dot Socks",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/legs-dotty-socks-{body}.png",
+    "ramp": "wardrobe",
+    "z": 11,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/dots-socks-{body}.png",
+        "z": 11,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "neck-starry-scarf",
+    "slot": "neck",
+    "name": "Starry Scarf",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/neck-starry-scarf.png",
+    "ramp": "wardrobe",
+    "z": 50,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/stars-scarf-{body}.png",
+        "z": 51,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "extra-taco-apron",
+    "slot": "extra",
+    "name": "Taco-Night Apron",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/extra-taco-apron-{body}.png",
+    "ramp": "wardrobe",
+    "z": 26,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/dots-apron-{body}.png",
+        "z": 27,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
   }
 ]

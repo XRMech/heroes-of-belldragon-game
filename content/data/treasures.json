@@ -1,0 +1,112 @@
+[
+  {
+    "id": "t-starry-cloak",
+    "name": "Starry Cloak",
+    "description": "A cloak sewn with little stars that twinkle as you run.",
+    "parts": ["cape-starry"]
+  },
+  {
+    "id": "t-moon-cape",
+    "name": "Moon-and-Star Cape",
+    "description": "A cape of crescent moons and stars, for flying about at night.",
+    "parts": ["cape-moons"]
+  },
+  {
+    "id": "t-glitter-cape",
+    "name": "Glitter Cape",
+    "description": "So much glitter! It sparkles in every color you choose.",
+    "parts": ["cape-glitter"],
+    "tower": true
+  },
+  {
+    "id": "t-star-hat",
+    "name": "Star-Speckled Hat",
+    "description": "A tall pointed hat covered in tiny stars.",
+    "parts": ["hat-star-pointed"]
+  },
+  {
+    "id": "t-starry-tights",
+    "name": "Starry Tights",
+    "description": "Tights with a sky full of stars on them.",
+    "parts": ["legs-starry-tights"]
+  },
+  {
+    "id": "t-patched-hat",
+    "name": "Patched Witch Hat",
+    "description": "An old pointed hat, mended with patches and loved for years.",
+    "parts": ["hat-patched"]
+  },
+  {
+    "id": "t-starry-skirt",
+    "name": "Starry Skirt",
+    "description": "A twirly skirt scattered with stars.",
+    "parts": ["bottom-starry-skirt"]
+  },
+  {
+    "id": "t-two-tone-top",
+    "name": "Two-Tone Top",
+    "description": "Half one color, half another. Pick both!",
+    "parts": ["top-two-tone"]
+  },
+  {
+    "id": "t-two-tone-skirt",
+    "name": "Two-Tone Skirt",
+    "description": "A skirt sewn from two colors, left and right.",
+    "parts": ["bottom-two-tone"]
+  },
+  {
+    "id": "t-moon-skirt",
+    "name": "Moonlit Long Skirt",
+    "description": "A long skirt with moons around the hem.",
+    "parts": ["bottom-moon-skirt"]
+  },
+  {
+    "id": "t-moon-dress",
+    "name": "Moon Dress",
+    "description": "A dress with little moons and stars on it.",
+    "parts": ["top-moon-dress"]
+  },
+  {
+    "id": "t-glitter-blouse",
+    "name": "Glitter Blouse",
+    "description": "A blouse that glitters when it catches the light.",
+    "parts": ["top-glitter"],
+    "price": 60
+  },
+  {
+    "id": "t-starlight",
+    "name": "Starlight Blue",
+    "description": "A pale, icy blue for clothes and trims.",
+    "colours": ["ice"],
+    "price": 40,
+    "tower": true
+  },
+  {
+    "id": "t-moonbeam",
+    "name": "Moonbeam Silver",
+    "description": "A soft silver for clothes and trims.",
+    "colours": ["silver"],
+    "price": 40,
+    "tower": true
+  },
+  {
+    "id": "t-amethyst",
+    "name": "Fairy Amethyst",
+    "description": "A magic purple for clothes and trims.",
+    "colours": ["amethyst"],
+    "price": 45
+  },
+  {
+    "id": "t-coral",
+    "name": "Sunset Coral",
+    "description": "A warm sunset pink for clothes and trims.",
+    "colours": ["coral"],
+    "price": 35
+  },
+  {
+    "id": "t-pearl",
+    "name": "Pearl Shimmer",
+    "description": "The shimmer of a pearl, for clothes and trims.",
+    "colours": ["pearl"]
+  }
+]

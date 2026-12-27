@@ -1,0 +1,446 @@
+[
+  {
+    "id": "tumble-hall",
+    "name": "The Tumble Tower",
+    "view": "topdown",
+    "mapFile": "maps/hall.json",
+    "music": "audio/music/hall.ogg",
+    "safe": true,
+    "inside": "village",
+    "arriveText": "The old wash tower. Its great drum spins the rooms round every time."
+  },
+  {
+    "id": "tumble-f-suds-steps",
+    "name": "The Sudsy Steps",
+    "view": "topdown",
+    "mapFile": "maps/f-suds-steps.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-sock-drawer",
+    "name": "The Sock Drawer",
+    "view": "topdown",
+    "mapFile": "maps/f-sock-drawer.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-grub-cellar",
+    "name": "The Grub Cellar",
+    "view": "topdown",
+    "mapFile": "maps/f-grub-cellar.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-buzz-roof",
+    "name": "The Buzzy Roof",
+    "view": "topdown",
+    "mapFile": "maps/f-buzz-roof.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-crab-tubs",
+    "name": "The Crabby Tubs",
+    "view": "topdown",
+    "mapFile": "maps/f-crab-tubs.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-smudge-loft",
+    "name": "The Smudgy Loft",
+    "view": "topdown",
+    "mapFile": "maps/f-smudge-loft.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-knot-cellar",
+    "name": "The Knotty Cellar",
+    "view": "topdown",
+    "mapFile": "maps/f-knot-cellar.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-wriggle-yard",
+    "name": "The Wriggle Yard",
+    "view": "topdown",
+    "mapFile": "maps/f-wriggle-yard.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-peeper-loft",
+    "name": "The Staring Loft",
+    "view": "topdown",
+    "mapFile": "maps/f-peeper-loft.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-burrow-den",
+    "name": "The Burrow Den",
+    "view": "topdown",
+    "mapFile": "maps/f-burrow-den.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-snap-garden",
+    "name": "The Snappy Garden",
+    "view": "topdown",
+    "mapFile": "maps/f-snap-garden.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-f-glimmer-baths",
+    "name": "The Glimmer Baths",
+    "view": "topdown",
+    "mapFile": "maps/f-glimmer-baths.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-j-bubble-bath",
+    "name": "The Bubble Bath",
+    "view": "topdown",
+    "mapFile": "maps/j-bubble-bath.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-j-broken-boards",
+    "name": "The Broken Boards",
+    "view": "topdown",
+    "mapFile": "maps/j-broken-boards.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-j-goo-moat",
+    "name": "The Goo Moat",
+    "view": "topdown",
+    "mapFile": "maps/j-goo-moat.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-j-pond-hop",
+    "name": "The Pond Hop",
+    "view": "topdown",
+    "mapFile": "maps/j-pond-hop.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-j-stepping-tubs",
+    "name": "The Stepping Tubs",
+    "view": "topdown",
+    "mapFile": "maps/j-stepping-tubs.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-s-bell-attic",
+    "name": "The Bell Attic",
+    "view": "topdown",
+    "mapFile": "maps/s-bell-attic.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-s-ring-cellar",
+    "name": "The Ringing Cellar",
+    "view": "topdown",
+    "mapFile": "maps/s-ring-cellar.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-s-roof-bells",
+    "name": "The Rooftop Bells",
+    "view": "topdown",
+    "mapFile": "maps/s-roof-bells.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-s-wash-bells",
+    "name": "The Wash-Day Bells",
+    "view": "topdown",
+    "mapFile": "maps/s-wash-bells.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-s-maze-bells",
+    "name": "The Muddled Bells",
+    "view": "topdown",
+    "mapFile": "maps/s-maze-bells.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-g-basket-wash",
+    "name": "The Clean Basket",
+    "view": "topdown",
+    "mapFile": "maps/g-basket-wash.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-g-basket-attic",
+    "name": "The Folded Pile",
+    "view": "topdown",
+    "mapFile": "maps/g-basket-attic.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-g-basket-roof",
+    "name": "The Drying Basket",
+    "view": "topdown",
+    "mapFile": "maps/g-basket-roof.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-t-lost-socks",
+    "name": "The Lost Sock Pile",
+    "view": "topdown",
+    "mapFile": "maps/t-lost-socks.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-t-bubble-pantry",
+    "name": "The Bubble Pantry",
+    "view": "topdown",
+    "mapFile": "maps/t-bubble-pantry.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-t-roof-picnic",
+    "name": "The Rooftop Picnic",
+    "view": "topdown",
+    "mapFile": "maps/t-roof-picnic.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-r-airing-cupboard",
+    "name": "The Airing Cupboard",
+    "view": "topdown",
+    "mapFile": "maps/r-airing-cupboard.json",
+    "music": "audio/music/hall.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-r-boiler-nook",
+    "name": "The Boiler Nook",
+    "view": "topdown",
+    "mapFile": "maps/r-boiler-nook.json",
+    "music": "audio/music/hall.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-r-roof-bench",
+    "name": "The Sunny Bench",
+    "view": "topdown",
+    "mapFile": "maps/r-roof-bench.json",
+    "music": "audio/music/hall.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-b-lint-lump",
+    "name": "The Lint Lump's Lair",
+    "view": "topdown",
+    "mapFile": "maps/b-lint-lump.json",
+    "music": "audio/music/boss.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-b-suds-peeper",
+    "name": "The Suds Peeper's Perch",
+    "view": "topdown",
+    "mapFile": "maps/b-suds-peeper.json",
+    "music": "audio/music/boss.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-b-hamperpillar",
+    "name": "The Hamperpillar's Hole",
+    "view": "topdown",
+    "mapFile": "maps/b-hamperpillar.json",
+    "music": "audio/music/boss.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  },
+  {
+    "id": "tumble-b-mangle-knot",
+    "name": "The Mangle Knot's Cellar",
+    "view": "topdown",
+    "mapFile": "maps/b-mangle-knot.json",
+    "music": "audio/music/boss.ogg",
+    "safe": false,
+    "hearts": {
+      "amount": 10,
+      "chancePct": 8,
+      "hurtChancePct": 30,
+      "hurtBelowPct": 50,
+      "lifeMs": 15000
+    }
+  }
+]

@@ -16,7 +16,8 @@
         "herb": 3,
         "wood": 3,
         "gel": 3
-      }
+      },
+      "treasure": "t-starry-cloak"
     },
     "gate": null
   },
@@ -37,7 +38,8 @@
         "ore": 4,
         "fang": 3,
         "stinger": 4
-      }
+      },
+      "treasure": "t-starry-tights"
     },
     "gate": null
   },
@@ -58,7 +60,8 @@
         "crystal": 2,
         "petal": 3,
         "ore": 3
-      }
+      },
+      "treasure": "t-moon-cape"
     },
     "gate": {
       "x": 1376,
@@ -83,7 +86,8 @@
       "materials": {
         "crystal": 3,
         "wisp": 3
-      }
+      },
+      "treasure": "t-glitter-cape"
     },
     "gate": {
       "x": 2240,
@@ -109,7 +113,8 @@
         "crystal": 3,
         "wisp": 3,
         "fang": 3
-      }
+      },
+      "treasure": "t-star-hat"
     },
     "gate": {
       "x": 1920,

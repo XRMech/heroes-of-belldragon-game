@@ -1,0 +1,171 @@
+[
+  {
+    "id": "tumble-lint-lump",
+    "name": "Lint Lump",
+    "sprite": "tumble-lint-lump",
+    "maxHealth": 700,
+    "attack": 6,
+    "defense": 1,
+    "speed": 45,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "arc",
+      "damageMult": 1,
+      "range": 28,
+      "width": 120,
+      "windupMs": 600,
+      "recoverMs": 900,
+      "knockback": 16
+    },
+    "sightRange": 180,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": {
+          "kind": "arc",
+          "damageMult": 1.2,
+          "range": 28,
+          "width": 120,
+          "windupMs": 600,
+          "recoverMs": 900,
+          "knockback": 16
+        },
+        "summon": { "monsterId": "lanes-lintmoth", "count": 2 },
+        "text": "Fluff friends! Come and be fluffy at them!"
+      }
+    ],
+    "points": 4,
+    "drops": [{ "materialId": "silk", "chance": 1, "min": 2, "max": 3 }],
+    "description": "Every bit of fluff from every dryer, rolled up and grumpy about it.",
+    "sightText": "Mmmf! I am soft! I am also very cross!",
+    "cleanText": "Oh, I am a nice fluffy cushion now. Sit on me!"
+  },
+  {
+    "id": "tumble-suds-peeper",
+    "name": "Suds Peeper",
+    "sprite": "tumble-suds-peeper",
+    "maxHealth": 640,
+    "attack": 7,
+    "defense": 1,
+    "speed": 60,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "projectile",
+      "damageMult": 1,
+      "range": 240,
+      "width": 10,
+      "windupMs": 700,
+      "recoverMs": 900,
+      "knockback": 16,
+      "projectileSpeed": 220
+    },
+    "sightRange": 200,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": {
+          "kind": "projectile",
+          "damageMult": 1.2,
+          "range": 240,
+          "width": 10,
+          "windupMs": 600,
+          "recoverMs": 800,
+          "knockback": 16,
+          "projectileSpeed": 240
+        },
+        "summon": { "monsterId": "buzzer", "count": 2 },
+        "text": "Bubble buddies! Pop out and buzz!"
+      }
+    ],
+    "points": 4,
+    "drops": [{ "materialId": "wisp", "chance": 1, "min": 2, "max": 3 }],
+    "description": "A big soapy eye that fell in the rinse and never got out.",
+    "sightText": "I see you! Through all these bubbles! Mostly!",
+    "cleanText": "Ooh, everything is so sparkly now. Was it always?"
+  },
+  {
+    "id": "tumble-hamperpillar",
+    "name": "Hamperpillar",
+    "sprite": "tumble-hamperpillar",
+    "maxHealth": 700,
+    "attack": 8,
+    "defense": 2,
+    "speed": 50,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 30,
+      "width": 20,
+      "windupMs": 550,
+      "recoverMs": 850,
+      "knockback": 16
+    },
+    "sightRange": 180,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": {
+          "kind": "thrust",
+          "damageMult": 1.2,
+          "range": 30,
+          "width": 20,
+          "windupMs": 500,
+          "recoverMs": 800,
+          "knockback": 16
+        },
+        "summon": { "monsterId": "grubling", "count": 2 },
+        "text": "Sock snack break! Grublings, fetch me socks!"
+      }
+    ],
+    "points": 5,
+    "drops": [{ "materialId": "lanes-sock", "chance": 1, "min": 1, "max": 2 }],
+    "description": "A grub who ate so many socks it turned into a hamper. Still hungry.",
+    "sightText": "Are those socks on your feet? Give them here!",
+    "cleanText": "I feel so light! I might turn into a laundry butterfly."
+  },
+  {
+    "id": "tumble-mangle-knot",
+    "name": "Mangle Knot",
+    "sprite": "tumble-mangle-knot",
+    "maxHealth": 760,
+    "attack": 9,
+    "defense": 2,
+    "speed": 65,
+    "behavior": "boss",
+    "attackSpec": {
+      "kind": "thrust",
+      "damageMult": 1,
+      "range": 30,
+      "width": 20,
+      "windupMs": 500,
+      "recoverMs": 800,
+      "knockback": 16
+    },
+    "sightRange": 200,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": {
+          "kind": "thrust",
+          "damageMult": 1.2,
+          "range": 30,
+          "width": 20,
+          "windupMs": 450,
+          "recoverMs": 750,
+          "knockback": 16
+        },
+        "summon": { "monsterId": "knotscale", "count": 2 },
+        "text": "Tangle up! Everybody tangle up!"
+      }
+    ],
+    "points": 6,
+    "drops": [
+      { "materialId": "fang", "chance": 1, "min": 2, "max": 3 },
+      { "materialId": "ore", "chance": 0.5, "min": 1, "max": 2 }
+    ],
+    "description": "Every washing line that ever got in a knot, all knotted together.",
+    "sightText": "Knots! Knots for everyone! Even you!",
+    "cleanText": "Ahh. Untangled at last. I am a lovely straight line."
+  }
+]

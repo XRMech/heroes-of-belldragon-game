@@ -1,0 +1,9 @@
+[
+  {
+    "id": "brook-t-starry-scarf",
+    "name": "Starry Scarf",
+    "description": "A soft scarf with stars on it, for chilly evenings by the brook.",
+    "parts": ["neck-starry-scarf"],
+    "tower": true
+  }
+]

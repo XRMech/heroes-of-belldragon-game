@@ -7,7 +7,7 @@
     "thanksText": "Three socks! Not one of them matches. Lovely. They can all be odd together.",
     "requires": ["q-woods"],
     "objectives": [{ "kind": "collect", "materialId": "lanes-sock", "count": 3 }],
-    "reward": { "points": 1, "materials": { "herb": 2 }, "coins": 4 },
+    "reward": { "points": 1, "materials": { "herb": 2 }, "coins": 4, "treasure": "lanes-t-dotty-socks" },
     "remindText": "Socks hang on the washing lines: on the row, up on the roofs, down in the cellar."
   },
   {
@@ -84,7 +84,7 @@
     "thanksText": "I miss you too. A bit. You are still itchy. You are still warm. That is what makes us a pair.",
     "requires": ["q-woods"],
     "objectives": [{ "kind": "talk", "npcId": "lanes-sock-wool-a" }],
-    "reward": { "points": 1, "materials": { "wood": 2 }, "coins": 2 },
+    "reward": { "points": 1, "materials": { "wood": 2 }, "coins": 2, "treasure": "lanes-t-patch-top" },
     "remindText": "Somewhere warm, with water running uphill. The cellar has a waterfall. Just saying."
   }
 ]

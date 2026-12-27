@@ -6,7 +6,8 @@
     "pos": { "x": 848, "y": 464 },
     "chest": {
       "pos": { "x": 848, "y": 592 },
-      "materials": { "lanes-sock": 2, "silk": 3, "wing": 2 }
+      "materials": { "lanes-sock": 2, "silk": 3, "wing": 2 },
+      "treasure": "lanes-t-patch-skirt"
     },
     "gate": null
   }

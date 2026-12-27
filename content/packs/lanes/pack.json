@@ -2,7 +2,7 @@
   "pack": {
     "id": "lanes",
     "name": "The Laundry Lanes",
-    "version": 4,
+    "version": 5,
     "description": "Washday Row, the Rooftops, the Suds Cellar, Mangle Court and a hidden bathhouse, north of the woods.",
     "requires": {
       "base": 5
@@ -70,6 +70,9 @@
   ],
   "guards": [
     "data/guards.json"
+  ],
+  "treasures": [
+    "data/treasures.json"
   ],
   "credits": [
     "data/credits.json"

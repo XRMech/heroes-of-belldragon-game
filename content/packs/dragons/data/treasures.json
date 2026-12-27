@@ -1,0 +1,32 @@
+[
+  {
+    "id": "dragons-t-scale-cape",
+    "name": "Dragon-Scale Cape",
+    "description": "A cape of shiny scales, just like a sleepy dragon's.",
+    "parts": ["cape-scales"]
+  },
+  {
+    "id": "dragons-t-dragon-hood",
+    "name": "Dragon Hood",
+    "description": "A scaly hood. Roar! (A small, polite roar.)",
+    "parts": ["hat-dragon-hood"]
+  },
+  {
+    "id": "dragons-t-scale-vest",
+    "name": "Dragon-Scale Vest",
+    "description": "A vest with scales all over, warm as a dragon's nap.",
+    "parts": ["top-scale-vest"]
+  },
+  {
+    "id": "dragons-t-taco-apron",
+    "name": "Taco-Night Apron",
+    "description": "A spotty apron for cooking a taco feast.",
+    "parts": ["extra-taco-apron"]
+  },
+  {
+    "id": "dragons-t-dragon-gold",
+    "name": "Dragon Gold",
+    "description": "A warm honey gold, like a dragon's treasure pile.",
+    "colours": ["honey"]
+  }
+]

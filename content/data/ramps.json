@@ -1820,6 +1820,78 @@
           "#b7996a",
           "#cfc587"
         ]
+      },
+      {
+        "id": "ice",
+        "name": "Starlight Blue",
+        "shades": [
+          "#29253a",
+          "#595e70",
+          "#818e97",
+          "#c7cfcc",
+          "#e0f2f3",
+          "#ffffff"
+        ]
+      },
+      {
+        "id": "silver",
+        "name": "Moonbeam Silver",
+        "shades": [
+          "#29253a",
+          "#4b4b60",
+          "#6a7587",
+          "#818e97",
+          "#a8b3b8",
+          "#c7cfcc"
+        ]
+      },
+      {
+        "id": "honey",
+        "name": "Dragon Gold",
+        "shades": [
+          "#1a1213",
+          "#3e111a",
+          "#603429",
+          "#7f4c31",
+          "#ae6b3f",
+          "#d38b59"
+        ]
+      },
+      {
+        "id": "amethyst",
+        "name": "Fairy Amethyst",
+        "shades": [
+          "#1a1213",
+          "#4c3b64",
+          "#7c6ea6",
+          "#988fba",
+          "#a4b0dc",
+          "#d2d8ef"
+        ]
+      },
+      {
+        "id": "coral",
+        "name": "Sunset Coral",
+        "shades": [
+          "#1a1213",
+          "#3e111a",
+          "#6a1d16",
+          "#99423c",
+          "#cd543d",
+          "#ec7456"
+        ]
+      },
+      {
+        "id": "pearl",
+        "name": "Pearl Shimmer",
+        "shades": [
+          "#2a1722",
+          "#6f6464",
+          "#958080",
+          "#ad988e",
+          "#c4b59f",
+          "#d8d4c0"
+        ]
       }
     ]
   },
@@ -2137,6 +2209,78 @@
           "#b78c41",
           "#b7996a",
           "#cfc587"
+        ]
+      },
+      {
+        "id": "ice",
+        "name": "Starlight Blue",
+        "shades": [
+          "#29253a",
+          "#595e70",
+          "#818e97",
+          "#c7cfcc",
+          "#e0f2f3",
+          "#ffffff"
+        ]
+      },
+      {
+        "id": "silver",
+        "name": "Moonbeam Silver",
+        "shades": [
+          "#29253a",
+          "#4b4b60",
+          "#6a7587",
+          "#818e97",
+          "#a8b3b8",
+          "#c7cfcc"
+        ]
+      },
+      {
+        "id": "honey",
+        "name": "Dragon Gold",
+        "shades": [
+          "#1a1213",
+          "#3e111a",
+          "#603429",
+          "#7f4c31",
+          "#ae6b3f",
+          "#d38b59"
+        ]
+      },
+      {
+        "id": "amethyst",
+        "name": "Fairy Amethyst",
+        "shades": [
+          "#1a1213",
+          "#4c3b64",
+          "#7c6ea6",
+          "#988fba",
+          "#a4b0dc",
+          "#d2d8ef"
+        ]
+      },
+      {
+        "id": "coral",
+        "name": "Sunset Coral",
+        "shades": [
+          "#1a1213",
+          "#3e111a",
+          "#6a1d16",
+          "#99423c",
+          "#cd543d",
+          "#ec7456"
+        ]
+      },
+      {
+        "id": "pearl",
+        "name": "Pearl Shimmer",
+        "shades": [
+          "#2a1722",
+          "#6f6464",
+          "#958080",
+          "#ad988e",
+          "#c4b59f",
+          "#d8d4c0"
         ]
       }
     ]
