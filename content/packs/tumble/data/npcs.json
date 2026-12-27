@@ -91,5 +91,38 @@
       "Through the door: the hall, Auntie Spindle and a lot of stairs.",
       "Please wipe your feet. The tower has enough grime already."
     ]
+  },
+  {
+    "id": "tumble-crease",
+    "name": "Uncle Crease",
+    "sprite": "npc-tumble-crease",
+    "lines": [
+      "Welcome to the Folding Rooms! I fold things. Shirts, towels, maps, jokes. Mostly jokes.",
+      "Every room up the stair is a puzzle. Plates to stand on, baskets to push, bells to ring at once.",
+      "Most of them need two. If you came alone, ask your little friend to help: press Talk where there is nothing to talk to, and it stays right there.",
+      "Press Talk again and your friend comes running. Stay, come. Stay, come. Like folding a sheet!",
+      "Stuck? Every room has a reset lever with a round arrow. Pull it and everything goes back.",
+      "Why did the sock go to the puzzle room? It wanted to find its pair. Ha! That one is folded twice."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "puzzle:tumble-fold-8:done" },
+        "lines": [
+          "You did the Grand Fold! I am so proud I could crease.",
+          "There are more puzzles out in the world, I hear. Little rooms off the meadow, the woods and the fields.",
+          "The Tumble Tower has puzzle rooms too now. The drum likes a brain teaser."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tumble-fold-sign",
+    "name": "Puzzle Rules",
+    "sprite": "tumble-sign",
+    "lines": [
+      "RULES OF THE FOLDING ROOMS. One: stand on plates. Two: push baskets. Three: bonk bells together.",
+      "Four: Talk with nothing near tells your friend to STAY. Talk again and it COMES.",
+      "Five: the lever with the round arrow puts the whole room back. Nobody gets stuck for long."
+    ]
   }
 ]

@@ -442,5 +442,150 @@
       "hurtBelowPct": 50,
       "lifeMs": 15000
     }
+  },
+  {
+    "id": "tumble-p-two-baskets",
+    "name": "Two Baskets",
+    "view": "topdown",
+    "mapFile": "maps/p-two-baskets.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-p-far-bells",
+    "name": "The Far Bells",
+    "view": "topdown",
+    "mapFile": "maps/p-far-bells.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-p-heavy-plate",
+    "name": "The Heavy Plate",
+    "view": "topdown",
+    "mapFile": "maps/p-heavy-plate.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-p-crank-gate",
+    "name": "The Crank Gate",
+    "view": "topdown",
+    "mapFile": "maps/p-crank-gate.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-p-sock-sort",
+    "name": "Sock Sorting",
+    "view": "topdown",
+    "mapFile": "maps/p-sock-sort.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-p-seesaw-lift",
+    "name": "The Seesaw Lift",
+    "view": "topdown",
+    "mapFile": "maps/p-seesaw-lift.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-fold-hall",
+    "name": "The Folding Rooms",
+    "view": "topdown",
+    "mapFile": "maps/fold-hall.json",
+    "music": "audio/music/hall.ogg",
+    "safe": true,
+    "arriveText": "Up the creaky stair: plates, baskets and bells. Better with a friend!"
+  },
+  {
+    "id": "tumble-fold-1",
+    "name": "Stand Here",
+    "view": "topdown",
+    "mapFile": "maps/fold-1.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-2",
+    "name": "Push the Basket",
+    "view": "topdown",
+    "mapFile": "maps/fold-2.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-3",
+    "name": "Two Bells, One Ding",
+    "view": "topdown",
+    "mapFile": "maps/fold-3.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-4",
+    "name": "Keep It Turning",
+    "view": "topdown",
+    "mapFile": "maps/fold-4.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-5",
+    "name": "Peg the Socks",
+    "view": "topdown",
+    "mapFile": "maps/fold-5.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-6",
+    "name": "The Seesaw",
+    "view": "topdown",
+    "mapFile": "maps/fold-6.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-7",
+    "name": "The Washing Line",
+    "view": "topdown",
+    "mapFile": "maps/fold-7.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-8",
+    "name": "The Grand Fold",
+    "view": "topdown",
+    "mapFile": "maps/fold-8.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-hedge-room",
+    "name": "The Hedge Chamber",
+    "view": "topdown",
+    "mapFile": "maps/hedge-room.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-root-room",
+    "name": "The Root Cellar",
+    "view": "topdown",
+    "mapFile": "maps/root-room.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-barn-room",
+    "name": "The Barn Loft",
+    "view": "topdown",
+    "mapFile": "maps/barn-room.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
   }
 ]

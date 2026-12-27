@@ -1,3 +1,4 @@
 {
-  "tumble-keeper": { "body": "female", "kind": "hybrid", "animalId": "cat" }
+  "tumble-keeper": { "body": "female", "kind": "hybrid", "animalId": "cat" },
+  "tumble-crease": { "body": "male", "kind": "human", "animalId": null }
 }

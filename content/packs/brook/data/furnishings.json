@@ -5,5 +5,12 @@
     "name": "Fisher's Cot",
     "sprite": "furnishing-bed",
     "line": "It smells a bit of fish. You nap anyway. All rested!"
+  },
+  {
+    "id": "brook-racepost",
+    "kind": "racepost",
+    "name": "Green Post",
+    "sprite": "furnishing-racepost",
+    "line": "The fisher's green has a post of its own. Friends like a snack, a stroke and a good race here too!"
   }
 ]

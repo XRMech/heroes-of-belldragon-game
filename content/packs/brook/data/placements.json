@@ -71,5 +71,12 @@
     "kind": "gather-spawn",
     "gatherId": "rustle-bush",
     "pos": { "x": 592, "y": 560 }
+  },
+  {
+    "id": "brook-racepost-hut",
+    "areaId": "brook-hut",
+    "kind": "furnishing",
+    "furnishingId": "brook-racepost",
+    "pos": { "x": 192, "y": 272 }
   }
 ]

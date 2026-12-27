@@ -22,5 +22,53 @@
     "kind": "npc-spawn",
     "npcId": "tumble-sign",
     "pos": { "x": 560, "y": 864 }
+  },
+  {
+    "id": "tumble-hedge-way-in",
+    "areaId": "meadow",
+    "kind": "exit",
+    "rect": { "x": 160, "y": 32, "w": 64, "h": 32 },
+    "toAreaId": "tumble-hedge-room",
+    "toSpawn": "start",
+    "door": "up"
+  },
+  {
+    "id": "tumble-hedge-way-back",
+    "areaId": "meadow",
+    "kind": "player-spawn",
+    "name": "from-tumble-hedge-room",
+    "pos": { "x": 192, "y": 112 }
+  },
+  {
+    "id": "tumble-root-way-in",
+    "areaId": "woods",
+    "kind": "exit",
+    "rect": { "x": 224, "y": 672, "w": 64, "h": 32 },
+    "toAreaId": "tumble-root-room",
+    "toSpawn": "start",
+    "door": "up"
+  },
+  {
+    "id": "tumble-root-way-back",
+    "areaId": "woods",
+    "kind": "player-spawn",
+    "name": "from-tumble-root-room",
+    "pos": { "x": 256, "y": 752 }
+  },
+  {
+    "id": "tumble-barn-way-in",
+    "areaId": "fields",
+    "kind": "exit",
+    "rect": { "x": 1664, "y": 32, "w": 64, "h": 32 },
+    "toAreaId": "tumble-barn-room",
+    "toSpawn": "start",
+    "door": "up"
+  },
+  {
+    "id": "tumble-barn-way-back",
+    "areaId": "fields",
+    "kind": "player-spawn",
+    "name": "from-tumble-barn-room",
+    "pos": { "x": 1696, "y": 112 }
   }
 ]

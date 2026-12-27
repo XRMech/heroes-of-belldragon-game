@@ -2,7 +2,7 @@
   "pack": {
     "id": "tumble",
     "name": "The Tumble Tower",
-    "version": 2,
+    "version": 3,
     "description": "The old wash tower south of the village: its great drum tumbles the rooms into a new order every climb.",
     "requires": {
       "base": 15,
@@ -75,6 +75,9 @@
   ],
   "towers": [
     "data/towers.json"
+  ],
+  "puzzles": [
+    "data/puzzles.json"
   ],
   "keepsakes": [
     "data/keepsakes.json"

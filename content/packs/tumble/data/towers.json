@@ -179,6 +179,30 @@
         "areaId": "tumble-b-mangle-knot",
         "kind": "boss",
         "fromFloor": 15
+      },
+      {
+        "areaId": "tumble-p-two-baskets",
+        "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-far-bells",
+        "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-heavy-plate",
+        "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-crank-gate",
+        "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-sock-sort",
+        "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-seesaw-lift",
+        "kind": "puzzle"
       }
     ],
     "bossEvery": 5,

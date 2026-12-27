@@ -2,7 +2,7 @@
   "pack": {
     "id": "brook",
     "name": "The Singing Brook",
-    "version": 10,
+    "version": 11,
     "description": "",
     "requires": {
       "base": 15

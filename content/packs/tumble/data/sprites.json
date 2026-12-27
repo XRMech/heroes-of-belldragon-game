@@ -1,4 +1,31 @@
 {
+  "npc-tumble-crease": {
+    "sheet": "art/npcs/tumble-crease.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "npc-tumble-keeper": {
     "sheet": "art/npcs/tumble-keeper.png",
     "frameW": 64,

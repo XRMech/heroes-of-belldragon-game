@@ -99,12 +99,12 @@
       {
        "name": "toAreaId",
        "type": "string",
-       "value": "tumble-hall"
+       "value": "tumble-p-two-baskets"
       },
       {
        "name": "toSpawn",
        "type": "string",
-       "value": "home"
+       "value": "start"
       },
       {
        "name": "door",

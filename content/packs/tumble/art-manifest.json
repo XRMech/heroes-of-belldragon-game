@@ -32,6 +32,10 @@
     "source": "family-tumble"
   },
   {
+    "path": "art/npcs/tumble-crease.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/npcs/tumble-keeper.png",
     "source": "ulpc"
   },

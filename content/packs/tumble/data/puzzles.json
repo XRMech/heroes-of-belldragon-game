@@ -1,0 +1,945 @@
+[
+  {
+    "id": "tumble-p-two-baskets",
+    "areaId": "tumble-p-two-baskets",
+    "name": "Two Baskets",
+    "hint": "Push a basket onto each plate.",
+    "pieces": [
+      {
+        "id": "plate-a",
+        "kind": "plate",
+        "col": 5,
+        "row": 3
+      },
+      {
+        "id": "plate-b",
+        "kind": "plate",
+        "col": 14,
+        "row": 3
+      },
+      {
+        "id": "basket-a",
+        "kind": "block",
+        "look": "basket",
+        "col": 5,
+        "row": 6
+      },
+      {
+        "id": "basket-b",
+        "kind": "block",
+        "look": "basket",
+        "col": 14,
+        "row": 6
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 17,
+        "row": 13
+      }
+    ],
+    "goal": [
+      "plate-a",
+      "plate-b"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-p-far-bells",
+    "areaId": "tumble-p-far-bells",
+    "name": "The Far Bells",
+    "hint": "Ring both bells within a beat of each other.",
+    "pieces": [
+      {
+        "id": "bell-a",
+        "kind": "bell",
+        "group": "pair",
+        "col": 2,
+        "row": 6
+      },
+      {
+        "id": "bell-b",
+        "kind": "bell",
+        "group": "pair",
+        "col": 19,
+        "row": 6
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 10,
+        "row": 11
+      }
+    ],
+    "goal": [
+      "bell-a"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-p-heavy-plate",
+    "areaId": "tumble-p-heavy-plate",
+    "name": "The Heavy Plate",
+    "hint": "This plate is heavy work. It needs two standing on it.",
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "look": "big",
+        "need": 2,
+        "col": 10,
+        "row": 4
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 3,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "plate"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-p-crank-gate",
+    "areaId": "tumble-p-crank-gate",
+    "name": "The Crank Gate",
+    "hint": "Keep the crank turning and step on the plate past the gate.",
+    "pieces": [
+      {
+        "id": "crank",
+        "kind": "crank",
+        "col": 2,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "crank"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "latch",
+        "kind": "plate",
+        "hold": false,
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 16,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "latch"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-p-sock-sort",
+    "areaId": "tumble-p-sock-sort",
+    "name": "Sock Sorting",
+    "hint": "Hold the plate to open the sock line, then peg each sock to its color.",
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 4,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "plate"
+        ],
+        "col": 10,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "sock-1",
+        "kind": "sock",
+        "colors": 3,
+        "col": 6,
+        "row": 2
+      },
+      {
+        "id": "sock-2",
+        "kind": "sock",
+        "colors": 3,
+        "col": 11,
+        "row": 2
+      },
+      {
+        "id": "sock-3",
+        "kind": "sock",
+        "colors": 3,
+        "start": 1,
+        "col": 16,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 15,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "sock-1=2",
+      "sock-2=1",
+      "sock-3=2"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-p-seesaw-lift",
+    "areaId": "tumble-p-seesaw-lift",
+    "name": "The Seesaw Lift",
+    "hint": "Sit one on each end of the seesaw and the lift comes down.",
+    "pieces": [
+      {
+        "id": "seesaw",
+        "kind": "seesaw",
+        "col": 10,
+        "row": 3,
+        "end": {
+          "col": 11,
+          "row": 3
+        }
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 3,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "seesaw"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-fold-1",
+    "areaId": "tumble-fold-1",
+    "name": "Stand Here",
+    "hint": "Stand on the plate and the gate opens. Tell your friend to stay on it, then go!",
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 5,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "plate"
+        ],
+        "col": 10,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 16,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 12,
+      "materials": {
+        "silk": 1
+      }
+    },
+    "teach": true
+  },
+  {
+    "id": "tumble-fold-2",
+    "areaId": "tumble-fold-2",
+    "name": "Push the Basket",
+    "hint": "Lean on the basket to push it onto the plate. Stuck? Pull the reset lever.",
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 6,
+        "row": 6
+      },
+      {
+        "id": "basket",
+        "kind": "block",
+        "look": "basket",
+        "col": 11,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "plate"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 15,
+        "row": 11
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 12,
+      "materials": {
+        "silk": 1
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-3",
+    "areaId": "tumble-fold-3",
+    "name": "Two Bells, One Ding",
+    "hint": "Both bells must ring at once. Leave your friend by one bell and bonk the other!",
+    "pieces": [
+      {
+        "id": "bell-a",
+        "kind": "bell",
+        "group": "pair",
+        "col": 2,
+        "row": 7
+      },
+      {
+        "id": "bell-b",
+        "kind": "bell",
+        "group": "pair",
+        "col": 19,
+        "row": 7
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "bell-a"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 10,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 14,
+      "materials": {
+        "petal": 2
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-4",
+    "areaId": "tumble-fold-4",
+    "name": "Keep It Turning",
+    "hint": "The gate opens only while the crank turns. Hold Talk on it, or leave a friend there.",
+    "pieces": [
+      {
+        "id": "crank",
+        "kind": "crank",
+        "col": 3,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "crank"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 16,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 14,
+      "materials": {
+        "wing": 1
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-5",
+    "areaId": "tumble-fold-5",
+    "name": "Peg the Socks",
+    "hint": "Peg each sock to the color under it. The plate opens the sock room.",
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 5,
+        "row": 8
+      },
+      {
+        "id": "sock-gate",
+        "kind": "door",
+        "when": [
+          "plate"
+        ],
+        "col": 16,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "sock-1",
+        "kind": "sock",
+        "colors": 3,
+        "col": 14,
+        "row": 2
+      },
+      {
+        "id": "sock-2",
+        "kind": "sock",
+        "colors": 3,
+        "col": 17,
+        "row": 2
+      },
+      {
+        "id": "sock-3",
+        "kind": "sock",
+        "colors": 3,
+        "col": 20,
+        "row": 2
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "sock-1=1",
+          "sock-2=2",
+          "sock-3=1"
+        ],
+        "col": 7,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 4,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 16,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 16,
+      "materials": {
+        "lanes-sock": 2
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-6",
+    "areaId": "tumble-fold-6",
+    "name": "The Seesaw",
+    "hint": "The seesaw needs weight on both seats. A friend on one, the basket on the other?",
+    "pieces": [
+      {
+        "id": "seesaw",
+        "kind": "seesaw",
+        "col": 8,
+        "row": 8,
+        "end": {
+          "col": 9,
+          "row": 8
+        }
+      },
+      {
+        "id": "basket",
+        "kind": "block",
+        "look": "basket",
+        "col": 12,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "seesaw"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 16,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 16,
+      "materials": {
+        "gel": 3
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-7",
+    "areaId": "tumble-fold-7",
+    "name": "The Washing Line",
+    "hint": "One holds the washing line by its post, one crosses. The lever is over the water.",
+    "pieces": [
+      {
+        "id": "post",
+        "kind": "plate",
+        "look": "post",
+        "col": 17,
+        "row": 7
+      },
+      {
+        "id": "line",
+        "kind": "door",
+        "look": "line",
+        "when": [
+          "post"
+        ],
+        "col": 17,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "lever",
+        "kind": "lever",
+        "col": 17,
+        "row": 2
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "lever"
+        ],
+        "col": 6,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 4,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 6,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 18,
+      "materials": {
+        "brook-shell": 1
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-8",
+    "areaId": "tumble-fold-8",
+    "name": "The Grand Fold",
+    "hint": "Everything at once! Plates, a lever, two bells. Stay, come, stay again.",
+    "pieces": [
+      {
+        "id": "plate-a",
+        "kind": "plate",
+        "col": 5,
+        "row": 9
+      },
+      {
+        "id": "plate-b",
+        "kind": "plate",
+        "col": 3,
+        "row": 12
+      },
+      {
+        "id": "basket",
+        "kind": "block",
+        "look": "crate",
+        "col": 8,
+        "row": 9
+      },
+      {
+        "id": "nook",
+        "kind": "door",
+        "when": [
+          "plate-a",
+          "plate-b"
+        ],
+        "col": 15,
+        "row": 9
+      },
+      {
+        "id": "lever",
+        "kind": "lever",
+        "col": 18,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "lever"
+        ],
+        "col": 10,
+        "row": 6,
+        "w": 2
+      },
+      {
+        "id": "bell-a",
+        "kind": "bell",
+        "group": "pair",
+        "col": 1,
+        "row": 4
+      },
+      {
+        "id": "bell-b",
+        "kind": "bell",
+        "group": "pair",
+        "col": 20,
+        "row": 4
+      },
+      {
+        "id": "last",
+        "kind": "door",
+        "when": [
+          "bell-a"
+        ],
+        "col": 10,
+        "row": 3,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 1,
+        "row": 1
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 6,
+        "row": 14
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 30,
+      "materials": {
+        "crystal": 1
+      },
+      "clothes": "t-two-tone-top"
+    }
+  },
+  {
+    "id": "tumble-hedge-room",
+    "areaId": "tumble-hedge-room",
+    "name": "The Hedge Chamber",
+    "hint": "Two plates, one gate. Who stands, and what gets pushed?",
+    "pieces": [
+      {
+        "id": "plate-a",
+        "kind": "plate",
+        "col": 4,
+        "row": 6
+      },
+      {
+        "id": "plate-b",
+        "kind": "plate",
+        "col": 15,
+        "row": 6
+      },
+      {
+        "id": "basket",
+        "kind": "block",
+        "look": "basket",
+        "col": 11,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "plate-a",
+          "plate-b"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 20,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 20,
+      "materials": {
+        "petal": 2
+      },
+      "clothes": "t-two-tone-skirt"
+    }
+  },
+  {
+    "id": "tumble-root-room",
+    "areaId": "tumble-root-room",
+    "name": "The Root Cellar",
+    "hint": "Ring both bells together, then keep the crank turning for the bridge.",
+    "pieces": [
+      {
+        "id": "bell-a",
+        "kind": "bell",
+        "group": "pair",
+        "col": 2,
+        "row": 10
+      },
+      {
+        "id": "bell-b",
+        "kind": "bell",
+        "group": "pair",
+        "col": 19,
+        "row": 10
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "bell-a"
+        ],
+        "col": 10,
+        "row": 8,
+        "w": 2
+      },
+      {
+        "id": "crank",
+        "kind": "crank",
+        "col": 4,
+        "row": 6
+      },
+      {
+        "id": "bridge",
+        "kind": "door",
+        "look": "bridge",
+        "when": [
+          "crank"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 6,
+        "row": 12
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 20,
+      "materials": {
+        "wisp": 2
+      },
+      "clothes": "t-patched-hat"
+    }
+  },
+  {
+    "id": "tumble-barn-room",
+    "areaId": "tumble-barn-room",
+    "name": "The Barn Loft",
+    "hint": "Balance the seesaw to open the sock room, then peg the socks to match.",
+    "pieces": [
+      {
+        "id": "seesaw",
+        "kind": "seesaw",
+        "col": 7,
+        "row": 8,
+        "end": {
+          "col": 8,
+          "row": 8
+        }
+      },
+      {
+        "id": "crate",
+        "kind": "block",
+        "look": "crate",
+        "col": 12,
+        "row": 8
+      },
+      {
+        "id": "sock-gate",
+        "kind": "door",
+        "when": [
+          "seesaw"
+        ],
+        "col": 16,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "sock-1",
+        "kind": "sock",
+        "colors": 3,
+        "col": 14,
+        "row": 2
+      },
+      {
+        "id": "sock-2",
+        "kind": "sock",
+        "colors": 3,
+        "col": 17,
+        "row": 2
+      },
+      {
+        "id": "sock-3",
+        "kind": "sock",
+        "colors": 3,
+        "col": 20,
+        "row": 2
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "sock-1=2",
+          "sock-2=1",
+          "sock-3=2"
+        ],
+        "col": 7,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 16,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 20,
+      "materials": {
+        "silk": 2
+      },
+      "clothes": "t-starry-skirt"
+    }
+  }
+]
