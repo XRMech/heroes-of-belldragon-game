@@ -117,6 +117,18 @@
       }
     }
   },
+  "brook-keepsake-singing-shell": {
+    "sheet": "art/keepsakes/brook-singing-shell.png",
+    "frameW": 24,
+    "frameH": 20,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "companion-brook-otter": {
     "sheet": "art/companions/brook-otter.png",
     "frameW": 32,

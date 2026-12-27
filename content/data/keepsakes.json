@@ -1,0 +1,160 @@
+[
+  {
+    "id": "round-rug",
+    "name": "Round Rug",
+    "description": "A round rug for the middle of the room. Round things have no corners to stub a toe on.",
+    "sprite": "keepsake-round-rug",
+    "place": "floor",
+    "price": 40
+  },
+  {
+    "id": "patch-rug",
+    "name": "Patchwork Rug",
+    "description": "Squares of every color, sewn by someone who ran out of the matching kind.",
+    "sprite": "keepsake-patch-rug",
+    "place": "floor",
+    "price": 30
+  },
+  {
+    "id": "sock-runner",
+    "name": "Sock Runner",
+    "description": "A striped runner that looks like a very long sock. Please do not wear it.",
+    "sprite": "keepsake-sock-runner",
+    "place": "floor",
+    "price": 25
+  },
+  {
+    "id": "turnip-cushion",
+    "name": "Turnip Cushion",
+    "description": "A cushion shaped like a turnip, with a face. It is happy to be sat on.",
+    "sprite": "keepsake-turnip-cushion",
+    "place": "floor",
+    "price": 20,
+    "talk": { "line": "Squish! The turnip cushion sighs happily and goes back to its shape.", "sound": "bonk-squeak", "wobble": true }
+  },
+  {
+    "id": "pet-bed",
+    "name": "Pal's Basket",
+    "description": "A cosy basket for a pal. There is already one sock in it.",
+    "sprite": "keepsake-pet-bed",
+    "place": "floor",
+    "price": 28,
+    "talk": { "line": "Still warm. Someone fluffy was just here, and will be back, and will pretend they never left." }
+  },
+  {
+    "id": "paw-mat",
+    "name": "Paw Mat",
+    "description": "A mat with one big pawprint. It says WELCOME in a language of sniffing.",
+    "sprite": "keepsake-paw-mat",
+    "place": "floor",
+    "price": 18
+  },
+  {
+    "id": "framed-sock",
+    "name": "Framed Sock",
+    "description": "One striped sock, behind glass. Its plaque says: THE ONE THAT GOT AWAY (AND CAME BACK).",
+    "sprite": "keepsake-framed-sock",
+    "place": "wall",
+    "price": 35,
+    "talk": { "line": "The sock looks proud. It has never been this clean, or this famous.", "sound": "hello" }
+  },
+  {
+    "id": "flag-line",
+    "name": "Washing-Line Flags",
+    "description": "A line of flags, pegged up like laundry on a very good day.",
+    "sprite": "keepsake-flag-line",
+    "place": "wall",
+    "price": 32,
+    "talk": { "line": "The flags flap. There is no wind. They are just excited.", "sound": "wave", "wobble": true }
+  },
+  {
+    "id": "tiny-bell",
+    "name": "Tiny Bell",
+    "description": "A very small bell for a very small shelf. It has big feelings.",
+    "sprite": "keepsake-tiny-bell",
+    "place": "shelf",
+    "price": 15,
+    "talk": { "line": "Ting! It is a tiny ting, and it is very pleased with it.", "sound": "bell", "wobble": true }
+  },
+  {
+    "id": "blob-jar",
+    "name": "Jar of Blob Gel",
+    "description": "A jar of green gel. It is not alive. It keeps watching you, though.",
+    "sprite": "keepsake-blob-jar",
+    "place": "shelf",
+    "price": 22,
+    "talk": { "line": "Blorp. The gel wobbles to say hello, all the way to the lid.", "sound": "bonk-splat", "wobble": true }
+  },
+  {
+    "id": "singing-flower",
+    "name": "Singing Flower",
+    "description": "A potted flower that hums whenever it thinks nobody is listening.",
+    "sprite": "keepsake-singing-flower",
+    "place": "shelf",
+    "price": 30,
+    "talk": { "line": "La la laaa~ The flower sways and sings the one song it knows, which is about sunshine.", "sound": "giggle", "wobble": true }
+  },
+  {
+    "id": "sleepy-teapot",
+    "name": "Sleepy Teapot",
+    "description": "A blue teapot that has been asleep since breakfast.",
+    "sprite": "keepsake-sleepy-teapot",
+    "place": "shelf",
+    "price": 24,
+    "talk": { "line": "Zzz... the teapot mumbles about biscuits and rolls over, politely." }
+  },
+  {
+    "id": "sock-puppet",
+    "name": "Sock Puppet",
+    "description": "A sock with opinions. Mostly about other socks.",
+    "sprite": "keepsake-sock-puppet",
+    "place": "shelf",
+    "price": 18,
+    "talk": { "line": "\"Hello! I have a question. Where is my other half? Has anyone seen him? He is a sock.\"", "sound": "hello" }
+  },
+  {
+    "id": "wonky-clock",
+    "name": "Wonky Clock",
+    "description": "It tells the time very confidently, and is wrong in a different way each day.",
+    "sprite": "keepsake-wonky-clock",
+    "place": "shelf",
+    "price": 26,
+    "talk": { "line": "Tick. Tock. Tick. Biscuit. The clock says it is about sock o'clock.", "sound": "dingdong" }
+  },
+  {
+    "id": "pet-pebble",
+    "name": "Pet Pebble",
+    "description": "A pebble with a ribbon. It is very low maintenance. It is very, very still.",
+    "sprite": "keepsake-pet-pebble",
+    "place": "shelf",
+    "price": 12,
+    "talk": { "line": "You pet the pebble. The pebble does nothing, wonderfully.", "sound": "heart" }
+  },
+  {
+    "id": "glow-jar",
+    "name": "Firefly Jar",
+    "description": "A jar of little lights that politely refuse to go out.",
+    "sprite": "keepsake-glow-jar",
+    "place": "shelf",
+    "price": 28,
+    "talk": { "line": "The lights bob about like they are whispering a plan.", "sound": "fizz", "wobble": true }
+  },
+  {
+    "id": "turnip-portrait",
+    "name": "Turnip Portrait",
+    "description": "A small portrait of a turnip, looking very serious for a turnip.",
+    "sprite": "keepsake-turnip-portrait",
+    "place": "shelf",
+    "price": 22,
+    "talk": { "line": "The turnip in the portrait has an important job. It will not say what." }
+  },
+  {
+    "id": "great-bell",
+    "name": "Little Great Bell",
+    "description": "A shelf-sized copy of the Great Bell, given as thanks for ringing the real one.",
+    "sprite": "keepsake-great-bell",
+    "place": "shelf",
+    "gift": { "questDone": "q-bell" },
+    "talk": { "line": "Bong! A small, brave bong. Somewhere the big bell is very proud of it.", "sound": "bell", "wobble": true }
+  }
+]

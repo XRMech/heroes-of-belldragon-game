@@ -5,7 +5,8 @@
     "icon": "art/icons/gel.png",
     "description": "From a cleaned Mossblob. Smells of feet, then of mint. Wait for the mint.",
     "sell": 2,
-    "buy": 10
+    "buy": 10,
+    "essence": "gooey"
   },
   {
     "id": "silk",
@@ -13,7 +14,8 @@
     "icon": "art/icons/silk.png",
     "description": "Spun by a cleaned Grubling or Burrower. Softer than any sock in Belldragon.",
     "sell": 2,
-    "buy": 10
+    "buy": 10,
+    "essence": "fluffy"
   },
   {
     "id": "stinger",
@@ -21,7 +23,8 @@
     "icon": "art/icons/stinger.png",
     "description": "A cleaned Buzzer left it behind. It is sorry about all the buzzing.",
     "sell": 3,
-    "buy": 15
+    "buy": 15,
+    "essence": "zingy"
   },
   {
     "id": "wing",
@@ -29,7 +32,8 @@
     "icon": "art/icons/wing.png",
     "description": "Dropped by a cleaned Duskwing. Yes, a bat with feathers. Do not ask.",
     "sell": 3,
-    "buy": 15
+    "buy": 15,
+    "essence": "fluffy"
   },
   {
     "id": "fang",
@@ -37,7 +41,8 @@
     "icon": "art/icons/fang.png",
     "description": "A spare tooth from a cleaned Knotscale or Duskwing. Brushed, for once.",
     "sell": 3,
-    "buy": 15
+    "buy": 15,
+    "essence": "crunchy"
   },
   {
     "id": "petal",
@@ -45,7 +50,8 @@
     "icon": "art/icons/petal.png",
     "description": "From a cleaned Snapbloom or the Gourd King. It still snaps a bit. Mind your fingers.",
     "sell": 3,
-    "buy": 15
+    "buy": 15,
+    "essence": "leafy"
   },
   {
     "id": "wisp",
@@ -53,7 +59,8 @@
     "icon": "art/icons/wisp.png",
     "description": "Left by a cleaned Peeper. Very sparkly. Makes you blink a lot.",
     "sell": 3,
-    "buy": 15
+    "buy": 15,
+    "essence": "sparkly"
   },
   {
     "id": "wood",
@@ -61,7 +68,8 @@
     "icon": "art/icons/wood.png",
     "description": "Found in Sunny Meadow and Whisperwood. Good and knobbly.",
     "sell": 1,
-    "buy": 5
+    "buy": 5,
+    "essence": "leafy"
   },
   {
     "id": "herb",
@@ -69,7 +77,8 @@
     "icon": "art/icons/herb.png",
     "description": "Found in Sunny Meadow and Tangle Fields. Wren puts it in everything.",
     "sell": 1,
-    "buy": 5
+    "buy": 5,
+    "essence": "leafy"
   },
   {
     "id": "ore",
@@ -77,7 +86,8 @@
     "icon": "art/icons/ore.png",
     "description": "Gray rocks in Sunny Meadow, Whisperwood, Tangle Fields and Glowcave. Orla taps every lump.",
     "sell": 2,
-    "buy": 10
+    "buy": 10,
+    "essence": "crunchy"
   },
   {
     "id": "crystal",
@@ -85,7 +95,8 @@
     "icon": "art/icons/crystal.png",
     "description": "Found in Tangle Fields, Glowcave and the Old Bell Tower. Glows in the dark. Good for reading in bed.",
     "sell": 4,
-    "buy": 20
+    "buy": 20,
+    "essence": "sparkly"
   },
   {
     "id": "kingseed",

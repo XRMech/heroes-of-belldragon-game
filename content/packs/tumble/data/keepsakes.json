@@ -1,0 +1,11 @@
+[
+  {
+    "id": "tumble-trophy",
+    "name": "Tumble Trophy",
+    "description": "A gold trophy with a tiny block tower: you climbed to the tenth floor!",
+    "sprite": "tumble-keepsake-trophy",
+    "place": "shelf",
+    "gift": { "towerBest": { "towerId": "tumble-tower", "floor": 10 } },
+    "talk": { "line": "Tenth floor! The tiny blocks on the trophy wobble, then stand tall.", "sound": "unlock", "wobble": true }
+  }
+]

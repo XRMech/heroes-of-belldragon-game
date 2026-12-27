@@ -535,6 +535,126 @@
       }
     }
   },
+  "fizz-bubble": {
+    "sheet": "art/cauldron/bubble.png",
+    "frameW": 11,
+    "frameH": 11,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fizz-butterfly": {
+    "sheet": "art/cauldron/butterfly.png",
+    "frameW": 14,
+    "frameH": 11,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fizz-cloud": {
+    "sheet": "art/cauldron/cloud.png",
+    "frameW": 26,
+    "frameH": 16,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fizz-drop": {
+    "sheet": "art/cauldron/drop.png",
+    "frameW": 8,
+    "frameH": 8,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fizz-flower": {
+    "sheet": "art/cauldron/flower.png",
+    "frameW": 12,
+    "frameH": 12,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fizz-glow": {
+    "sheet": "art/cauldron/glow.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fizz-hat": {
+    "sheet": "art/cauldron/hat.png",
+    "frameW": 34,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fizz-moustache": {
+    "sheet": "art/cauldron/moustache.png",
+    "frameW": 24,
+    "frameH": 8,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fizz-rainbow": {
+    "sheet": "art/cauldron/rainbow.png",
+    "frameW": 8,
+    "frameH": 12,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fizz-sparkle": {
+    "sheet": "art/cauldron/sparkle.png",
+    "frameW": 9,
+    "frameH": 9,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "furnishing-basket": {
     "sheet": "art/furnishings/basket.png",
     "frameW": 64,
@@ -563,6 +683,18 @@
     "sheet": "art/furnishings/pals-bench.png",
     "frameW": 64,
     "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "furnishing-cauldron": {
+    "sheet": "art/furnishings/cauldron.png",
+    "frameW": 48,
+    "frameH": 48,
     "anims": {
       "idle": {
         "row": 0,
@@ -1135,6 +1267,234 @@
       },
       "spent": {
         "row": 1,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-blob-jar": {
+    "sheet": "art/keepsakes/blob-jar.png",
+    "frameW": 26,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-flag-line": {
+    "sheet": "art/keepsakes/flag-line.png",
+    "frameW": 80,
+    "frameH": 22,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-framed-sock": {
+    "sheet": "art/keepsakes/framed-sock.png",
+    "frameW": 24,
+    "frameH": 30,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-glow-jar": {
+    "sheet": "art/keepsakes/glow-jar.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-great-bell": {
+    "sheet": "art/keepsakes/great-bell.png",
+    "frameW": 30,
+    "frameH": 30,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-patch-rug": {
+    "sheet": "art/keepsakes/patch-rug.png",
+    "frameW": 64,
+    "frameH": 36,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-paw-mat": {
+    "sheet": "art/keepsakes/paw-mat.png",
+    "frameW": 48,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-pet-bed": {
+    "sheet": "art/keepsakes/pet-bed.png",
+    "frameW": 40,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-pet-pebble": {
+    "sheet": "art/keepsakes/pet-pebble.png",
+    "frameW": 18,
+    "frameH": 14,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-round-rug": {
+    "sheet": "art/keepsakes/round-rug.png",
+    "frameW": 88,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-singing-flower": {
+    "sheet": "art/keepsakes/singing-flower.png",
+    "frameW": 26,
+    "frameH": 30,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-sleepy-teapot": {
+    "sheet": "art/keepsakes/sleepy-teapot.png",
+    "frameW": 28,
+    "frameH": 22,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-sock-puppet": {
+    "sheet": "art/keepsakes/sock-puppet.png",
+    "frameW": 22,
+    "frameH": 30,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-sock-runner": {
+    "sheet": "art/keepsakes/sock-runner.png",
+    "frameW": 64,
+    "frameH": 20,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-tiny-bell": {
+    "sheet": "art/keepsakes/tiny-bell.png",
+    "frameW": 20,
+    "frameH": 20,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-trunk": {
+    "sheet": "art/keepsakes/trunk.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-turnip-cushion": {
+    "sheet": "art/keepsakes/turnip-cushion.png",
+    "frameW": 24,
+    "frameH": 20,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-turnip-portrait": {
+    "sheet": "art/keepsakes/turnip-portrait.png",
+    "frameW": 24,
+    "frameH": 30,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-wonky-clock": {
+    "sheet": "art/keepsakes/wonky-clock.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
         "frames": 1,
         "fps": 1
       }
@@ -2037,6 +2397,18 @@
     "sheet": "art/stickers/peeper-guard-c.png",
     "frameW": 32,
     "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "potion-bottle": {
+    "sheet": "art/cauldron/bottle.png",
+    "frameW": 16,
+    "frameH": 16,
     "anims": {
       "idle": {
         "row": 0,

@@ -2,10 +2,10 @@
   "pack": {
     "id": "brook",
     "name": "The Singing Brook",
-    "version": 7,
+    "version": 9,
     "description": "",
     "requires": {
-      "base": 4
+      "base": 15
     },
     "enabled": true,
     "overrides": {},
@@ -85,6 +85,9 @@
   ],
   "treasures": [
     "data/treasures.json"
+  ],
+  "keepsakes": [
+    "data/keepsakes.json"
   ],
   "credits": [
     "data/credits.json"

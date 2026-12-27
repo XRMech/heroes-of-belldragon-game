@@ -108,5 +108,47 @@
     "name": "Pearl Shimmer",
     "description": "The shimmer of a pearl, for clothes and trims.",
     "colours": ["pearl"]
+  },
+  {
+    "id": "t-bubbly-cape",
+    "name": "Bubbly Cape",
+    "description": "A cape that looks like it was dipped in the cauldron. Still a bit fizzy.",
+    "parts": ["cape-bubbly"],
+    "cauldron": "size"
+  },
+  {
+    "id": "t-bubbly-skirt",
+    "name": "Bubbly Skirt",
+    "description": "A twirly skirt with bubbles that float up as you spin.",
+    "parts": ["bottom-bubbly-skirt"],
+    "cauldron": "trail"
+  },
+  {
+    "id": "t-bubbly-tights",
+    "name": "Bubbly Tights",
+    "description": "Tights covered in little potion bubbles. They do not squeak. Much.",
+    "parts": ["legs-bubbly-tights"],
+    "cauldron": "sound"
+  },
+  {
+    "id": "t-bubbly-scarf",
+    "name": "Bubbly Scarf",
+    "description": "A cozy scarf dotted with bubbles, for stirring on cold days.",
+    "parts": ["neck-bubbly-scarf"],
+    "cauldron": "look"
+  },
+  {
+    "id": "t-potion-apron",
+    "name": "Potion Apron",
+    "description": "Every good brewer needs an apron. This one has seen some splashes.",
+    "parts": ["extra-potion-apron"],
+    "cauldron": "move"
+  },
+  {
+    "id": "t-bubbly-hat",
+    "name": "Bubbly Witch Hat",
+    "description": "A tall pointed hat for a hero who has brewed every potion there is.",
+    "parts": ["hat-bubbly"],
+    "cauldron": "all"
   }
 ]

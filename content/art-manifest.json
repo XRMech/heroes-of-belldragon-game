@@ -1,5 +1,49 @@
 [
   {
+    "path": "art/cauldron/bottle.png",
+    "source": "family-cauldron"
+  },
+  {
+    "path": "art/cauldron/bubble.png",
+    "source": "family-cauldron"
+  },
+  {
+    "path": "art/cauldron/butterfly.png",
+    "source": "family-cauldron"
+  },
+  {
+    "path": "art/cauldron/cloud.png",
+    "source": "family-cauldron"
+  },
+  {
+    "path": "art/cauldron/drop.png",
+    "source": "family-cauldron"
+  },
+  {
+    "path": "art/cauldron/flower.png",
+    "source": "family-cauldron"
+  },
+  {
+    "path": "art/cauldron/glow.png",
+    "source": "family-cauldron"
+  },
+  {
+    "path": "art/cauldron/hat.png",
+    "source": "family-cauldron"
+  },
+  {
+    "path": "art/cauldron/moustache.png",
+    "source": "family-cauldron"
+  },
+  {
+    "path": "art/cauldron/rainbow.png",
+    "source": "family-cauldron"
+  },
+  {
+    "path": "art/cauldron/sparkle.png",
+    "source": "family-cauldron"
+  },
+  {
     "path": "art/companions/bat.png",
     "source": "family-tools"
   },
@@ -66,6 +110,10 @@
   {
     "path": "art/furnishings/bed.png",
     "source": "world-tiles"
+  },
+  {
+    "path": "art/furnishings/cauldron.png",
+    "source": "family-cauldron"
   },
   {
     "path": "art/furnishings/mirror.png",
@@ -508,6 +556,82 @@
     "source": "icons-496"
   },
   {
+    "path": "art/keepsakes/blob-jar.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/flag-line.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/framed-sock.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/glow-jar.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/great-bell.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/patch-rug.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/paw-mat.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/pet-bed.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/pet-pebble.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/round-rug.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/singing-flower.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/sleepy-teapot.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/sock-puppet.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/sock-runner.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/tiny-bell.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/trunk.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/turnip-cushion.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/turnip-portrait.png",
+    "source": "family-tools"
+  },
+  {
+    "path": "art/keepsakes/wonky-clock.png",
+    "source": "family-tools"
+  },
+  {
     "path": "art/kinds/cat-tail-rings-back.png",
     "source": "ulpc"
   },
@@ -566,6 +690,14 @@
   {
     "path": "art/lpc/body-plain-male.png",
     "source": "family-tools"
+  },
+  {
+    "path": "art/lpc/bottom-bubbly-skirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/bottom-bubbly-skirt-male.png",
+    "source": "ulpc"
   },
   {
     "path": "art/lpc/bottom-lace-skirt-female.png",
@@ -657,6 +789,14 @@
   },
   {
     "path": "art/lpc/bottom-two-tone-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/cape-bubbly-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/cape-bubbly.png",
     "source": "ulpc"
   },
   {
@@ -804,6 +944,14 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/extra-potion-apron-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/extra-potion-apron-male.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/extra-taco-apron-female.png",
     "source": "ulpc"
   },
@@ -864,6 +1012,10 @@
     "source": "ulpc"
   },
   {
+    "path": "art/lpc/hat-bubbly.png",
+    "source": "ulpc"
+  },
+  {
     "path": "art/lpc/hat-dragon-hood.png",
     "source": "ulpc"
   },
@@ -913,6 +1065,14 @@
   },
   {
     "path": "art/lpc/legs-ankle-socks-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/legs-bubbly-tights-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/legs-bubbly-tights-male.png",
     "source": "ulpc"
   },
   {
@@ -969,6 +1129,10 @@
   },
   {
     "path": "art/lpc/neck-bowtie.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/neck-bubbly-scarf.png",
     "source": "ulpc"
   },
   {
@@ -1486,6 +1650,54 @@
   {
     "path": "art/tiles/world.png",
     "source": "world-tiles"
+  },
+  {
+    "path": "art/wardrobe/bubbles-apron-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-apron-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-cape-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-cape-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-hat-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-hat-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-scarf-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-scarf-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-skirt-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-skirt-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-tights-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/bubbles-tights-male.png",
+    "source": "ulpc"
   },
   {
     "path": "art/wardrobe/dots-apron-female.png",
@@ -2236,6 +2448,10 @@
     "source": "kenney-rpg-audio"
   },
   {
+    "path": "audio/sfx/brew.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
     "path": "audio/sfx/chest.ogg",
     "source": "kenney-rpg-audio"
   },
@@ -2262,6 +2478,14 @@
   {
     "path": "audio/sfx/down.ogg",
     "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/fizz.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
+    "path": "audio/sfx/giggle.ogg",
+    "source": "bart-squeak-toy"
   },
   {
     "path": "audio/sfx/grow.ogg",
@@ -2302,6 +2526,10 @@
   {
     "path": "audio/sfx/nap.ogg",
     "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/newpotion.ogg",
+    "source": "kenney-interface"
   },
   {
     "path": "audio/sfx/nothing.ogg",
@@ -2354,6 +2582,10 @@
   {
     "path": "audio/sfx/skill.ogg",
     "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/sneeze.ogg",
+    "source": "bart-squeak-toy"
   },
   {
     "path": "audio/sfx/spotless.ogg",

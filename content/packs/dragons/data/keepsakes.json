@@ -1,0 +1,20 @@
+[
+  {
+    "id": "dragons-egg-light",
+    "name": "Dragon-Egg Nightlight",
+    "description": "A speckled egg that glows softly all night. It is not going to hatch. Probably.",
+    "sprite": "dragons-keepsake-egg-light",
+    "place": "shelf",
+    "price": 45,
+    "talk": { "line": "The egg glows a little brighter, then pretends it did not.", "sound": "heart", "wobble": true }
+  },
+  {
+    "id": "dragons-taco-poster",
+    "name": "Taco Night Poster",
+    "description": "A poster for the best night ever. The glue is still a bit tacky.",
+    "sprite": "dragons-keepsake-taco-poster",
+    "place": "wall",
+    "gift": { "questDone": "dragons-q-feast" },
+    "talk": { "line": "The poster says TACO NIGHT. Your tummy says, again, please.", "sound": "bonk-pop" }
+  }
+]

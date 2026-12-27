@@ -2052,5 +2052,154 @@
         "trim": true
       }
     ]
+  },
+  {
+    "id": "hat-bubbly",
+    "slot": "hat",
+    "name": "Bubbly Witch Hat",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/hat-bubbly.png",
+    "ramp": "wardrobe",
+    "z": 90,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/bubbles-hat-{body}.png",
+        "z": 91,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "cape-bubbly",
+    "slot": "cape",
+    "name": "Bubbly Cape",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/cape-bubbly.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      {
+        "sheet": "art/lpc/cape-bubbly-l1.png",
+        "z": 5,
+        "ramp": "wardrobe"
+      },
+      {
+        "sheet": "art/wardrobe/bubbles-cape-{body}.png",
+        "z": 48,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "bottom-bubbly-skirt",
+    "slot": "bottom",
+    "name": "Bubbly Skirt",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/bottom-bubbly-skirt-{body}.png",
+    "ramp": "wardrobe",
+    "z": 15,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/bubbles-skirt-{body}.png",
+        "z": 16,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "legs-bubbly-tights",
+    "slot": "legs",
+    "name": "Bubbly Tights",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/legs-bubbly-tights-{body}.png",
+    "ramp": "wardrobe",
+    "z": 11,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/bubbles-tights-{body}.png",
+        "z": 11,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "neck-bubbly-scarf",
+    "slot": "neck",
+    "name": "Bubbly Scarf",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/neck-bubbly-scarf.png",
+    "ramp": "wardrobe",
+    "z": 50,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/bubbles-scarf-{body}.png",
+        "z": 51,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
+  },
+  {
+    "id": "extra-potion-apron",
+    "slot": "extra",
+    "name": "Potion Apron",
+    "bodies": [
+      "female",
+      "male"
+    ],
+    "kinds": [
+      "human",
+      "hybrid"
+    ],
+    "sheet": "art/lpc/extra-potion-apron-{body}.png",
+    "ramp": "wardrobe",
+    "z": 26,
+    "layers": [
+      {
+        "sheet": "art/wardrobe/bubbles-apron-{body}.png",
+        "z": 27,
+        "ramp": "trim",
+        "trim": true
+      }
+    ]
   }
 ]

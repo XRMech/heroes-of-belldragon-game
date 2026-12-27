@@ -138,6 +138,18 @@
       }
     }
   },
+  "tumble-keepsake-trophy": {
+    "sheet": "art/keepsakes/tumble-trophy.png",
+    "frameW": 26,
+    "frameH": 30,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "tumble-lint-lump": {
     "sheet": "art/monsters/tumble-lint-lump.png",
     "frameW": 128,

@@ -53,5 +53,10 @@
   "hurt": "audio/sfx/hurt.ogg",
   "dodge": "audio/sfx/dodge.ogg",
   "pal": "audio/sfx/pal.ogg",
-  "bell": "audio/sfx/bell.ogg"
+  "bell": "audio/sfx/bell.ogg",
+  "brew": "audio/sfx/brew.ogg",
+  "newpotion": "audio/sfx/newpotion.ogg",
+  "fizz": "audio/sfx/fizz.ogg",
+  "sneeze": "audio/sfx/sneeze.ogg",
+  "giggle": "audio/sfx/giggle.ogg"
 }

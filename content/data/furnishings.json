@@ -65,6 +65,13 @@
     "line": "The lump in the quilt snores politely. You nap around it. All rested!"
   },
   {
+    "id": "loft-trunk",
+    "kind": "keepsakes",
+    "name": "Keepsake Trunk",
+    "sprite": "keepsake-trunk",
+    "line": "The trunk is full of little things. They rattle when you are not looking."
+  },
+  {
     "id": "loft-stickers",
     "kind": "stickers",
     "name": "Sticker Book",
@@ -77,5 +84,12 @@
     "name": "Pals' Bench",
     "sprite": "furnishing-bench",
     "line": "Somebody here would love to come along."
+  },
+  {
+    "id": "village-cauldron",
+    "kind": "cauldron",
+    "name": "Old Bubbly",
+    "sprite": "furnishing-cauldron",
+    "line": "I was the village wash tub once. Same bubbles, more fizz! Drop something in, dearie."
   }
 ]

@@ -611,6 +611,30 @@
       }
     }
   },
+  "dragons-keepsake-egg-light": {
+    "sheet": "art/keepsakes/dragons-egg-light.png",
+    "frameW": 26,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-keepsake-taco-poster": {
+    "sheet": "art/keepsakes/dragons-taco-poster.png",
+    "frameW": 24,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "dragons-lettuce-bowl": {
     "sheet": "art/things/dragons-lettuce-bowl.png",
     "frameW": 64,

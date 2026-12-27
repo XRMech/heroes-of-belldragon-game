@@ -1,0 +1,11 @@
+[
+  {
+    "id": "brook-singing-shell",
+    "name": "Singing Shell",
+    "description": "A pink shell from the brook. Hold it up and it hums the brook's song.",
+    "sprite": "brook-keepsake-singing-shell",
+    "place": "shelf",
+    "price": 26,
+    "talk": { "line": "You hold it to your ear. Splish, splash, la la la. The brook still remembers you.", "sound": "wave" }
+  }
+]
