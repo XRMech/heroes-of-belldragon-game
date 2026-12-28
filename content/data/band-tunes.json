@@ -1,0 +1,195 @@
+[
+  {
+    "id": "morning-bells",
+    "name": "Morning Bells",
+    "line": "The tune the village wakes up to. Gentle, bright and easy to follow.",
+    "bpm": 96,
+    "root": 60,
+    "melody": "1 - 3 - 5 - 3 - | 4 - 6 - 5 - - - | 3 - 5 - ^1 - 5 - | 4 - 3 - 2 - - - | 1 - 3 - 5 - 3 - | 4 - 6 - ^1 - 6 - | 5 - 4 - 3 - 2 - | 1 - - - . . . .",
+    "chords": "1 4 1 5 1 4 5 1",
+    "unlock": {
+      "from": "start"
+    }
+  },
+  {
+    "id": "rumbletum-march",
+    "name": "Rumbletum March",
+    "line": "Old Rumbletum's favorite. Stamp your feet! Left, right, left, right.",
+    "bpm": 108,
+    "root": 55,
+    "melody": "1 - 3 - 1 - 5 - | 6 - 5 - 3 - - - | 4 - 2 - 4 - 6 - | 5 - - - 2 - - - | 1 - 3 - 1 - 5 - | ^1 - 6 - 5 - 3 - | 4 - 3 - 2 - 2 - | 1 - - - 1 - . .",
+    "chords": "1 4 4 5 1 4 5 1",
+    "unlock": {
+      "from": "start"
+    }
+  },
+  {
+    "id": "puddle-hop",
+    "name": "Puddle Hop",
+    "line": "A bouncy tune for jumping in puddles. Splish, splash, splosh!",
+    "bpm": 112,
+    "root": 62,
+    "melody": "1 2 3 - 5 - 3 - | 2 3 4 - 6 - 4 - | 3 4 5 - ^1 - 5 - | 4 - 2 - 5 - - - | 1 2 3 - 5 - 3 - | 6 5 4 - 2 - 4 - | 3 - 2 - 5 - _7 - | 1 - - - . . . .",
+    "chords": "1 5 1 5 1 4 5 1",
+    "unlock": {
+      "from": "quest",
+      "questId": "q-herbs"
+    }
+  },
+  {
+    "id": "dandelion-drift",
+    "name": "Dandelion Drift",
+    "line": "Slow and floaty, like seeds on the wind over the meadow.",
+    "bpm": 90,
+    "root": 60,
+    "melody": "5 - - - 4 - 3 - | 4 - - - 6 - - - | 5 - - - 3 - 1 - | 2 - - - - - - - | 5 - - - 4 - 3 - | 4 - 5 - 6 - ^1 - | 6 - 5 - 4 - 2 - | 1 - - - - - - -",
+    "chords": "1 4 1 5 1 4 4 1",
+    "unlock": {
+      "from": "quest",
+      "questId": "q-woods"
+    }
+  },
+  {
+    "id": "stars-over-the-inn",
+    "name": "Stars Over the Inn",
+    "line": "A sleepy evening tune. Gus hums it while he wipes the tables.",
+    "bpm": 84,
+    "root": 64,
+    "melody": "3 - 5 - 6 - 5 - | 3 - - - 1 - - - | 4 - 4 - 5 - 4 - | 2 - - - _5 - - - | 1 - 2 - 3 - 4 - | 5 - ^1 - 6 - 5 - | 4 - 2 - 3 - 2 - | 1 - - - - - - -",
+    "chords": "1 1 5 5 1 4 5 1",
+    "unlock": {
+      "from": "stars",
+      "count": 6
+    }
+  },
+  {
+    "id": "two-by-two",
+    "name": "Two by Two",
+    "line": "A tune for friends: one goes up while the other goes down.",
+    "bpm": 104,
+    "root": 57,
+    "melody": "1 - 3 - 1 - 3 - | 2 - 4 - 2 - 4 - | 3 - 5 - 3 - 5 - | 4 - 6 - 5 - - - | 5 - 3 - 5 - 3 - | 4 - 2 - 4 - 2 - | 3 - 2 - 1 - 2 - | 1 - - - . . . .",
+    "chords": "1 5 1 4 1 5 5 1",
+    "unlock": {
+      "from": "together",
+      "count": 1
+    }
+  },
+  {
+    "id": "pebble-song",
+    "name": "Pebble Song",
+    "line": "Plink, plonk, plink. A tune that skips like a stone over the brook.",
+    "bpm": 96,
+    "root": 62,
+    "melody": "1 - 3 - 2 - 4 - | 3 - 5 - 4 - - - | 5 - 4 - 3 - 2 - | 3 - 1 - 2 - - - | 1 - 3 - 2 - 4 - | 3 - 5 - ^1 - - - | 6 - 5 - 4 - 2 - | 1 - - - - - - -",
+    "chords": "1 1 5 5 1 4 5 1",
+    "unlock": {
+      "from": "stars",
+      "count": 12
+    }
+  },
+  {
+    "id": "lantern-glow",
+    "name": "Lantern Glow",
+    "line": "Lantern Night's tune: soft and warm, for walking with a light.",
+    "bpm": 80,
+    "root": 60,
+    "melody": "5 - 3 - 5 - 6 - | 5 - - - 3 - - - | 2 - 3 - 4 - 3 - | 2 - - - 1 - - - | 5 - 3 - 5 - 6 - | ^1 - - - 6 - - - | 5 - 4 - 3 - 2 - | 1 - - - - - - -",
+    "chords": "1 1 5 1 1 4 5 1",
+    "unlock": {
+      "from": "festival",
+      "festivalId": "lantern"
+    }
+  },
+  {
+    "id": "sudsy-splash",
+    "name": "Sudsy Splash",
+    "line": "The Great Fresh Wash's tune. Quick and bubbly, like a tub full of suds.",
+    "bpm": 112,
+    "root": 62,
+    "melody": "1 3 5 3 1 3 5 - | 6 5 4 3 2 - - - | 2 4 6 4 2 4 6 - | 5 4 3 2 1 - - - | 1 3 5 3 1 3 5 - | ^1 6 5 6 ^1 - - - | 5 3 4 2 3 1 2 - | 1 - - - . . . .",
+    "chords": "1 4 2 5 1 4 5 1",
+    "unlock": {
+      "from": "festival",
+      "festivalId": "wash"
+    }
+  },
+  {
+    "id": "ding-a-ling",
+    "name": "Ding-a-Ling",
+    "line": "For Bell's Birthday. Every bell in the village joins in.",
+    "bpm": 100,
+    "root": 60,
+    "melody": "3 - 5 - 3 - 1 - | 2 - 4 - 3 - - - | 5 - ^1 - 6 - 5 - | 4 - 2 - 3 - - - | 3 - 5 - 3 - 1 - | 2 - 4 - 6 - 5 - | 4 - 3 - 2 - _7 - | 1 - - - - - - -",
+    "chords": "1 5 4 1 1 5 5 1",
+    "unlock": {
+      "from": "festival",
+      "festivalId": "bell"
+    }
+  },
+  {
+    "id": "kite-tails",
+    "name": "Kite Tails",
+    "line": "The kite festival's tune. It swoops up high and loops back down.",
+    "bpm": 116,
+    "root": 64,
+    "melody": "1 - 5 - 4 - 5 - | 6 - 5 - 4 - 3 - | 2 - 5 - 4 - 3 - | 2 - - - 5 - - - | 1 - 5 - 4 - 5 - | ^1 - 7 - 6 - 5 - | 4 - 3 - 2 - 5 - | 1 - - - - - - -",
+    "chords": "1 4 5 5 1 4 5 1",
+    "unlock": {
+      "from": "festival",
+      "festivalId": "kite"
+    }
+  },
+  {
+    "id": "taco-shuffle",
+    "name": "Taco Shuffle",
+    "line": "The taco feast's tune. Shuffle left, shuffle right, crunch!",
+    "bpm": 112,
+    "root": 55,
+    "melody": "1 - - 3 5 - 3 - | 4 - - 6 5 - - - | 2 - - 4 6 - 4 - | 5 - - 3 2 - - - | 1 - - 3 5 - 3 - | 4 - - 6 ^1 - 6 - | 5 - 4 - 3 - 2 - | 1 - - - . . . .",
+    "chords": "1 4 2 5 1 4 5 1",
+    "unlock": {
+      "from": "festival",
+      "festivalId": "taco"
+    }
+  },
+  {
+    "id": "turnip-tug",
+    "name": "Turnip Tug",
+    "line": "For the turnip festival. Heave! Ho! The big turnip will not budge.",
+    "bpm": 92,
+    "root": 53,
+    "melody": "1 - - - 5 - - - | 4 - 3 - 2 - - - | 1 - - - 6 - - - | 5 - 4 - 3 - - - | 4 - 4 - 5 - 6 - | 5 - 3 - 1 - - - | 2 - 3 - 4 - 2 - | 1 - - - - - - -",
+    "chords": "1 5 4 1 4 1 5 1",
+    "unlock": {
+      "from": "festival",
+      "festivalId": "turnip"
+    }
+  },
+  {
+    "id": "wobbly-ghost",
+    "name": "Wobbly Ghost",
+    "line": "The ghost festival's tune. Spooky, but only a tiny bit. Wooo.",
+    "bpm": 88,
+    "root": 57,
+    "melody": "1 - 2 - 1 - _7 - | 1 - - - 5 - - - | 4 - 5 - 4 - 3 - | 2 - - - - - - - | 1 - 2 - 1 - _7 - | 1 - 3 - 5 - ^1 - | 7 - 5 - 4 - 2 - | 1 - - - - - - -",
+    "chords": "1 1 4 5 1 1 5 1",
+    "unlock": {
+      "from": "festival",
+      "festivalId": "ghost"
+    }
+  },
+  {
+    "id": "pudding-polka",
+    "name": "Pudding Polka",
+    "line": "The pudding festival's tune. Round and round the table you go.",
+    "bpm": 116,
+    "root": 60,
+    "melody": "5 - 3 - 5 - 3 - | 4 3 2 - 5 - - - | 4 - 2 - 4 - 2 - | 3 2 1 - 3 - - - | 5 - 3 - 5 - 3 - | 6 5 4 - ^1 - - - | 5 - 4 - 3 - 2 - | 1 - - - 1 - . .",
+    "chords": "1 5 5 1 1 4 5 1",
+    "unlock": {
+      "from": "festival",
+      "festivalId": "pudding"
+    }
+  }
+]

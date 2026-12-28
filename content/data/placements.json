@@ -45,5 +45,8 @@
   { "id": "say-evil-note", "areaId": "tower", "kind": "npc-spawn", "npcId": "evil-note", "pos": { "x": 3312, "y": 176 } },
   { "id": "say-laundry-chute", "areaId": "tower", "kind": "npc-spawn", "npcId": "laundry-chute", "pos": { "x": 2320, "y": 176 } },
   { "id": "pot-tower-1", "areaId": "tower", "kind": "gather-spawn", "gatherId": "clay-pot", "pos": { "x": 400, "y": 496 } },
-  { "id": "pot-tower-2", "areaId": "tower", "kind": "gather-spawn", "gatherId": "clay-pot", "pos": { "x": 1264, "y": 464 } }
+  { "id": "pot-tower-2", "areaId": "tower", "kind": "gather-spawn", "gatherId": "clay-pot", "pos": { "x": 1264, "y": 464 } },
+  { "id": "band-stand", "areaId": "village", "kind": "furnishing", "furnishingId": "bandstand", "pos": { "x": 1168, "y": 176 }, "tiles": { "w": 3, "h": 2 } },
+  { "id": "band-rumbletum", "areaId": "village", "kind": "npc-spawn", "npcId": "rumbletum", "pos": { "x": 1240, "y": 196 } },
+  { "id": "band-hollow-hum", "areaId": "meadow", "kind": "npc-spawn", "npcId": "hollow-hum", "pos": { "x": 240, "y": 80 } }
 ]

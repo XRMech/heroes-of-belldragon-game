@@ -246,5 +246,20 @@
     "place": "shelf",
     "gift": { "friend": "straysock" },
     "talk": { "line": "Hop, hop. Clean at last, and not in a bell.", "sound": "bonk-squeak", "wobble": true }
+  },
+  {
+    "id": "band-baton",
+    "name": "Band Baton",
+    "description": "From the very first tune played at the bandstand. Wave it and hum. Everyone does.",
+    "sprite": "keepsake-band-baton",
+    "place": "shelf",
+    "talk": { "line": "Tap, tap, tap. And a one, and a two... Old Rumbletum taught it that.", "sound": "band-tick", "wobble": true }
+  },
+  {
+    "id": "band-photo",
+    "name": "Band Photo",
+    "description": "Everyone who played the first tune together, all smiling. Somebody blinked.",
+    "sprite": "keepsake-band-photo",
+    "place": "wall"
   }
 ]

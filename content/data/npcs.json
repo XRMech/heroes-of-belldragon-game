@@ -322,7 +322,8 @@
       "East: adventure. West: more village. Down: my one foot.",
       "I point the way. I do not GO the way. That would be silly.",
       "Opinion: the meadow is too green. Second opinion: no, it is fine. Third opinion: lunch.",
-      "Everybody reads me and walks off. Not one thank you. ...Oh. You are welcome."
+      "Everybody reads me and walks off. Not one thank you. ...Oh. You are welcome.",
+      "North-east, past the workshop, in the corner: the BANDSTAND. Climb up and play a tune!"
     ],
     "lineSets": [
       {
@@ -330,7 +331,8 @@
         "lines": [
           "East: the tower. It is fine now. West: home. Down: still my one foot.",
           "Potions: Fizz's shop, the house south-east, under the SHOP sign. Walk in. You are welcome.",
-          "A hero read me and said thank you! I have waited my whole life for that. I may need a moment."
+          "A hero read me and said thank you! I have waited my whole life for that. I may need a moment.",
+          "North-east, past the workshop, in the corner: the BANDSTAND. Climb up and play a tune!"
         ]
       }
     ]
@@ -874,6 +876,37 @@
           "More brooms? Win ribbons on the courses. Or make one in the workshop, bit by bit."
         ]
       }
+    ]
+  },
+  {
+    "id": "rumbletum",
+    "name": "Old Rumbletum",
+    "sprite": "thing-rumbletum",
+    "lines": [
+      "BOOM! Oh, hello! I am Old Rumbletum, the village drum. Here, have these bells. Every hero needs a tune.",
+      "This is the bandstand, right here beside me. Stand at its front, pick a tune and play along!",
+      "Raise your instrument from Pause, then press your buttons to play. Five notes! Make up your own tune!",
+      "Friends at the bandstand can join your tune. A band is better with more of you. And louder. BOOM."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "q-roadbell" },
+        "lines": [
+          "You rang the road bell! Take my little cousin, the Tub Drum. Boom, boom, ba-boom!",
+          "Stars at the bandstand win new instruments. So does a tune played with a friend.",
+          "On a festival day the bandstand learns that festival's tune. Come and play it!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hollow-hum",
+    "name": "Hollow Hum",
+    "sprite": "thing-hollow-hum",
+    "lines": [
+      "Hmmmmm. Hmm? Oh! A visitor. I grew a reed pipe for you. Hmm. Take it. Play it by the brook.",
+      "The wind blows through me and I hum. Hmmmmmm. That is all I do. It is a very good job.",
+      "Hum along with me. Hmmm. No? Play your pipe, then. The meadow likes a tune."
     ]
   }
 ]

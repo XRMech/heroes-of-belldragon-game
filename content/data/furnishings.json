@@ -4,7 +4,7 @@
     "kind": "noticeboard",
     "name": "Noticeboard",
     "sprite": "furnishing-noticeboard",
-    "line": "Notes, drawings and one muddy pawprint. Also socks. So many socks. Who needs a hero today?"
+    "line": "Notes, drawings, one muddy pawprint. NEW: Old Rumbletum has bells for you! North-east corner."
   },
   {
     "id": "inn-bed",
@@ -126,5 +126,12 @@
     "name": "Picture Frame",
     "sprite": "furnishing-photo-frame",
     "line": "An empty frame. Click-Clack in the village can fill it!"
+  },
+  {
+    "id": "bandstand",
+    "kind": "bandstand",
+    "name": "Bandstand",
+    "sprite": "furnishing-bandstand",
+    "line": "The village bandstand. Pick a tune and play along, on your own or with friends."
   }
 ]

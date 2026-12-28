@@ -423,6 +423,90 @@
       }
     }
   },
+  "band-bells": {
+    "sheet": "art/band/bells.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "band-drum": {
+    "sheet": "art/band/drum.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "band-fiddle": {
+    "sheet": "art/band/fiddle.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "band-harp": {
+    "sheet": "art/band/harp.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "band-horn": {
+    "sheet": "art/band/horn.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "band-pipe": {
+    "sheet": "art/band/pipe.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "band-whistles": {
+    "sheet": "art/band/whistles.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "branch-pile": {
     "sheet": "art/gathers/branch-pile.png",
     "frameW": 32,
@@ -2891,6 +2975,18 @@
       }
     }
   },
+  "furnishing-bandstand": {
+    "sheet": "art/band/bandstand.png",
+    "frameW": 96,
+    "frameH": 112,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "furnishing-basket": {
     "sheet": "art/furnishings/basket.png",
     "frameW": 64,
@@ -3704,6 +3800,30 @@
     "sheet": "art/after-bell/keepsake-ab-whiff-sock.png",
     "frameW": 20,
     "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-band-baton": {
+    "sheet": "art/band/baton.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-band-photo": {
+    "sheet": "art/band/photo.png",
+    "frameW": 28,
+    "frameH": 24,
     "anims": {
       "idle": {
         "row": 0,
@@ -5982,6 +6102,33 @@
       }
     }
   },
+  "thing-hollow-hum": {
+    "sheet": "art/things/thing-hollow-hum.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "thing-nothing-jar": {
     "sheet": "art/furnishings/thing-nothing-jar.png",
     "frameW": 32,
@@ -6120,6 +6267,33 @@
   },
   "thing-quench-bucket": {
     "sheet": "art/furnishings/thing-quench-bucket.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "thing-rumbletum": {
+    "sheet": "art/things/thing-rumbletum.png",
     "frameW": 32,
     "frameH": 32,
     "anims": {

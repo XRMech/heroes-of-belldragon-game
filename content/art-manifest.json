@@ -52,6 +52,46 @@
     "source": "family-tools"
   },
   {
+    "path": "art/band/bandstand.png",
+    "source": "family-band-art"
+  },
+  {
+    "path": "art/band/baton.png",
+    "source": "family-band-art"
+  },
+  {
+    "path": "art/band/bells.png",
+    "source": "family-band-art"
+  },
+  {
+    "path": "art/band/drum.png",
+    "source": "family-band-art"
+  },
+  {
+    "path": "art/band/fiddle.png",
+    "source": "family-band-art"
+  },
+  {
+    "path": "art/band/harp.png",
+    "source": "family-band-art"
+  },
+  {
+    "path": "art/band/horn.png",
+    "source": "family-band-art"
+  },
+  {
+    "path": "art/band/photo.png",
+    "source": "family-band-art"
+  },
+  {
+    "path": "art/band/pipe.png",
+    "source": "family-band-art"
+  },
+  {
+    "path": "art/band/whistles.png",
+    "source": "family-band-art"
+  },
+  {
     "path": "art/booth/backdrops/bell-sunset.png",
     "source": "family-tools"
   },
@@ -2692,12 +2732,20 @@
     "source": "family-tools"
   },
   {
+    "path": "art/things/thing-hollow-hum.png",
+    "source": "family-band-art"
+  },
+  {
     "path": "art/things/thing-old-bristle.png",
     "source": "family-brooms"
   },
   {
     "path": "art/things/thing-puddle.png",
     "source": "family-tools"
+  },
+  {
+    "path": "art/things/thing-rumbletum.png",
+    "source": "family-band-art"
   },
   {
     "path": "art/things/thing-scarecrow.png",
@@ -3530,6 +3578,42 @@
   {
     "path": "art/weapons/sword-steel.front.png",
     "source": "ulpc"
+  },
+  {
+    "path": "audio/band/band-bass.ogg",
+    "source": "family-band"
+  },
+  {
+    "path": "audio/band/band-bells.ogg",
+    "source": "family-band"
+  },
+  {
+    "path": "audio/band/band-drum.ogg",
+    "source": "family-band"
+  },
+  {
+    "path": "audio/band/band-fiddle.ogg",
+    "source": "family-band"
+  },
+  {
+    "path": "audio/band/band-harp.ogg",
+    "source": "family-band"
+  },
+  {
+    "path": "audio/band/band-horn.ogg",
+    "source": "family-band"
+  },
+  {
+    "path": "audio/band/band-pipe.ogg",
+    "source": "family-band"
+  },
+  {
+    "path": "audio/band/band-tick.ogg",
+    "source": "family-band"
+  },
+  {
+    "path": "audio/band/band-whistle.ogg",
+    "source": "family-band"
   },
   {
     "path": "audio/music/boss.ogg",

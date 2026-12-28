@@ -58,5 +58,14 @@
   "newpotion": "audio/sfx/newpotion.ogg",
   "fizz": "audio/sfx/fizz.ogg",
   "sneeze": "audio/sfx/sneeze.ogg",
-  "giggle": "audio/sfx/giggle.ogg"
+  "giggle": "audio/sfx/giggle.ogg",
+  "band-bells": "audio/band/band-bells.ogg",
+  "band-drum": "audio/band/band-drum.ogg",
+  "band-pipe": "audio/band/band-pipe.ogg",
+  "band-fiddle": "audio/band/band-fiddle.ogg",
+  "band-horn": "audio/band/band-horn.ogg",
+  "band-whistle": "audio/band/band-whistle.ogg",
+  "band-harp": "audio/band/band-harp.ogg",
+  "band-bass": "audio/band/band-bass.ogg",
+  "band-tick": "audio/band/band-tick.ogg"
 }

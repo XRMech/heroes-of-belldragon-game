@@ -1,0 +1,9 @@
+[
+  { "id": "bells", "name": "Hand Bells", "description": "A gift from Old Rumbletum. Shake them gently and they sing a little silver song.", "sprite": "band-bells", "sound": "band-bells", "pitched": true, "octave": 1, "how": { "from": "gift", "npcId": "rumbletum" } },
+  { "id": "drum", "name": "Tub Drum", "description": "Old Rumbletum's little cousin. Boom, boom, ba-boom! It keeps the whole band in time.", "sprite": "band-drum", "sound": "band-drum", "pitched": false, "octave": 0, "how": { "from": "quest", "npcId": "rumbletum", "questId": "q-roadbell" } },
+  { "id": "pipe", "name": "Reed Pipe", "description": "Hollow Hum grew it from a reed by the meadow. It sounds a bit like a happy duck.", "sprite": "band-pipe", "sound": "band-pipe", "pitched": true, "octave": 0, "how": { "from": "gift", "npcId": "hollow-hum" } },
+  { "id": "fiddle", "name": "Wobble Fiddle", "description": "For a band player with six stars. It wobbles when you play it, and so do you.", "sprite": "band-fiddle", "sound": "band-fiddle", "pitched": true, "octave": 0, "how": { "from": "stars", "count": 6 } },
+  { "id": "horn", "name": "Festival Horn", "description": "Played at the bandstand on a festival day. Toot it and everyone looks round.", "sprite": "band-horn", "sound": "band-horn", "pitched": true, "octave": 0, "how": { "from": "festival" } },
+  { "id": "whistles", "name": "Twin Whistles", "description": "Two whistles for two friends. Earned by playing a tune together with another hero.", "sprite": "band-whistles", "sound": "band-whistle", "pitched": true, "octave": 1, "how": { "from": "together" } },
+  { "id": "harp", "name": "Pebble Harp", "description": "Strung between three smooth stones. For a band player with eighteen stars.", "sprite": "band-harp", "sound": "band-harp", "pitched": true, "octave": 0, "how": { "from": "stars", "count": 18 } }
+]
