@@ -45,8 +45,8 @@
     "kind": "furnishing",
     "furnishingId": "loft-broomrack",
     "pos": {
-      "x": 304,
-      "y": 176
+      "x": 592,
+      "y": 304
     }
   },
   {
@@ -55,8 +55,8 @@
     "kind": "furnishing",
     "furnishingId": "washday-loop-post",
     "pos": {
-      "x": 208,
-      "y": 464
+      "x": 48,
+      "y": 336
     }
   },
   {
