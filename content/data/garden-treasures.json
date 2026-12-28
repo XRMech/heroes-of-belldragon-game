@@ -1,0 +1,62 @@
+[
+  {
+    "id": "t-dye-carrot",
+    "name": "Carrot Orange",
+    "description": "A bright carrot orange for clothes and trims, dyed at Orla's craft table.",
+    "colours": ["carrot"]
+  },
+  {
+    "id": "t-dye-blush",
+    "name": "Blush Rose",
+    "description": "A soft rose pink for clothes and trims, dyed at Orla's craft table.",
+    "colours": ["blush"]
+  },
+  {
+    "id": "t-dye-iris",
+    "name": "Sky-Iris Blue",
+    "description": "A bright sky blue for clothes and trims, dyed at Orla's craft table.",
+    "colours": ["iris"]
+  },
+  {
+    "id": "t-dye-sprout",
+    "name": "Sprout Green",
+    "description": "A fresh spring green for clothes and trims, dyed at Orla's craft table.",
+    "colours": ["sprout"]
+  },
+  {
+    "id": "t-dye-glowcap",
+    "name": "Glowcap Lime",
+    "description": "A zingy lime for clothes and trims, dyed at Orla's craft table.",
+    "colours": ["glowcap"]
+  },
+  {
+    "id": "t-dye-berry",
+    "name": "Giggleberry Purple",
+    "description": "A giggly purple for clothes and trims, dyed at Orla's craft table.",
+    "colours": ["berry"]
+  },
+  {
+    "id": "t-dye-moonglow",
+    "name": "Moon Melon",
+    "description": "A pale moonlight color for clothes and trims, dyed at Orla's craft table.",
+    "colours": ["moonglow"]
+  },
+  {
+    "id": "t-dye-pumpkin",
+    "name": "Pumpkin Spice",
+    "description": "A cozy pumpkin orange for clothes and trims, dyed at Orla's craft table.",
+    "colours": ["pumpkin"]
+  },
+  {
+    "id": "t-dye-corngold",
+    "name": "Corn Gold",
+    "description": "A shining gold for clothes and trims, dyed at Orla's craft table.",
+    "colours": ["corngold"]
+  },
+  {
+    "id": "t-dye-peach",
+    "name": "Fuzzy Peach",
+    "description": "A soft peach for clothes and trims, dyed at Orla's craft table.",
+    "colours": ["peach"]
+  }
+]

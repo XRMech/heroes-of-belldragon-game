@@ -1,0 +1,30 @@
+[
+  {
+    "id": "dragons-trail-broompost",
+    "kind": "broompost",
+    "name": "Broom Post",
+    "sprite": "dragons-broompost",
+    "line": "A broom post on the dragons' trail. Slightly scorched. The dragons say sorry."
+  },
+  {
+    "id": "dragons-nest-broompost",
+    "kind": "broompost",
+    "name": "Broom Post",
+    "sprite": "dragons-broompost",
+    "line": "A broom post by the big nest. The chicks think it is a very tall worm."
+  },
+  {
+    "id": "dragons-gorge-run-post",
+    "kind": "flightpost",
+    "name": "Gorge Rim Run",
+    "sprite": "dragons-flightpost",
+    "line": "Gorge Rim Run. Round twice, smaller the second time. Wave at the dragons."
+  },
+  {
+    "id": "dragons-twister-post",
+    "kind": "flightpost",
+    "name": "Nest Twister",
+    "sprite": "dragons-flightpost",
+    "line": "Nest Twister. The hardest course of all. The chicks have made a banner."
+  }
+]

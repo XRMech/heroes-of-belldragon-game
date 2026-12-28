@@ -138,6 +138,30 @@
       }
     }
   },
+  "lanes-broom-sockbroom": {
+    "sheet": "art/brooms/broom-sockbroom.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
+  "lanes-broompost": {
+    "sheet": "art/furnishings/broompost.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "lanes-bubbles": {
     "sheet": "art/things/lanes-bubbles.png",
     "frameW": 32,
@@ -326,6 +350,18 @@
         "row": 0,
         "frames": 3,
         "fps": 6
+      }
+    }
+  },
+  "lanes-flightpost": {
+    "sheet": "art/furnishings/flightpost.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
       }
     }
   },
@@ -695,6 +731,23 @@
       }
     },
     "bakedShadow": true
+  },
+  "lanes-pegbag": {
+    "sheet": "art/gathers/lanes-pegbag.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "ready": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "spent": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      }
+    }
   },
   "lanes-pigeon": {
     "sheet": "art/things/lanes-pigeon.png",

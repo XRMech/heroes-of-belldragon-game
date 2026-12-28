@@ -1,0 +1,81 @@
+[
+  {
+    "id": "lanes-rooftop-pegs",
+    "name": "Rooftop Pegs",
+    "blurb": "Over the rooftops of Washday Row, under every washing line. Count the pegs.",
+    "areaId": "lanes-row",
+    "postId": "lanes-rooftop-pegs-post",
+    "start": {
+      "x": 208,
+      "y": 464
+    },
+    "gates": [
+      {
+        "kind": "line",
+        "x": 133,
+        "y": 299
+      },
+      {
+        "kind": "line",
+        "x": 483,
+        "y": 310
+      },
+      {
+        "kind": "bell",
+        "x": 515,
+        "y": 105
+      },
+      {
+        "kind": "line",
+        "x": 700,
+        "y": 280
+      },
+      {
+        "kind": "line",
+        "x": 1005,
+        "y": 179
+      },
+      {
+        "kind": "bell",
+        "x": 865,
+        "y": 367
+      },
+      {
+        "kind": "line",
+        "x": 1179,
+        "y": 458
+      },
+      {
+        "kind": "line",
+        "x": 836,
+        "y": 497
+      },
+      {
+        "kind": "bell",
+        "x": 888,
+        "y": 701
+      },
+      {
+        "kind": "line",
+        "x": 638,
+        "y": 557
+      },
+      {
+        "kind": "line",
+        "x": 382,
+        "y": 698
+      },
+      {
+        "kind": "bell",
+        "x": 442,
+        "y": 495
+      }
+    ],
+    "ribbons": {
+      "gold": 24,
+      "silver": 33,
+      "bronze": 43
+    },
+    "level": 4
+  }
+]

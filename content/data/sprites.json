@@ -440,6 +440,78 @@
       }
     }
   },
+  "broom-cloud": {
+    "sheet": "art/brooms/broom-cloud.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
+  "broom-duster": {
+    "sheet": "art/brooms/broom-duster.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
+  "broom-mop": {
+    "sheet": "art/brooms/broom-mop.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
+  "broom-scrubber": {
+    "sheet": "art/brooms/broom-scrubber.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
+  "broom-starry": {
+    "sheet": "art/brooms/broom-starry.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
+  "broom-twiggy": {
+    "sheet": "art/brooms/broom-twiggy.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
   "burrower": {
     "sheet": "art/monsters/burrower.png",
     "frameW": 64,
@@ -795,6 +867,666 @@
       }
     }
   },
+  "craft-beehive": {
+    "sheet": "art/garden/beehive.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-berry-pancakes": {
+    "sheet": "art/garden/berry-pancakes.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-bouncy-ball": {
+    "sheet": "art/garden/bouncy-ball.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-bouncy-buns": {
+    "sheet": "art/garden/bouncy-buns.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-broom-bell": {
+    "sheet": "art/garden/broom-bell.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-broom-bristles": {
+    "sheet": "art/garden/broom-bristles.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-broom-handle": {
+    "sheet": "art/garden/broom-handle.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-broom-ribbon": {
+    "sheet": "art/garden/broom-ribbon.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-carrot-sticks": {
+    "sheet": "art/garden/carrot-sticks.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-corn-rounds": {
+    "sheet": "art/garden/corn-rounds.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-cotton-candy": {
+    "sheet": "art/garden/cotton-candy.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-ding-pudding": {
+    "sheet": "art/garden/ding-pudding.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-dye-berry": {
+    "sheet": "art/garden/dye-berry.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-dye-blush": {
+    "sheet": "art/garden/dye-blush.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-dye-carrot": {
+    "sheet": "art/garden/dye-carrot.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-dye-corngold": {
+    "sheet": "art/garden/dye-corngold.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-dye-glowcap": {
+    "sheet": "art/garden/dye-glowcap.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-dye-iris": {
+    "sheet": "art/garden/dye-iris.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-dye-moonglow": {
+    "sheet": "art/garden/dye-moonglow.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-dye-peach": {
+    "sheet": "art/garden/dye-peach.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-dye-pumpkin": {
+    "sheet": "art/garden/dye-pumpkin.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-dye-sprout": {
+    "sheet": "art/garden/dye-sprout.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-flower-crown": {
+    "sheet": "art/garden/flower-crown.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-garden-pizza": {
+    "sheet": "art/garden/garden-pizza.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-glow-soup": {
+    "sheet": "art/garden/glow-soup.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-hero-breakfast": {
+    "sheet": "art/garden/hero-breakfast.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-iris-lolly": {
+    "sheet": "art/garden/iris-lolly.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-jam-sandwich": {
+    "sheet": "art/garden/jam-sandwich.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-melon-slices": {
+    "sheet": "art/garden/melon-slices.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-mint-tea": {
+    "sheet": "art/garden/mint-tea.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-moon-ice": {
+    "sheet": "art/garden/moon-ice.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-oops-crunchy-lump": {
+    "sheet": "art/garden/oops-crunchy-lump.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-oops-flat-pancake": {
+    "sheet": "art/garden/oops-flat-pancake.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-oops-soup-maybe": {
+    "sheet": "art/garden/oops-soup-maybe.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-oops-wobble": {
+    "sheet": "art/garden/oops-wobble.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-pea-soup": {
+    "sheet": "art/garden/pea-soup.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-peach-fizz": {
+    "sheet": "art/garden/peach-fizz.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-peach-pie": {
+    "sheet": "art/garden/peach-pie.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-pumpkin-pie": {
+    "sheet": "art/garden/pumpkin-pie.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-pumpkin-soup": {
+    "sheet": "art/garden/pumpkin-soup.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-rainbow-popcorn": {
+    "sheet": "art/garden/rainbow-popcorn.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-rose-cake": {
+    "sheet": "art/garden/rose-cake.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-scarecrow": {
+    "sheet": "art/garden/scarecrow.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-sneezy-stew": {
+    "sheet": "art/garden/sneezy-stew.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-snuggle-scarf": {
+    "sheet": "art/garden/snuggle-scarf.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-sock-puppet-gift": {
+    "sheet": "art/garden/sock-puppet-gift.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-sock-soup": {
+    "sheet": "art/garden/sock-soup.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-talking-stew": {
+    "sheet": "art/garden/talking-stew.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-tomato-soup": {
+    "sheet": "art/garden/tomato-soup.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-tomato-toastie": {
+    "sheet": "art/garden/tomato-toastie.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-turnip-fries": {
+    "sheet": "art/garden/turnip-fries.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-turnip-mash": {
+    "sheet": "art/garden/turnip-mash.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-watering-can": {
+    "sheet": "art/garden/watering-can.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-well-done-toast": {
+    "sheet": "art/garden/well-done-toast.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "craft-zoom-salad": {
+    "sheet": "art/garden/zoom-salad.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "crystal-node": {
     "sheet": "art/gathers/crystal-node.png",
     "frameW": 32,
@@ -944,6 +1676,1074 @@
         "row": 7,
         "frames": 3,
         "fps": 8
+      }
+    }
+  },
+  "fest-bell-bunting": {
+    "sheet": "art/festivals/bell-bunting.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-bell-emblem": {
+    "sheet": "art/festivals/bell-emblem.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-bell-prop": {
+    "sheet": "art/festivals/bell-prop.png",
+    "frameW": 48,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-bell-prop2": {
+    "sheet": "art/festivals/bell-prop2.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-bell-stall": {
+    "sheet": "art/festivals/bell-stall.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-ghost-bunting": {
+    "sheet": "art/festivals/ghost-bunting.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-ghost-emblem": {
+    "sheet": "art/festivals/ghost-emblem.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-ghost-prop": {
+    "sheet": "art/festivals/ghost-prop.png",
+    "frameW": 48,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-ghost-prop2": {
+    "sheet": "art/festivals/ghost-prop2.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-ghost-stall": {
+    "sheet": "art/festivals/ghost-stall.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-kite-bunting": {
+    "sheet": "art/festivals/kite-bunting.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-kite-emblem": {
+    "sheet": "art/festivals/kite-emblem.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-kite-prop": {
+    "sheet": "art/festivals/kite-prop.png",
+    "frameW": 48,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-kite-prop2": {
+    "sheet": "art/festivals/kite-prop2.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-kite-stall": {
+    "sheet": "art/festivals/kite-stall.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-lantern-bunting": {
+    "sheet": "art/festivals/lantern-bunting.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-lantern-emblem": {
+    "sheet": "art/festivals/lantern-emblem.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-lantern-prop": {
+    "sheet": "art/festivals/lantern-prop.png",
+    "frameW": 48,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-lantern-prop2": {
+    "sheet": "art/festivals/lantern-prop2.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-lantern-stall": {
+    "sheet": "art/festivals/lantern-stall.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-pudding-bunting": {
+    "sheet": "art/festivals/pudding-bunting.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-pudding-emblem": {
+    "sheet": "art/festivals/pudding-emblem.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-pudding-prop": {
+    "sheet": "art/festivals/pudding-prop.png",
+    "frameW": 48,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-pudding-prop2": {
+    "sheet": "art/festivals/pudding-prop2.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-pudding-stall": {
+    "sheet": "art/festivals/pudding-stall.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-sea-bright": {
+    "sheet": "art/festivals/season-bright.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-sea-cosy": {
+    "sheet": "art/festivals/season-cosy.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-sea-fresh": {
+    "sheet": "art/festivals/season-fresh.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-sea-harvest": {
+    "sheet": "art/festivals/season-harvest.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-taco-bunting": {
+    "sheet": "art/festivals/taco-bunting.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-taco-emblem": {
+    "sheet": "art/festivals/taco-emblem.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-taco-prop": {
+    "sheet": "art/festivals/taco-prop.png",
+    "frameW": 48,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-taco-prop2": {
+    "sheet": "art/festivals/taco-prop2.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-taco-stall": {
+    "sheet": "art/festivals/taco-stall.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-turnip-bunting": {
+    "sheet": "art/festivals/turnip-bunting.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-turnip-emblem": {
+    "sheet": "art/festivals/turnip-emblem.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-turnip-prop": {
+    "sheet": "art/festivals/turnip-prop.png",
+    "frameW": 48,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-turnip-prop2": {
+    "sheet": "art/festivals/turnip-prop2.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-turnip-stall": {
+    "sheet": "art/festivals/turnip-stall.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-wash-bunting": {
+    "sheet": "art/festivals/wash-bunting.png",
+    "frameW": 144,
+    "frameH": 48,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-wash-emblem": {
+    "sheet": "art/festivals/wash-emblem.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-wash-prop": {
+    "sheet": "art/festivals/wash-prop.png",
+    "frameW": 48,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-wash-prop2": {
+    "sheet": "art/festivals/wash-prop2.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "fest-wash-stall": {
+    "sheet": "art/festivals/wash-stall.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
       }
     }
   },
@@ -1127,9 +2927,81 @@
       }
     }
   },
+  "furnishing-broompost": {
+    "sheet": "art/furnishings/broompost.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "furnishing-broomrack": {
+    "sheet": "art/furnishings/broomrack.png",
+    "frameW": 32,
+    "frameH": 64,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "furnishing-cauldron": {
     "sheet": "art/furnishings/cauldron.png",
     "frameW": 48,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "furnishing-crafttable": {
+    "sheet": "art/furnishings/crafttable.png",
+    "frameW": 48,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "furnishing-festboard": {
+    "sheet": "art/festivals/festboard.png",
+    "frameW": 48,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "furnishing-feststall": {
+    "sheet": "art/festivals/stall-plain.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "furnishing-flightpost": {
+    "sheet": "art/furnishings/flightpost.png",
+    "frameW": 32,
     "frameH": 48,
     "anims": {
       "idle": {
@@ -1155,6 +3027,42 @@
     "sheet": "art/furnishings/noticeboard.png",
     "frameW": 64,
     "frameH": 64,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "furnishing-photo-booth": {
+    "sheet": "art/furnishings/photo-booth.png",
+    "frameW": 48,
+    "frameH": 64,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "furnishing-photo-frame": {
+    "sheet": "art/furnishings/photo-frame.png",
+    "frameW": 40,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "furnishing-plot": {
+    "sheet": "art/furnishings/plot.png",
+    "frameW": 32,
+    "frameH": 32,
     "anims": {
       "idle": {
         "row": 0,
@@ -1191,6 +3099,18 @@
     "sheet": "art/furnishings/sticker-book.png",
     "frameW": 32,
     "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "furnishing-stove": {
+    "sheet": "art/furnishings/stove.png",
+    "frameW": 48,
+    "frameH": 48,
     "anims": {
       "idle": {
         "row": 0,
@@ -1382,6 +3302,42 @@
         "row": 3,
         "frames": 6,
         "fps": 20
+      }
+    }
+  },
+  "garden-beehive": {
+    "sheet": "art/garden/beehive-big.png",
+    "frameW": 28,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "garden-can": {
+    "sheet": "art/garden/can-big.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "garden-scarecrow": {
+    "sheet": "art/garden/scarecrow-big.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
       }
     }
   },
@@ -1768,6 +3724,114 @@
       }
     }
   },
+  "keepsake-corn-dolly": {
+    "sheet": "art/keepsakes/corn-dolly.png",
+    "frameW": 20,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-fe-bell": {
+    "sheet": "art/festivals/bell-keepsake.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-fe-ghost": {
+    "sheet": "art/festivals/ghost-keepsake.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-fe-kite": {
+    "sheet": "art/festivals/kite-keepsake.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-fe-lantern": {
+    "sheet": "art/festivals/lantern-keepsake.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-fe-pudding": {
+    "sheet": "art/festivals/pudding-keepsake.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-fe-taco": {
+    "sheet": "art/festivals/taco-keepsake.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-fe-turnip": {
+    "sheet": "art/festivals/turnip-keepsake.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-fe-wash": {
+    "sheet": "art/festivals/wash-keepsake.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "keepsake-flag-line": {
     "sheet": "art/keepsakes/flag-line.png",
     "frameW": 80,
@@ -1984,6 +4048,30 @@
       }
     }
   },
+  "keepsake-pumpkin-lantern": {
+    "sheet": "art/keepsakes/pumpkin-lantern.png",
+    "frameW": 32,
+    "frameH": 26,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-rose-vase": {
+    "sheet": "art/keepsakes/rose-vase.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "keepsake-round-rug": {
     "sheet": "art/keepsakes/round-rug.png",
     "frameW": 88,
@@ -2036,6 +4124,18 @@
     "sheet": "art/keepsakes/sock-runner.png",
     "frameW": 64,
     "frameH": 20,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "keepsake-sock-wreath": {
+    "sheet": "art/keepsakes/sock-wreath.png",
+    "frameW": 30,
+    "frameH": 30,
     "anims": {
       "idle": {
         "row": 0,
@@ -2693,6 +4793,33 @@
       }
     }
   },
+  "npc-gardener": {
+    "sheet": "art/npcs/gardener.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "npc-healer": {
     "sheet": "art/npcs/healer.png",
     "frameW": 64,
@@ -3005,6 +5132,222 @@
       "idle": {
         "row": 0,
         "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "plant-bell": {
+    "sheet": "art/garden/plant-bell.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-berry": {
+    "sheet": "art/garden/plant-berry.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-carrot": {
+    "sheet": "art/garden/plant-carrot.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-corn": {
+    "sheet": "art/garden/plant-corn.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-cotton": {
+    "sheet": "art/garden/plant-cotton.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-glowcap": {
+    "sheet": "art/garden/plant-glowcap.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-iris": {
+    "sheet": "art/garden/plant-iris.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-melon": {
+    "sheet": "art/garden/plant-melon.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-mint": {
+    "sheet": "art/garden/plant-mint.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-pea": {
+    "sheet": "art/garden/plant-pea.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-peach": {
+    "sheet": "art/garden/plant-peach.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-pepper": {
+    "sheet": "art/garden/plant-pepper.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-pumpkin": {
+    "sheet": "art/garden/plant-pumpkin.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-rose": {
+    "sheet": "art/garden/plant-rose.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-sock": {
+    "sheet": "art/garden/plant-sock.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-tomato": {
+    "sheet": "art/garden/plant-tomato.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-turnip": {
+    "sheet": "art/garden/plant-turnip.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "plant-wheat": {
+    "sheet": "art/garden/plant-wheat.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
         "fps": 1
       }
     }
@@ -3369,8 +5712,62 @@
       }
     }
   },
+  "thing-big-cheese": {
+    "sheet": "art/furnishings/thing-big-cheese.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "thing-card": {
     "sheet": "art/things/thing-card.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "thing-chop-table": {
+    "sheet": "art/furnishings/thing-chop-table.png",
     "frameW": 32,
     "frameH": 32,
     "anims": {
@@ -3504,8 +5901,62 @@
       }
     }
   },
+  "thing-flour-sack": {
+    "sheet": "art/furnishings/thing-flour-sack.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "thing-gerald": {
     "sheet": "art/things/thing-gerald.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "thing-herb-bunch": {
+    "sheet": "art/furnishings/thing-herb-bunch.png",
     "frameW": 32,
     "frameH": 32,
     "anims": {
@@ -3560,6 +6011,60 @@
   },
   "thing-odd-chair": {
     "sheet": "art/furnishings/thing-odd-chair.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "thing-old-bristle": {
+    "sheet": "art/things/thing-old-bristle.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "thing-pan-rack": {
+    "sheet": "art/furnishings/thing-pan-rack.png",
     "frameW": 32,
     "frameH": 32,
     "anims": {

@@ -298,5 +298,41 @@
       "coins": 30
     },
     "remindText": "The Old Bell Tower is east of the Tangle Fields, where the road ends. Hold your nose on the stairs."
+  },
+  {
+    "id": "q-broom-1",
+    "title": "Bristle's Handle",
+    "giverNpcId": "old-bristle",
+    "askText": "My handle has gone wibbly. Most undignified. Ask Smith Orla for a straight one. She hides the good ones.",
+    "thanksText": "Ooh, straight as a sock on a line! Now, a broom must be tested on something grubby.",
+    "requires": ["q-pledge"],
+    "objectives": [{ "kind": "talk", "npcId": "smith" }],
+    "reward": { "points": 0, "materials": {}, "coins": 8 },
+    "side": true,
+    "remindText": "Smith Orla, dearie. Ask about a straight handle. She pretends to be busy. She is not."
+  },
+  {
+    "id": "q-broom-2",
+    "title": "A Good Sweep",
+    "giverNpcId": "old-bristle",
+    "askText": "Every new broom needs a good first sweep. Go and offer to sweep up Baker Pia's crumbs. There are always crumbs.",
+    "thanksText": "Swept! Baker Pia sent a bun to say thank you. I ate it. Brooms get peckish.",
+    "requires": ["q-broom-1"],
+    "objectives": [{ "kind": "talk", "npcId": "baker" }],
+    "reward": { "points": 0, "materials": {}, "coins": 8 },
+    "side": true,
+    "remindText": "Baker Pia's crumbs. Sweep sweep sweep! She will be glad of it."
+  },
+  {
+    "id": "q-broom-3",
+    "title": "A Wish for Flying",
+    "giverNpcId": "old-bristle",
+    "askText": "Last thing. A broom must be wished on at the Old Well before it flies. Ask the Well nicely. It likes nicely.",
+    "thanksText": "Wished on! Here: a broom of your very own. Every hero who comes and asks me gets one. Off you pop!",
+    "requires": ["q-broom-2"],
+    "objectives": [{ "kind": "talk", "npcId": "well" }],
+    "reward": { "points": 0, "materials": {}, "coins": 12 },
+    "side": true,
+    "remindText": "The Old Well, right here in the village. Talk to it. Say please. It is very old."
   }
 ]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "brook-bank-broompost",
+    "kind": "broompost",
+    "name": "Broom Post",
+    "sprite": "brook-broompost",
+    "line": "A broom post by the brook. A duck is reading the signs. Ducks cannot read."
+  },
+  {
+    "id": "brook-skim-post",
+    "kind": "flightpost",
+    "name": "Brook Skim",
+    "sprite": "brook-flightpost",
+    "line": "Brook Skim. Zig, zag, ring the bells, and keep your socks out of the water."
+  }
+]

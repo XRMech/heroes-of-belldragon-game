@@ -1,0 +1,100 @@
+[
+  {
+    "id": "plot-a1",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-a2",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-a3",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-a4",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-a5",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-a6",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-b1",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-b2",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-b3",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-b4",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-b5",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "plot-b6",
+    "kind": "plot",
+    "name": "Garden Plot",
+    "sprite": "furnishing-plot",
+    "line": "Soft dark soil, ready for a seed. A worm waves."
+  },
+  {
+    "id": "inn-stove",
+    "kind": "stove",
+    "name": "Gus's Stove",
+    "sprite": "furnishing-stove",
+    "line": "The stove is warm. Gus says nothing on it has EVER been burnt. Only well done."
+  },
+  {
+    "id": "workshop-crafttable",
+    "kind": "crafttable",
+    "name": "Orla's Craft Table",
+    "sprite": "furnishing-crafttable",
+    "line": "Scissors, string, pots of dye and glue. Orla says: weapons on the bench, everything else here."
+  }
+]

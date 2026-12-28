@@ -22,5 +22,20 @@
     "description": "A small red pepper from Snorehill. Hot, but friendly.",
     "sell": 2,
     "essence": "zingy"
+  },
+  {
+    "id": "dragons-chili-seed",
+    "name": "Dragon Chili Seeds",
+    "icon": "art/icons/dragons-chili-seed.png",
+    "description": "Warm to hold. A little dragon dropped them. Plant them in the village garden.",
+    "sell": 2
+  },
+  {
+    "id": "dragons-chili",
+    "name": "Dragon Chili",
+    "icon": "art/icons/dragons-chili.png",
+    "description": "Long, red and toasty. Every dragon wants one on Taco Night.",
+    "sell": 1,
+    "essence": "zingy"
   }
 ]

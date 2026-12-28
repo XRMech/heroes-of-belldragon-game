@@ -1,0 +1,10 @@
+[
+  { "id": "fe-lantern", "name": "Paper Lantern", "description": "A little paper lantern from Lantern Night. It glows when nobody is looking.", "sprite": "keepsake-fe-lantern", "place": "shelf", "talk": { "line": "The lantern glows a little brighter. It is happy to be on a shelf.", "wobble": true } },
+  { "id": "fe-wash", "name": "Soapy Sheet Corner", "description": "A corner of the very first sheet of the Great Fresh Wash. Still a bit sudsy.", "sprite": "keepsake-fe-wash", "place": "wall" },
+  { "id": "fe-bell", "name": "Birthday Bell", "description": "A small bell with a bow, from Bell's Birthday. It says ding when it is looked at.", "sprite": "keepsake-fe-bell", "place": "shelf", "talk": { "line": "Ding! The little bell says happy birthday to somebody. Maybe you.", "wobble": true } },
+  { "id": "fe-kite", "name": "Sheet Kite", "description": "A kite made from a bedsheet, from Kite-and-Sheet Day. It wants to fly.", "sprite": "keepsake-fe-kite", "place": "wall" },
+  { "id": "fe-taco", "name": "Moon Taco", "description": "A pale taco from Taco Moon. It is made of felt, so it keeps.", "sprite": "keepsake-fe-taco", "place": "floor" },
+  { "id": "fe-turnip", "name": "Prize Turnip", "description": "A small ribboned turnip from the Harvest Turnip Fair. It is very proud.", "sprite": "keepsake-fe-turnip", "place": "floor", "talk": { "line": "The turnip puffs up. It has opinions about the other turnips.", "wobble": true } },
+  { "id": "fe-ghost", "name": "Sock Ghost", "description": "A sock in a sheet, from Sock Ghost Night. It says boo, quietly.", "sprite": "keepsake-fe-ghost", "place": "floor", "talk": { "line": "Boo! ...sorry. Boo. The little ghost hides behind its own sheet.", "wobble": true } },
+  { "id": "fe-pudding", "name": "Great Pudding", "description": "A wobbly pudding from Pudding Week. It has never once been eaten.", "sprite": "keepsake-fe-pudding", "place": "shelf", "talk": { "line": "The pudding wobbles. Then it wobbles again, for luck.", "wobble": true } }
+]

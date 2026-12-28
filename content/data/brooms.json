@@ -1,0 +1,50 @@
+[
+  {
+    "id": "broom-twiggy",
+    "name": "Twiggy",
+    "description": "Your very first broom, from Old Bristle. A bit crunchy. Flies beautifully.",
+    "sprite": "broom-twiggy",
+    "trail": "#e0b85a",
+    "how": { "from": "keeper", "npcId": "old-bristle", "questId": "q-broom-3" }
+  },
+  {
+    "id": "broom-mop",
+    "name": "The Mighty Mop",
+    "description": "A gold ribbon on the Washday Loop won this. It leaves little puddles. On purpose.",
+    "sprite": "broom-mop",
+    "trail": "#9fd3f5",
+    "how": { "from": "gold", "courseId": "washday-loop" }
+  },
+  {
+    "id": "broom-duster",
+    "name": "Feather Duster",
+    "description": "For three ribbons of any color. It tickles. You will giggle in the air.",
+    "sprite": "broom-duster",
+    "trail": "#f7d1e3",
+    "how": { "from": "ribbons", "count": 3, "ribbon": 1 }
+  },
+  {
+    "id": "broom-starry",
+    "name": "Starry Night",
+    "description": "For silver or better on six courses. It sparkles even at lunchtime.",
+    "sprite": "broom-starry",
+    "trail": "#f2c94c",
+    "how": { "from": "ribbons", "count": 6, "ribbon": 2 }
+  },
+  {
+    "id": "broom-scrubber",
+    "name": "Scrubbing Brush",
+    "description": "Made in the workshop from a handle, bristles, a ribbon and a bell. Squeaky clean.",
+    "sprite": "broom-scrubber",
+    "trail": "#3fae8f",
+    "how": { "from": "workshop" }
+  },
+  {
+    "id": "broom-cloud",
+    "name": "Fluffy Cloud",
+    "description": "A gold ribbon on the Treetop Weave. Soft as a pillow. Do not nap on it.",
+    "sprite": "broom-cloud",
+    "trail": "#ffffff",
+    "how": { "from": "gold", "courseId": "treetop-weave" }
+  }
+]

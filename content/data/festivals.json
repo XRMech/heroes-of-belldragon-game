@@ -1,0 +1,218 @@
+[
+  {
+    "id": "lantern",
+    "kind": "festival",
+    "name": "Lantern Night",
+    "blurb": "Paper lanterns glow along the river as the year turns over.",
+    "emblem": "fest-lantern-emblem",
+    "start": { "month": 12, "day": 29 },
+    "days": 7,
+    "game": "lantern",
+    "rewards": { "coins": 10, "seed": "seed-glowcap", "seeds": 3, "keepsake": "fe-lantern", "frame": "fe-lantern", "backdrop": "fe-lantern", "clothes": "t-fe-lantern" },
+    "dress": [
+      { "areaId": "village", "sprite": "fest-lantern-bunting", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-lantern-bunting", "x": 800, "y": 480 },
+      { "areaId": "village", "sprite": "fest-lantern-bunting", "x": 680, "y": 568 },
+      { "areaId": "village", "sprite": "fest-lantern-stall", "x": 816, "y": 288 },
+      { "areaId": "village", "sprite": "fest-lantern-prop", "x": 590, "y": 688 },
+      { "areaId": "village", "sprite": "fest-lantern-prop", "x": 424, "y": 576 },
+      { "areaId": "village", "sprite": "fest-lantern-prop2", "x": 472, "y": 448 },
+      { "areaId": "village", "sprite": "fest-lantern-prop2", "x": 904, "y": 456 }
+    ]
+  },
+  {
+    "id": "wash",
+    "kind": "festival",
+    "name": "Great Fresh Wash",
+    "blurb": "Every sheet in Belldragon gets a splash, a scrub and a good flap.",
+    "emblem": "fest-wash-emblem",
+    "start": { "month": 3, "day": 5 },
+    "days": 7,
+    "game": "fold",
+    "rewards": { "coins": 8, "seed": "seed-cotton", "seeds": 3, "keepsake": "fe-wash", "frame": "fe-wash", "backdrop": "fe-wash", "clothes": "t-fe-wash" },
+    "dress": [
+      { "areaId": "village", "sprite": "fest-wash-bunting", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-wash-bunting", "x": 800, "y": 480 },
+      { "areaId": "village", "sprite": "fest-wash-bunting", "x": 680, "y": 568 },
+      { "areaId": "village", "sprite": "fest-wash-stall", "x": 816, "y": 288 },
+      { "areaId": "village", "sprite": "fest-wash-prop", "x": 590, "y": 688 },
+      { "areaId": "village", "sprite": "fest-wash-prop", "x": 424, "y": 576 },
+      { "areaId": "village", "sprite": "fest-wash-prop2", "x": 472, "y": 448 },
+      { "areaId": "village", "sprite": "fest-wash-prop2", "x": 904, "y": 456 }
+    ]
+  },
+  {
+    "id": "bell",
+    "kind": "festival",
+    "name": "Bell's Birthday",
+    "blurb": "The old bell turns a year older and everybody sings off-key.",
+    "emblem": "fest-bell-emblem",
+    "start": { "month": 4, "day": 23 },
+    "days": 7,
+    "game": "bell",
+    "rewards": { "coins": 10, "seed": "seed-bell", "seeds": 3, "keepsake": "fe-bell", "frame": "fe-bell", "backdrop": "fe-bell", "clothes": "t-fe-bell" },
+    "dress": [
+      { "areaId": "village", "sprite": "fest-bell-bunting", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-bell-bunting", "x": 800, "y": 480 },
+      { "areaId": "village", "sprite": "fest-bell-bunting", "x": 680, "y": 568 },
+      { "areaId": "village", "sprite": "fest-bell-stall", "x": 816, "y": 288 },
+      { "areaId": "village", "sprite": "fest-bell-prop", "x": 590, "y": 688 },
+      { "areaId": "village", "sprite": "fest-bell-prop", "x": 424, "y": 576 },
+      { "areaId": "village", "sprite": "fest-bell-prop2", "x": 472, "y": 448 },
+      { "areaId": "village", "sprite": "fest-bell-prop2", "x": 904, "y": 456 }
+    ]
+  },
+  {
+    "id": "kite",
+    "kind": "festival",
+    "name": "Kite-and-Sheet Day",
+    "blurb": "Kites and sheets fly from every roof.",
+    "emblem": "fest-kite-emblem",
+    "start": { "month": 6, "day": 11 },
+    "days": 7,
+    "game": "kite",
+    "rewards": { "coins": 8, "seed": "seed-iris", "seeds": 3, "keepsake": "fe-kite", "frame": "fe-kite", "backdrop": "fe-kite", "clothes": "t-fe-kite" },
+    "dress": [
+      { "areaId": "village", "sprite": "fest-kite-bunting", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-kite-bunting", "x": 800, "y": 480 },
+      { "areaId": "village", "sprite": "fest-kite-bunting", "x": 680, "y": 568 },
+      { "areaId": "village", "sprite": "fest-kite-stall", "x": 816, "y": 288 },
+      { "areaId": "village", "sprite": "fest-kite-prop", "x": 590, "y": 688 },
+      { "areaId": "village", "sprite": "fest-kite-prop", "x": 424, "y": 576 },
+      { "areaId": "village", "sprite": "fest-kite-prop2", "x": 472, "y": 448 },
+      { "areaId": "village", "sprite": "fest-kite-prop2", "x": 904, "y": 456 }
+    ]
+  },
+  {
+    "id": "taco",
+    "kind": "festival",
+    "name": "Taco Moon",
+    "blurb": "A big pale moon, and a taco for everyone under it.",
+    "emblem": "fest-taco-emblem",
+    "start": { "month": 7, "day": 30 },
+    "days": 7,
+    "game": "taco",
+    "rewards": { "coins": 10, "seed": "seed-pepper", "seeds": 3, "keepsake": "fe-taco", "frame": "fe-taco", "backdrop": "fe-taco", "clothes": "t-fe-taco" },
+    "dress": [
+      { "areaId": "village", "sprite": "fest-taco-bunting", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-taco-bunting", "x": 800, "y": 480 },
+      { "areaId": "village", "sprite": "fest-taco-bunting", "x": 680, "y": 568 },
+      { "areaId": "village", "sprite": "fest-taco-stall", "x": 816, "y": 288 },
+      { "areaId": "village", "sprite": "fest-taco-prop", "x": 590, "y": 688 },
+      { "areaId": "village", "sprite": "fest-taco-prop", "x": 424, "y": 576 },
+      { "areaId": "village", "sprite": "fest-taco-prop2", "x": 472, "y": 448 },
+      { "areaId": "village", "sprite": "fest-taco-prop2", "x": 904, "y": 456 }
+    ]
+  },
+  {
+    "id": "turnip",
+    "kind": "festival",
+    "name": "Harvest Turnip Fair",
+    "blurb": "Turnips as big as pillows, and a lane for rolling them.",
+    "emblem": "fest-turnip-emblem",
+    "start": { "month": 9, "day": 17 },
+    "days": 7,
+    "game": "turnip",
+    "rewards": { "coins": 10, "seed": "seed-turnip", "seeds": 3, "keepsake": "fe-turnip", "frame": "fe-turnip", "backdrop": "fe-turnip", "clothes": "t-fe-turnip" },
+    "dress": [
+      { "areaId": "village", "sprite": "fest-turnip-bunting", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-turnip-bunting", "x": 800, "y": 480 },
+      { "areaId": "village", "sprite": "fest-turnip-bunting", "x": 680, "y": 568 },
+      { "areaId": "village", "sprite": "fest-turnip-stall", "x": 816, "y": 288 },
+      { "areaId": "village", "sprite": "fest-turnip-prop", "x": 590, "y": 688 },
+      { "areaId": "village", "sprite": "fest-turnip-prop", "x": 424, "y": 576 },
+      { "areaId": "village", "sprite": "fest-turnip-prop2", "x": 472, "y": 448 },
+      { "areaId": "village", "sprite": "fest-turnip-prop2", "x": 904, "y": 456 }
+    ]
+  },
+  {
+    "id": "ghost",
+    "kind": "festival",
+    "name": "Sock Ghost Night",
+    "blurb": "The lost socks come home, in sheets, to say boo.",
+    "emblem": "fest-ghost-emblem",
+    "start": { "month": 10, "day": 27 },
+    "days": 7,
+    "game": "ghost",
+    "rewards": { "coins": 10, "seed": "seed-sock", "seeds": 3, "keepsake": "fe-ghost", "frame": "fe-ghost", "backdrop": "fe-ghost", "clothes": "t-fe-ghost" },
+    "dress": [
+      { "areaId": "village", "sprite": "fest-ghost-bunting", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-ghost-bunting", "x": 800, "y": 480 },
+      { "areaId": "village", "sprite": "fest-ghost-bunting", "x": 680, "y": 568 },
+      { "areaId": "village", "sprite": "fest-ghost-stall", "x": 816, "y": 288 },
+      { "areaId": "village", "sprite": "fest-ghost-prop", "x": 590, "y": 688 },
+      { "areaId": "village", "sprite": "fest-ghost-prop", "x": 424, "y": 576 },
+      { "areaId": "village", "sprite": "fest-ghost-prop2", "x": 472, "y": 448 },
+      { "areaId": "village", "sprite": "fest-ghost-prop2", "x": 904, "y": 456 }
+    ]
+  },
+  {
+    "id": "pudding",
+    "kind": "festival",
+    "name": "Pudding Week",
+    "blurb": "A whole week of pudding, passed round very carefully.",
+    "emblem": "fest-pudding-emblem",
+    "start": { "month": 12, "day": 4 },
+    "days": 7,
+    "game": "pudding",
+    "rewards": { "coins": 8, "seed": "seed-pumpkin", "seeds": 3, "keepsake": "fe-pudding", "frame": "fe-pudding", "backdrop": "fe-pudding", "clothes": "t-fe-pudding" },
+    "dress": [
+      { "areaId": "village", "sprite": "fest-pudding-bunting", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-pudding-bunting", "x": 800, "y": 480 },
+      { "areaId": "village", "sprite": "fest-pudding-bunting", "x": 680, "y": 568 },
+      { "areaId": "village", "sprite": "fest-pudding-stall", "x": 816, "y": 288 },
+      { "areaId": "village", "sprite": "fest-pudding-prop", "x": 590, "y": 688 },
+      { "areaId": "village", "sprite": "fest-pudding-prop", "x": 424, "y": 576 },
+      { "areaId": "village", "sprite": "fest-pudding-prop2", "x": 472, "y": 448 },
+      { "areaId": "village", "sprite": "fest-pudding-prop2", "x": 904, "y": 456 }
+    ]
+  },
+  {
+    "id": "fresh",
+    "kind": "season",
+    "name": "Fresh Time",
+    "blurb": "The village airs its rooms and hangs out green pennants.",
+    "emblem": "fest-sea-fresh",
+    "months": [3, 4, 5],
+    "dress": [
+      { "areaId": "village", "sprite": "fest-sea-fresh", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-sea-fresh", "x": 800, "y": 480 }
+    ]
+  },
+  {
+    "id": "bright",
+    "kind": "season",
+    "name": "Bright Time",
+    "blurb": "Long days, bright pennants and doors left open.",
+    "emblem": "fest-sea-bright",
+    "months": [6, 7, 8],
+    "dress": [
+      { "areaId": "village", "sprite": "fest-sea-bright", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-sea-bright", "x": 800, "y": 480 }
+    ]
+  },
+  {
+    "id": "harvest",
+    "kind": "season",
+    "name": "Harvest Time",
+    "blurb": "Baskets by the doors and amber pennants on the lines.",
+    "emblem": "fest-sea-harvest",
+    "months": [9, 10, 11],
+    "dress": [
+      { "areaId": "village", "sprite": "fest-sea-harvest", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-sea-harvest", "x": 800, "y": 480 }
+    ]
+  },
+  {
+    "id": "cosy",
+    "kind": "season",
+    "name": "Cosy Time",
+    "blurb": "Candles in windows and plum pennants over the porches.",
+    "emblem": "fest-sea-cosy",
+    "months": [12, 1, 2],
+    "dress": [
+      { "areaId": "village", "sprite": "fest-sea-cosy", "x": 576, "y": 448 },
+      { "areaId": "village", "sprite": "fest-sea-cosy", "x": 800, "y": 480 }
+    ]
+  }
+]

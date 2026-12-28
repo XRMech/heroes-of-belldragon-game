@@ -44,11 +44,35 @@
     "source": "family-tumble"
   },
   {
+    "path": "art/things/tumble-gold-peg.png",
+    "source": "family-tumble"
+  },
+  {
     "path": "art/things/tumble-lost-box.png",
     "source": "family-tumble"
   },
   {
     "path": "art/things/tumble-sign.png",
+    "source": "family-tumble"
+  },
+  {
+    "path": "art/things/tumble-talk-iron.png",
+    "source": "family-tumble"
+  },
+  {
+    "path": "art/things/tumble-talk-kettle.png",
+    "source": "family-tumble"
+  },
+  {
+    "path": "art/things/tumble-talk-peg.png",
+    "source": "family-tumble"
+  },
+  {
+    "path": "art/things/tumble-talk-soap.png",
+    "source": "family-tumble"
+  },
+  {
+    "path": "art/things/tumble-talk-sock.png",
     "source": "family-tumble"
   },
   {

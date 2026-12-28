@@ -24,6 +24,16 @@
     "arriveText": "Warm, noisy, and it smells of toast. Very, very well done toast."
   },
   {
+    "id": "kitchen",
+    "name": "Gus's Kitchen",
+    "view": "topdown",
+    "mapFile": "maps/kitchen.json",
+    "music": "audio/music/village.ogg",
+    "safe": true,
+    "inside": "inn",
+    "arriveText": "Pots bubble, the hearth crackles, and Gus is whistling. Quietly."
+  },
+  {
     "id": "shop",
     "name": "The Pedlar's Pack",
     "view": "topdown",

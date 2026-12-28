@@ -1,0 +1,12 @@
+[
+  {
+    "id": "brook-lily-tea",
+    "bench": "kitchen",
+    "name": "Humming Lily Tea",
+    "description": "A cup of lily tea. You hum, and bubbles float up with every note.",
+    "hint": "A humming lily from the brook and a fresh leaf.",
+    "needs": { "brook-lily": 1, "mint": 1 },
+    "makes": { "kind": "dish", "heal": 30, "fizz": "bubbles", "seconds": 90 },
+    "sprite": "brook-craft-lily-tea"
+  }
+]

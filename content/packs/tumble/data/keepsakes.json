@@ -7,5 +7,14 @@
     "place": "shelf",
     "gift": { "towerBest": { "towerId": "tumble-tower", "floor": 10 } },
     "talk": { "line": "Tenth floor! The tiny blocks on the trophy wobble, then stand tall.", "sound": "unlock", "wobble": true }
+  },
+  {
+    "id": "tumble-gold-peg",
+    "name": "Golden Peg",
+    "description": "A shiny golden clothes peg: thirty puzzle stars chalked in the Folding Rooms!",
+    "sprite": "tumble-gold-peg",
+    "place": "shelf",
+    "gift": { "puzzleStars": 30 },
+    "talk": { "line": "The golden peg gives a proud little click. Thirty stars!", "sound": "unlock", "wobble": true }
   }
 ]

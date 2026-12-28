@@ -1,0 +1,65 @@
+[
+  {
+    "id": "village-broompost",
+    "kind": "broompost",
+    "name": "Broom Post",
+    "sprite": "furnishing-broompost",
+    "line": "Hop on, point your broom at a place you've been, and whoosh. Mind the chimneys."
+  },
+  {
+    "id": "meadow-broompost",
+    "kind": "broompost",
+    "name": "Broom Post",
+    "sprite": "furnishing-broompost",
+    "line": "A broom post in a meadow. A bee has parked here. Bees do not need brooms."
+  },
+  {
+    "id": "woods-broompost",
+    "kind": "broompost",
+    "name": "Broom Post",
+    "sprite": "furnishing-broompost",
+    "line": "The owls use this post to dry their socks. Fly anywhere you have already been."
+  },
+  {
+    "id": "fields-broompost",
+    "kind": "broompost",
+    "name": "Broom Post",
+    "sprite": "furnishing-broompost",
+    "line": "A broom post among the haystacks. The scarecrow wishes he had a broom."
+  },
+  {
+    "id": "washday-loop-post",
+    "kind": "flightpost",
+    "name": "Washday Loop",
+    "sprite": "furnishing-flightpost",
+    "line": "A flying course! Hoops, bells and washing lines, in order, then home over the start."
+  },
+  {
+    "id": "dandelion-dash-post",
+    "kind": "flightpost",
+    "name": "Dandelion Dash",
+    "sprite": "furnishing-flightpost",
+    "line": "Dandelion Dash. The fluff counts as a hoop if it goes up your nose. It does not."
+  },
+  {
+    "id": "treetop-weave-post",
+    "kind": "flightpost",
+    "name": "Treetop Weave",
+    "sprite": "furnishing-flightpost",
+    "line": "Treetop Weave. In and out of the branches. The owls are judging."
+  },
+  {
+    "id": "haystack-hurdles-post",
+    "kind": "flightpost",
+    "name": "Haystack Hurdles",
+    "sprite": "furnishing-flightpost",
+    "line": "Haystack Hurdles. The scarecrow keeps the time. He has lost count already."
+  },
+  {
+    "id": "loft-broomrack",
+    "kind": "broomrack",
+    "name": "Broom Rack",
+    "sprite": "furnishing-broomrack",
+    "line": "Every broom you have earned, on its own peg. Choose the one you fly."
+  }
+]

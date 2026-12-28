@@ -1,0 +1,22 @@
+[
+  {
+    "id": "lanes-bs-post-row",
+    "areaId": "lanes-row",
+    "kind": "furnishing",
+    "furnishingId": "lanes-row-broompost",
+    "pos": {
+      "x": 80,
+      "y": 496
+    }
+  },
+  {
+    "id": "lanes-bs-rooftop-pegs",
+    "areaId": "lanes-row",
+    "kind": "furnishing",
+    "furnishingId": "lanes-rooftop-pegs-post",
+    "pos": {
+      "x": 80,
+      "y": 304
+    }
+  }
+]

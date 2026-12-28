@@ -1,7 +1,23 @@
 [
   {
+    "path": "art/brooms/broom-sockbroom.png",
+    "source": "family-brooms"
+  },
+  {
+    "path": "art/furnishings/broompost.png",
+    "source": "family-brooms"
+  },
+  {
+    "path": "art/furnishings/flightpost.png",
+    "source": "family-brooms"
+  },
+  {
     "path": "art/gathers/lanes-line.png",
     "source": "family-lanes"
+  },
+  {
+    "path": "art/gathers/lanes-pegbag.png",
+    "source": "family-garden"
   },
   {
     "path": "art/icons/lanes-sock.png",

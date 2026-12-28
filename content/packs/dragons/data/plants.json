@@ -1,0 +1,14 @@
+[
+  {
+    "id": "dragons-chili",
+    "name": "Dragon Chili",
+    "description": "A warm little bush from Snorehill. Its chilies are toasty. Picks again.",
+    "seed": "dragons-chili-seed",
+    "sprite": "dragons-plant-chili",
+    "stages": [3, 4, 5],
+    "yields": [{ "materialId": "dragons-chili", "min": 2, "max": 3 }],
+    "again": true,
+    "odd": { "chancePct": 25, "line": "A chili puffs a tiny smoke ring at you. Show-off.", "coins": 3 },
+    "pick": "Toasty! The chilies are warm, like a dragon's nose."
+  }
+]

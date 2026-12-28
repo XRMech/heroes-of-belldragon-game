@@ -38,6 +38,30 @@
       }
     }
   },
+  "brook-broom-reedy": {
+    "sheet": "art/brooms/broom-reedy.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
+  "brook-broompost": {
+    "sheet": "art/furnishings/broompost.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "brook-crab": {
     "sheet": "art/monsters/brook-crab.png",
     "frameW": 64,
@@ -105,6 +129,30 @@
       }
     }
   },
+  "brook-craft-lily-tea": {
+    "sheet": "art/garden/brook-lily-tea.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "brook-flightpost": {
+    "sheet": "art/furnishings/flightpost.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "brook-fx-splash": {
     "sheet": "art/fx/brook-fx-splash.png",
     "frameW": 64,
@@ -137,6 +185,18 @@
       "idle": {
         "row": 0,
         "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "brook-plant-lily": {
+    "sheet": "art/garden/plant-brook-lily.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
         "fps": 1
       }
     }

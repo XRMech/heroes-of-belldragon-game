@@ -1,0 +1,32 @@
+[
+  {
+    "id": "dragons-taco",
+    "bench": "kitchen",
+    "name": "Snorehill Taco",
+    "description": "The star of Taco Night: chili, corn and tomato in a toasty shell.",
+    "hint": "A dragon's chili, a cob of every color and a sweet red one.",
+    "needs": { "dragons-chili": 1, "corn": 1, "tomato": 1 },
+    "makes": { "kind": "dish", "heal": 40, "fizz": "giggle", "seconds": 60 },
+    "sprite": "dragons-craft-taco"
+  },
+  {
+    "id": "dragons-salsa",
+    "bench": "kitchen",
+    "name": "Toasty Salsa",
+    "description": "Hot and zippy. Every dragon dips a shell in it on Taco Night.",
+    "hint": "A dragon's chili and two sweet red ones, chopped small.",
+    "needs": { "dragons-chili": 1, "tomato": 2 },
+    "makes": { "kind": "dish", "heal": 25, "fizz": "speedy", "seconds": 60 },
+    "sprite": "dragons-craft-salsa"
+  },
+  {
+    "id": "dragons-nacho-hat",
+    "bench": "workshop",
+    "name": "Nacho Party Hat",
+    "description": "A gift any friend on the green will love. It is shaped like a taco.",
+    "hint": "A toasted shell, a dragon's chili and a puff of cloud.",
+    "needs": { "dragons-shell": 1, "dragons-chili": 1, "cotton": 1 },
+    "makes": { "kind": "gift" },
+    "sprite": "dragons-craft-nacho-hat"
+  }
+]

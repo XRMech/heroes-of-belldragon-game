@@ -2,6 +2,7 @@
   {
     "monsterId": "mossblob",
     "snack": "gel",
+    "dish": "bouncy-buns",
     "run": "bounce",
     "lines": [
       "Boing! Did you see that? I bounced a WHOLE inch!",
@@ -15,6 +16,7 @@
   {
     "monsterId": "grubling",
     "snack": "silk",
+    "dish": "pea-soup",
     "run": "waddle",
     "lines": [
       "I am fierce. I am VERY fierce. Please keep stroking me.",
@@ -28,6 +30,7 @@
   {
     "monsterId": "buzzer",
     "snack": "stinger",
+    "dish": "tomato-soup",
     "run": "zoom",
     "lines": [
       "Bzzz! Sorry about before. I was in a bit of a mood.",
@@ -41,6 +44,7 @@
   {
     "monsterId": "duskwing",
     "snack": "wing",
+    "dish": "peach-pie",
     "run": "flutter",
     "lines": [
       "Good evening! Or morning. I never know. Lovely manners now!",
@@ -54,6 +58,7 @@
   {
     "monsterId": "knotscale",
     "snack": "fang",
+    "dish": "zoom-salad",
     "run": "scurry",
     "lines": [
       "I am untying myself. Slowly. It is going very well.",
@@ -67,6 +72,7 @@
   {
     "monsterId": "snapbloom",
     "snack": "petal",
+    "dish": "rose-cake",
     "run": "nap",
     "lines": [
       "I can WALK now! Slowly. Zzz. Where was I going?",
@@ -80,6 +86,7 @@
   {
     "monsterId": "peeper",
     "snack": "wisp",
+    "dish": "glow-soup",
     "run": "bounce",
     "lines": [
       "I can see EVERYTHING from here. Hello! Hello! Hello!",
@@ -93,6 +100,7 @@
   {
     "monsterId": "burrower",
     "snack": "ore",
+    "dish": "turnip-mash",
     "run": "waddle",
     "lines": [
       "Hello! Up here! No, further up. There. Hello!",
@@ -106,6 +114,7 @@
   {
     "monsterId": "glimmer",
     "snack": "crystal",
+    "dish": "melon-slices",
     "run": "flutter",
     "lines": [
       "I am glowing! Can you tell? I am glowing a bit more!",
@@ -119,6 +128,7 @@
   {
     "monsterId": "straysock",
     "snack": "herb",
+    "dish": "sock-soup",
     "run": "hop",
     "lines": [
       "Hop. Hop. It is so nice and roomy out here! Hop!",

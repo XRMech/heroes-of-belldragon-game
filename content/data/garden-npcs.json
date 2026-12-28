@@ -1,0 +1,74 @@
+[
+  {
+    "id": "gardener",
+    "name": "Granny Mossbottom",
+    "sprite": "npc-gardener",
+    "lines": [
+      "Welcome to my garden, dearie! Plant a seed in any plot. Then wait. Gardening is mostly waiting.",
+      "Water it once yourself, then get a friend to water it too. Plants love a bit of teamwork.",
+      "Seeds? Monsters drop them when you clean them up. The Pedlar sells a few. Socks grow on trees here.",
+      "The turnip will argue with you. Do not argue back. You will lose. I always lose.",
+      "Nothing in my garden ever wilts. It just waits for you, however long you are away.",
+      "Take what you grow to Gus at the inn, or to Orla's craft table in the workshop."
+    ],
+    "lineSets": [
+      {
+        "when": { "flag": "gdh:scarecrow" },
+        "lines": [
+          "That scarecrow tells terrible jokes. The plants grow faster just to get away. Marvelous!",
+          "Plant something slow, dearie. The pumpkin snores, but it is worth the wait."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pan-rack",
+    "name": "Big Pan",
+    "sprite": "thing-pan-rack",
+    "lines": [
+      "CLANG! Sorry. That is just how I say hello. The little pans say ting.",
+      "Flip a pancake in me! Higher! Higher! ...Not on the ceiling. Gus is still cross about that.",
+      "I have cooked a thousand eggs. I have named every one. Eggbert was my favorite."
+    ]
+  },
+  {
+    "id": "herb-bunch",
+    "name": "Hanging Herbs",
+    "sprite": "thing-herb-bunch",
+    "lines": [
+      "We hang upside down to dry. The blood goes to our heads. We do not have heads. Wheee.",
+      "A pinch of us makes any soup smell like a garden. Two pinches and Gus sneezes.",
+      "Shh. The middle one is napping. She has been napping since Tuesday."
+    ]
+  },
+  {
+    "id": "chop-table",
+    "name": "Chopping Table",
+    "sprite": "thing-chop-table",
+    "lines": [
+      "Chop, chop! Well, cut, cut. Gus uses a blunt spoon. Very safe. Very slow.",
+      "Carrot rounds, carrot sticks, carrot stars. A carrot is lots of shapes if you ask nicely.",
+      "Put the things on the stove and press in time. Stir, flip, chop! I clap for every one."
+    ]
+  },
+  {
+    "id": "flour-sack",
+    "name": "Flour Sack",
+    "sprite": "thing-flour-sack",
+    "lines": [
+      "Poof! Sorry. Every time I talk, a little flour comes out. Poof! There it goes again.",
+      "Pancakes, pizza, toast... I am in nearly everything. I am very popular. Poof.",
+      "The pantry is my home. The cheese is my neighbor. He talks about himself a lot."
+    ]
+  },
+  {
+    "id": "big-cheese",
+    "name": "The Big Cheese",
+    "sprite": "thing-big-cheese",
+    "lines": [
+      "I am the big cheese. Everyone says so. Well, I say so. Loudly. Every day.",
+      "These holes? Decoration. Very fancy. Nobody ate them. Nobody would dare.",
+      "Gus cut one wedge from me for a pizza. I was brave. I was so brave."
+    ]
+  }
+]

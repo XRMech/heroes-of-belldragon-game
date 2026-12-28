@@ -2,6 +2,7 @@
   {
     "monsterId": "brook-crab",
     "snack": "brook-shell",
+    "dish": "brook-lily-tea",
     "run": "scurry",
     "lines": [
       "I am going forwards. Look! Sideways! Forwards! Same thing.",

@@ -15,7 +15,8 @@
       "materials": {
         "herb": 3,
         "wood": 3,
-        "gel": 3
+        "gel": 3,
+        "seed-berry": 2
       },
       "treasure": "t-starry-cloak"
     },
@@ -37,7 +38,8 @@
       "materials": {
         "ore": 4,
         "fang": 3,
-        "stinger": 4
+        "stinger": 4,
+        "seed-peach": 1
       },
       "treasure": "t-starry-tights"
     },
@@ -59,7 +61,8 @@
       "materials": {
         "crystal": 2,
         "petal": 3,
-        "ore": 3
+        "ore": 3,
+        "seed-melon": 1
       },
       "treasure": "t-moon-cape"
     },

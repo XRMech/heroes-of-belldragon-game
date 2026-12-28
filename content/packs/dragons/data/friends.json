@@ -2,6 +2,7 @@
   {
     "monsterId": "dragons-sootling",
     "snack": "dragons-pepper",
+    "dish": "dragons-taco",
     "run": "zoom",
     "lines": [
       "Look at my smoke ring! LOOK at it! ...Oh. It has gone. Look at THIS one!",
@@ -15,6 +16,7 @@
   {
     "monsterId": "dragons-zoomling",
     "snack": "stinger",
+    "dish": "dragons-salsa",
     "run": "zoom",
     "lines": [
       "Sorry-sorry-sorry! Late! No wait, I am early. Hello!",

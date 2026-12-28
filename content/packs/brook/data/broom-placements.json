@@ -1,0 +1,22 @@
+[
+  {
+    "id": "brook-bs-post-bank",
+    "areaId": "brook-bank",
+    "kind": "furnishing",
+    "furnishingId": "brook-bank-broompost",
+    "pos": {
+      "x": 112,
+      "y": 400
+    }
+  },
+  {
+    "id": "brook-bs-skim",
+    "areaId": "brook-bank",
+    "kind": "furnishing",
+    "furnishingId": "brook-skim-post",
+    "pos": {
+      "x": 272,
+      "y": 144
+    }
+  }
+]

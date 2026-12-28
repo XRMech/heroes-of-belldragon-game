@@ -1,0 +1,42 @@
+[
+  {
+    "id": "dragons-bs-post-trail",
+    "areaId": "dragons-trail",
+    "kind": "furnishing",
+    "furnishingId": "dragons-trail-broompost",
+    "pos": {
+      "x": 880,
+      "y": 624
+    }
+  },
+  {
+    "id": "dragons-bs-post-nest",
+    "areaId": "dragons-nest",
+    "kind": "furnishing",
+    "furnishingId": "dragons-nest-broompost",
+    "pos": {
+      "x": 528,
+      "y": 560
+    }
+  },
+  {
+    "id": "dragons-bs-gorge-run",
+    "areaId": "dragons-trail",
+    "kind": "furnishing",
+    "furnishingId": "dragons-gorge-run-post",
+    "pos": {
+      "x": 656,
+      "y": 656
+    }
+  },
+  {
+    "id": "dragons-bs-twister",
+    "areaId": "dragons-nest",
+    "kind": "furnishing",
+    "furnishingId": "dragons-twister-post",
+    "pos": {
+      "x": 112,
+      "y": 208
+    }
+  }
+]

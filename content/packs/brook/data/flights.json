@@ -1,0 +1,61 @@
+[
+  {
+    "id": "brook-skim",
+    "name": "Brook Skim",
+    "blurb": "Zig and zag over the brook. Ring the bells and keep your socks dry.",
+    "areaId": "brook-bank",
+    "postId": "brook-skim-post",
+    "start": {
+      "x": 240,
+      "y": 48
+    },
+    "gates": [
+      {
+        "kind": "hoop",
+        "x": 470,
+        "y": 96
+      },
+      {
+        "kind": "bell",
+        "x": 662,
+        "y": 187
+      },
+      {
+        "kind": "hoop",
+        "x": 856,
+        "y": 276
+      },
+      {
+        "kind": "line",
+        "x": 736,
+        "y": 401
+      },
+      {
+        "kind": "hoop",
+        "x": 620,
+        "y": 529
+      },
+      {
+        "kind": "bell",
+        "x": 387,
+        "y": 481
+      },
+      {
+        "kind": "hoop",
+        "x": 152,
+        "y": 437
+      },
+      {
+        "kind": "line",
+        "x": 191,
+        "y": 295
+      }
+    ],
+    "ribbons": {
+      "gold": 14,
+      "silver": 20,
+      "bronze": 26
+    },
+    "level": 2
+  }
+]

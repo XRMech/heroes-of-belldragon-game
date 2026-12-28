@@ -1,0 +1,10 @@
+[
+  {
+    "id": "dragons-broom-tail",
+    "name": "Dragon Tail",
+    "description": "A thank-you from the dragons after Taco Night. Warm to sit on. Not actually a tail.",
+    "sprite": "dragons-broom-dragontail",
+    "trail": "#e8603c",
+    "how": { "from": "story", "when": { "questDone": "dragons-q-feast" } }
+  }
+]

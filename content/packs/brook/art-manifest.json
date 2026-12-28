@@ -1,11 +1,39 @@
 [
   {
+    "path": "art/brooms/broom-reedy.png",
+    "source": "family-brooms"
+  },
+  {
     "path": "art/companions/brook-otter.png",
     "source": "family-brook"
   },
   {
+    "path": "art/furnishings/broompost.png",
+    "source": "family-brooms"
+  },
+  {
+    "path": "art/furnishings/flightpost.png",
+    "source": "family-brooms"
+  },
+  {
     "path": "art/fx/brook-fx-splash.png",
     "source": "family-brook"
+  },
+  {
+    "path": "art/garden/brook-lily-tea.png",
+    "source": "family-garden"
+  },
+  {
+    "path": "art/garden/plant-brook-lily.png",
+    "source": "family-garden"
+  },
+  {
+    "path": "art/icons/brook-lily-seed.png",
+    "source": "family-garden"
+  },
+  {
+    "path": "art/icons/brook-lily.png",
+    "source": "family-garden"
   },
   {
     "path": "art/icons/brook-shell.png",

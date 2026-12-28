@@ -1892,6 +1892,56 @@
           "#c4b59f",
           "#d8d4c0"
         ]
+      },
+      {
+        "id": "carrot",
+        "name": "Carrot Orange",
+        "shades": ["#2b1a16", "#5a3117", "#904b18", "#c56519", "#f07a1a", "#f5a96a"]
+      },
+      {
+        "id": "blush",
+        "name": "Blush Rose",
+        "shades": ["#2b1c22", "#5a3642", "#905466", "#c5728b", "#f08aa8", "#f5b3c6"]
+      },
+      {
+        "id": "iris",
+        "name": "Sky-Iris Blue",
+        "shades": ["#201c29", "#32375c", "#465596", "#5a74d0", "#6a8cff", "#9eb4ff"]
+      },
+      {
+        "id": "sprout",
+        "name": "Sprout Green",
+        "shades": ["#1f211a", "#2e4b26", "#3e7a33", "#4fa940", "#5ccf4a", "#95e089"]
+      },
+      {
+        "id": "glowcap",
+        "name": "Glowcap Lime",
+        "shades": ["#28241a", "#4e5526", "#7a8c33", "#a5c440", "#c8f04a", "#dbf589"]
+      },
+      {
+        "id": "berry",
+        "name": "Giggleberry Purple",
+        "shades": ["#251625", "#42234e", "#64317c", "#853fab", "#a04ad0", "#c189e0"]
+      },
+      {
+        "id": "moonglow",
+        "name": "Moon Melon",
+        "shades": ["#2a2422", "#585542", "#8b8c66", "#bfc48b", "#e8f0a8", "#f0f5c6"]
+      },
+      {
+        "id": "pumpkin",
+        "name": "Pumpkin Spice",
+        "shades": ["#291816", "#512917", "#7e3d18", "#ac5019", "#d0601a", "#e0986a"]
+      },
+      {
+        "id": "corngold",
+        "name": "Corn Gold",
+        "shades": ["#2b2017", "#5a4619", "#90721c", "#c59d1e", "#f0c020", "#f5d66e"]
+      },
+      {
+        "id": "peach",
+        "name": "Fuzzy Peach",
+        "shades": ["#2c1f1f", "#5d4138", "#946955", "#cc9071", "#f8b088", "#faccb2"]
       }
     ]
   },
@@ -2282,6 +2332,56 @@
           "#c4b59f",
           "#d8d4c0"
         ]
+      },
+      {
+        "id": "carrot",
+        "name": "Carrot Orange",
+        "shades": ["#2b1a16", "#5a3117", "#904b18", "#c56519", "#f07a1a", "#f5a96a"]
+      },
+      {
+        "id": "blush",
+        "name": "Blush Rose",
+        "shades": ["#2b1c22", "#5a3642", "#905466", "#c5728b", "#f08aa8", "#f5b3c6"]
+      },
+      {
+        "id": "iris",
+        "name": "Sky-Iris Blue",
+        "shades": ["#201c29", "#32375c", "#465596", "#5a74d0", "#6a8cff", "#9eb4ff"]
+      },
+      {
+        "id": "sprout",
+        "name": "Sprout Green",
+        "shades": ["#1f211a", "#2e4b26", "#3e7a33", "#4fa940", "#5ccf4a", "#95e089"]
+      },
+      {
+        "id": "glowcap",
+        "name": "Glowcap Lime",
+        "shades": ["#28241a", "#4e5526", "#7a8c33", "#a5c440", "#c8f04a", "#dbf589"]
+      },
+      {
+        "id": "berry",
+        "name": "Giggleberry Purple",
+        "shades": ["#251625", "#42234e", "#64317c", "#853fab", "#a04ad0", "#c189e0"]
+      },
+      {
+        "id": "moonglow",
+        "name": "Moon Melon",
+        "shades": ["#2a2422", "#585542", "#8b8c66", "#bfc48b", "#e8f0a8", "#f0f5c6"]
+      },
+      {
+        "id": "pumpkin",
+        "name": "Pumpkin Spice",
+        "shades": ["#291816", "#512917", "#7e3d18", "#ac5019", "#d0601a", "#e0986a"]
+      },
+      {
+        "id": "corngold",
+        "name": "Corn Gold",
+        "shades": ["#2b2017", "#5a4619", "#90721c", "#c59d1e", "#f0c020", "#f5d66e"]
+      },
+      {
+        "id": "peach",
+        "name": "Fuzzy Peach",
+        "shades": ["#2c1f1f", "#5d4138", "#946955", "#cc9071", "#f8b088", "#faccb2"]
       }
     ]
   },

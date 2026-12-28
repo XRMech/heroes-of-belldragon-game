@@ -98,5 +98,33 @@
     "name": "Green Post",
     "sprite": "furnishing-racepost",
     "line": "Friends on the green like a snack, a stroke and a good race. Chalk board's here for the winners!"
+  },
+  {
+    "id": "village-photobooth",
+    "kind": "photobooth",
+    "name": "Click-Clack",
+    "sprite": "furnishing-photo-booth",
+    "line": "Step up, step up! I take pictures of heroes in any pose. Mind the tripod, it bites socks."
+  },
+  {
+    "id": "photo-frame-1",
+    "kind": "photoframe",
+    "name": "Picture Frame",
+    "sprite": "furnishing-photo-frame",
+    "line": "An empty frame. Click-Clack in the village can fill it!"
+  },
+  {
+    "id": "photo-frame-2",
+    "kind": "photoframe",
+    "name": "Picture Frame",
+    "sprite": "furnishing-photo-frame",
+    "line": "An empty frame. Click-Clack in the village can fill it!"
+  },
+  {
+    "id": "photo-frame-3",
+    "kind": "photoframe",
+    "name": "Picture Frame",
+    "sprite": "furnishing-photo-frame",
+    "line": "An empty frame. Click-Clack in the village can fill it!"
   }
 ]

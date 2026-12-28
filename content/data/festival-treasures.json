@@ -1,0 +1,10 @@
+[
+  { "id": "t-fe-lantern", "name": "Lantern Night Cape", "description": "A cape stitched with little lanterns, from the best game of Lantern Night.", "parts": ["cape-fe-lantern"] },
+  { "id": "t-fe-wash", "name": "Great Fresh Wash Scarf", "description": "A scarf with suds and bubbles, from the best game of the Great Fresh Wash.", "parts": ["neck-fe-wash"] },
+  { "id": "t-fe-bell", "name": "Bell's Birthday Hat", "description": "A hat jingling with tiny bells, from the best game of Bell's Birthday.", "parts": ["hat-fe-bell"] },
+  { "id": "t-fe-kite", "name": "Kite Day Skirt", "description": "A skirt of little kites, from the best game of Kite-and-Sheet Day.", "parts": ["bottom-fe-kite"] },
+  { "id": "t-fe-taco", "name": "Taco Moon Apron", "description": "An apron covered in tacos, from the best game of Taco Moon.", "parts": ["extra-fe-taco"] },
+  { "id": "t-fe-turnip", "name": "Turnip Fair Tights", "description": "Tights with turnips all the way down, from the best game of the Turnip Fair.", "parts": ["legs-fe-turnip"] },
+  { "id": "t-fe-ghost", "name": "Sock Ghost Cape", "description": "A cape of tiny sock ghosts, from the best game of Sock Ghost Night.", "parts": ["cape-fe-ghost"] },
+  { "id": "t-fe-pudding", "name": "Pudding Week Top", "description": "A top covered in puddings, from the best game of Pudding Week.", "parts": ["top-fe-pudding"] }
+]

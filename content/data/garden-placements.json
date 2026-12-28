@@ -1,0 +1,18 @@
+[
+  { "id": "plot-village-a1", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-a1", "pos": { "x": 528, "y": 112 } },
+  { "id": "plot-village-a2", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-a2", "pos": { "x": 560, "y": 112 } },
+  { "id": "plot-village-a3", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-a3", "pos": { "x": 592, "y": 112 } },
+  { "id": "plot-village-a4", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-a4", "pos": { "x": 656, "y": 112 } },
+  { "id": "plot-village-a5", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-a5", "pos": { "x": 688, "y": 112 } },
+  { "id": "plot-village-a6", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-a6", "pos": { "x": 720, "y": 112 } },
+  { "id": "plot-village-b1", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-b1", "pos": { "x": 528, "y": 176 } },
+  { "id": "plot-village-b2", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-b2", "pos": { "x": 560, "y": 176 } },
+  { "id": "plot-village-b3", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-b3", "pos": { "x": 592, "y": 176 } },
+  { "id": "plot-village-b4", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-b4", "pos": { "x": 528, "y": 208 } },
+  { "id": "plot-village-b5", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-b5", "pos": { "x": 688, "y": 176 } },
+  { "id": "plot-village-b6", "areaId": "village", "kind": "furnishing", "furnishingId": "plot-b6", "pos": { "x": 720, "y": 176 } },
+  { "id": "say-gardener", "areaId": "village", "kind": "npc-spawn", "npcId": "gardener", "pos": { "x": 688, "y": 272 } },
+  { "id": "stove-inn", "areaId": "kitchen", "kind": "furnishing", "furnishingId": "inn-stove", "pos": { "x": 80, "y": 112 } },
+  { "id": "stove-kitchen-two", "areaId": "kitchen", "kind": "furnishing", "furnishingId": "inn-stove", "pos": { "x": 208, "y": 112 } },
+  { "id": "crafttable-workshop", "areaId": "workshop", "kind": "furnishing", "furnishingId": "workshop-crafttable", "pos": { "x": 480, "y": 176 } }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "rose-vase",
+    "name": "Blush Rose Vase",
+    "description": "Roses from the village garden. They blush pinker when somebody walks in.",
+    "sprite": "keepsake-rose-vase",
+    "place": "shelf",
+    "talk": { "line": "The roses blush. You blush back. Now everybody is pink.", "wobble": true }
+  },
+  {
+    "id": "pumpkin-lantern",
+    "name": "Snoring Lantern",
+    "description": "A pumpkin lantern with a glowcap inside. It snores, very softly.",
+    "sprite": "keepsake-pumpkin-lantern",
+    "place": "floor",
+    "talk": { "line": "Zzz... zzz... *snort*. The lantern flickers, still fast asleep.", "wobble": true }
+  },
+  {
+    "id": "sock-wreath",
+    "name": "Sock Wreath",
+    "description": "A ring of socks from the sock tree. Not one of them matches.",
+    "sprite": "keepsake-sock-wreath",
+    "place": "wall"
+  },
+  {
+    "id": "corn-dolly",
+    "name": "Corn Dolly",
+    "description": "A little doll woven of wheat and corn. She looks very wise.",
+    "sprite": "keepsake-corn-dolly",
+    "place": "shelf",
+    "talk": { "line": "The corn dolly says nothing. Wisely.", "wobble": true }
+  }
+]

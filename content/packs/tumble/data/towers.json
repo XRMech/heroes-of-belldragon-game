@@ -203,6 +203,30 @@
       {
         "areaId": "tumble-p-seesaw-lift",
         "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-runaway",
+        "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-cheeky-bells",
+        "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-sock-muddle",
+        "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-hop-lever",
+        "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-quick-feet",
+        "kind": "puzzle"
+      },
+      {
+        "areaId": "tumble-p-crank-plate",
+        "kind": "puzzle"
       }
     ],
     "bossEvery": 5,

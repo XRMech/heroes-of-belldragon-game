@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 21,
   "startAreaId": "village",
   "weapons": ["data/weapons.json"],
   "forms": ["data/forms-first.json", "data/forms-made.json"],
@@ -8,25 +8,55 @@
   "companions": ["data/companions.json"],
   "monsters": ["data/monsters.json", "data/monsters-guards.json", "data/after-bell-monsters.json"],
   "guards": ["data/guards.json"],
-  "materials": ["data/materials.json", "data/after-bell-materials.json"],
+  "materials": [
+    "data/materials.json",
+    "data/after-bell-materials.json",
+    "data/garden-materials.json"
+  ],
   "gathers": ["data/gathers.json", "data/after-bell-gathers.json"],
-  "npcs": ["data/npcs.json", "data/after-bell-npcs.json"],
+  "npcs": [
+    "data/npcs.json",
+    "data/after-bell-npcs.json",
+    "data/garden-npcs.json"
+  ],
   "quests": ["data/quests.json", "data/after-bell-quests.json"],
   "areas": ["data/areas.json"],
-  "placements": ["data/placements.json", "data/after-bell-placements.json"],
+  "placements": [
+    "data/placements.json",
+    "data/after-bell-placements.json",
+    "data/garden-placements.json",
+    "data/broom-placements.json",
+    "data/festival-placements.json"
+  ],
   "items": ["data/items.json"],
   "shops": ["data/shops.json"],
-  "furnishings": ["data/furnishings.json", "data/after-bell-furnishings.json"],
+  "furnishings": [
+    "data/furnishings.json",
+    "data/after-bell-furnishings.json",
+    "data/garden-furnishings.json",
+    "data/broom-furnishings.json",
+    "data/festival-furnishings.json"
+  ],
   "notes": ["data/notes.json"],
   "bonks": ["data/bonks.json"],
   "pals": ["data/pals.json"],
-  "parts": ["data/parts.json"],
+  "parts": ["data/parts.json", "data/festival-parts.json"],
   "ramps": ["data/ramps.json"],
   "animals": ["data/animals.json"],
-  "treasures": ["data/treasures.json"],
+  "treasures": ["data/treasures.json", "data/garden-treasures.json", "data/festival-treasures.json"],
   "potions": ["data/potions.json"],
-  "keepsakes": ["data/keepsakes.json", "data/after-bell-keepsakes.json"],
+  "keepsakes": [
+    "data/keepsakes.json",
+    "data/after-bell-keepsakes.json",
+    "data/garden-keepsakes.json",
+    "data/festival-keepsakes.json"
+  ],
   "friends": ["data/friends.json"],
+  "plants": ["data/plants.json"],
+  "crafts": ["data/crafts.json"],
+  "brooms": ["data/brooms.json"],
+  "flights": ["data/flights.json"],
+  "festivals": ["data/festivals.json"],
   "credits": ["data/credits.json", "data/credits-lpc.json", "data/credits-assets.json"],
   "sprites": "data/sprites.json",
   "sounds": "data/sounds.json"

@@ -1,0 +1,276 @@
+[
+  {
+    "id": "seed-carrot",
+    "name": "Carrot Seeds",
+    "icon": "art/icons/seed-carrot.png",
+    "description": "Tiny orange seeds. Plant them and they grow up fast. Carrots are in a hurry.",
+    "sell": 1,
+    "buy": 4
+  },
+  {
+    "id": "seed-pea",
+    "name": "Puff Pea Seeds",
+    "icon": "art/icons/seed-pea.png",
+    "description": "Round green seeds that roll away if you look at them too hard.",
+    "sell": 1,
+    "buy": 4
+  },
+  {
+    "id": "seed-wheat",
+    "name": "Tickle Wheat Seeds",
+    "icon": "art/icons/seed-wheat.png",
+    "description": "Golden grains. They tickle your palm. Gus wants the flour.",
+    "sell": 1,
+    "buy": 4
+  },
+  {
+    "id": "seed-mint",
+    "name": "Teapot Mint Seeds",
+    "icon": "art/icons/seed-mint.png",
+    "description": "They smell of tea already. Very keen seeds.",
+    "sell": 1,
+    "buy": 5
+  },
+  {
+    "id": "seed-bell",
+    "name": "Bell-Flower Seeds",
+    "icon": "art/icons/seed-bell.png",
+    "description": "Shake the packet: ting-a-ling. Even the seeds ring.",
+    "sell": 2
+  },
+  {
+    "id": "seed-turnip",
+    "name": "Turnip Seeds",
+    "icon": "art/icons/seed-turnip.png",
+    "description": "The packet says ARGUING TURNIP. The seeds already disagree about it.",
+    "sell": 2
+  },
+  {
+    "id": "seed-tomato",
+    "name": "Honey Tomato Seeds",
+    "icon": "art/icons/seed-tomato.png",
+    "description": "Sticky little seeds that smell of honey. Bees follow you home.",
+    "sell": 2
+  },
+  {
+    "id": "seed-berry",
+    "name": "Giggleberry Seeds",
+    "icon": "art/icons/seed-berry.png",
+    "description": "Purple seeds that snicker in the dark.",
+    "sell": 2
+  },
+  {
+    "id": "seed-pepper",
+    "name": "Sneezepepper Seeds",
+    "icon": "art/icons/seed-pepper.png",
+    "description": "Do not sniff the packet. Too late. Bless you.",
+    "sell": 2
+  },
+  {
+    "id": "seed-corn",
+    "name": "Rainbow Corn Seeds",
+    "icon": "art/icons/seed-corn.png",
+    "description": "Every kernel is a different color. They argue about which is best.",
+    "sell": 2
+  },
+  {
+    "id": "seed-rose",
+    "name": "Blush Rose Seeds",
+    "icon": "art/icons/seed-rose.png",
+    "description": "Pink seeds that go pinker when you say something nice.",
+    "sell": 2
+  },
+  {
+    "id": "seed-cotton",
+    "name": "Cloud Cotton Seeds",
+    "icon": "art/icons/seed-cotton.png",
+    "description": "Fluffy seeds. Hold on tight or they float off.",
+    "sell": 2
+  },
+  {
+    "id": "seed-glowcap",
+    "name": "Glowcap Spores",
+    "icon": "art/icons/seed-glowcap.png",
+    "description": "A pinch of glowing dust. A mushroom is in there somewhere.",
+    "sell": 2
+  },
+  {
+    "id": "seed-iris",
+    "name": "Sky-Iris Bulb",
+    "icon": "art/icons/seed-iris.png",
+    "description": "A little bulb as blue as a summer sky. Smells of rain.",
+    "sell": 2
+  },
+  {
+    "id": "seed-peach",
+    "name": "Peach Stone",
+    "icon": "art/icons/seed-peach.png",
+    "description": "A wrinkly stone with a whole fuzzy tree folded up inside.",
+    "sell": 2
+  },
+  {
+    "id": "seed-sock",
+    "name": "Sock Tree Seed",
+    "icon": "art/icons/seed-sock.png",
+    "description": "It looks a lot like a balled-up sock. It IS a seed. Probably.",
+    "sell": 2
+  },
+  {
+    "id": "seed-melon",
+    "name": "Moon Melon Seeds",
+    "icon": "art/icons/seed-melon.png",
+    "description": "Pale seeds that glow a little at bedtime.",
+    "sell": 2
+  },
+  {
+    "id": "seed-pumpkin",
+    "name": "Snore Pumpkin Seeds",
+    "icon": "art/icons/seed-pumpkin.png",
+    "description": "Big flat seeds. If you listen closely, one is snoring.",
+    "sell": 2
+  },
+  {
+    "id": "carrot",
+    "name": "Sunny Carrot",
+    "icon": "art/icons/carrot.png",
+    "description": "Crunchy and bright. Grew up so fast it forgot to stop smiling.",
+    "sell": 1,
+    "essence": "crunchy"
+  },
+  {
+    "id": "peapod",
+    "name": "Puff Pea Pod",
+    "icon": "art/icons/peapod.png",
+    "description": "Press it and the peas go pff! one by one.",
+    "sell": 1,
+    "essence": "leafy"
+  },
+  {
+    "id": "wheat",
+    "name": "Tickle Wheat",
+    "icon": "art/icons/wheat.png",
+    "description": "A golden bundle. It giggles when the wind blows.",
+    "sell": 1,
+    "essence": "leafy"
+  },
+  {
+    "id": "mint",
+    "name": "Teapot Mint",
+    "icon": "art/icons/mint.png",
+    "description": "Smells so fresh your nose says thank you.",
+    "sell": 1,
+    "essence": "leafy"
+  },
+  {
+    "id": "bellbloom",
+    "name": "Bell Bloom",
+    "icon": "art/icons/bellbloom.png",
+    "description": "A flower shaped like a bell. Ding! It does that.",
+    "sell": 1,
+    "essence": "sparkly"
+  },
+  {
+    "id": "turnip",
+    "name": "Arguing Turnip",
+    "icon": "art/icons/turnip.png",
+    "description": "It says it is a radish. It is not a radish.",
+    "sell": 1,
+    "essence": "crunchy"
+  },
+  {
+    "id": "tomato",
+    "name": "Honey Tomato",
+    "icon": "art/icons/tomato.png",
+    "description": "Round, red and sweet as honey. Squishy if sat on.",
+    "sell": 1,
+    "essence": "gooey"
+  },
+  {
+    "id": "giggleberry",
+    "name": "Giggleberry",
+    "icon": "art/icons/giggleberry.png",
+    "description": "Eat one and try not to laugh. You can't.",
+    "sell": 1,
+    "essence": "zingy"
+  },
+  {
+    "id": "sneezepepper",
+    "name": "Sneezepepper",
+    "icon": "art/icons/sneezepepper.png",
+    "description": "Hot, small and very sneezy. A-a-a-CHOO.",
+    "sell": 1,
+    "essence": "zingy"
+  },
+  {
+    "id": "corn",
+    "name": "Rainbow Corn",
+    "icon": "art/icons/corn.png",
+    "description": "A cob of every color. Pops into rainbow popcorn.",
+    "sell": 1,
+    "essence": "sparkly"
+  },
+  {
+    "id": "rose",
+    "name": "Blush Rose",
+    "icon": "art/icons/rose.png",
+    "description": "A pink rose that blushes when you smell it.",
+    "sell": 1,
+    "essence": "leafy"
+  },
+  {
+    "id": "cotton",
+    "name": "Cloud Cotton",
+    "icon": "art/icons/cotton.png",
+    "description": "Soft as a cloud and nearly as floaty.",
+    "sell": 1,
+    "essence": "fluffy"
+  },
+  {
+    "id": "glowcap",
+    "name": "Glowcap",
+    "icon": "art/icons/glowcap.png",
+    "description": "A mushroom that glows like a nightlight. It is shy about it.",
+    "sell": 1,
+    "essence": "sparkly"
+  },
+  {
+    "id": "iris",
+    "name": "Sky-Iris",
+    "icon": "art/icons/iris.png",
+    "description": "A blue flower that smells like the sky after rain.",
+    "sell": 1,
+    "essence": "sparkly"
+  },
+  {
+    "id": "peach",
+    "name": "Fuzzy Peach",
+    "icon": "art/icons/peach.png",
+    "description": "So fuzzy it needs a haircut. So sweet it doesn't matter.",
+    "sell": 1,
+    "essence": "fluffy"
+  },
+  {
+    "id": "sockfruit",
+    "name": "Sock Fruit",
+    "icon": "art/icons/sockfruit.png",
+    "description": "It grew on a tree. It is a sock. It is clean. Nobody knows how.",
+    "sell": 1,
+    "essence": "fluffy"
+  },
+  {
+    "id": "moonmelon",
+    "name": "Moon Melon",
+    "icon": "art/icons/moonmelon.png",
+    "description": "A big pale melon that glows at night. Juicy all the way through.",
+    "sell": 1,
+    "essence": "gooey"
+  },
+  {
+    "id": "pumpkin",
+    "name": "Snore Pumpkin",
+    "icon": "art/icons/pumpkin.png",
+    "description": "A huge orange pumpkin. Still a bit sleepy.",
+    "sell": 1,
+    "essence": "crunchy"
+  }
+]

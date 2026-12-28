@@ -4,6 +4,11 @@
     "areaId": "tumble-p-two-baskets",
     "name": "Two Baskets",
     "hint": "Push a basket onto each plate.",
+    "help": "Each basket goes straight up its own little lane. Stand below it and lean.",
+    "par": {
+      "seconds": 25,
+      "pushes": 6
+    },
     "pieces": [
       {
         "id": "plate-a",
@@ -49,6 +54,10 @@
     "areaId": "tumble-p-far-bells",
     "name": "The Far Bells",
     "hint": "Ring both bells within a beat of each other.",
+    "help": "Leave your friend by one bell, then bonk the other one.",
+    "par": {
+      "seconds": 20
+    },
     "pieces": [
       {
         "id": "bell-a",
@@ -81,6 +90,10 @@
     "areaId": "tumble-p-heavy-plate",
     "name": "The Heavy Plate",
     "hint": "This plate is heavy work. It needs two standing on it.",
+    "help": "Stand on it and say Stay, then stay on it yourself.",
+    "par": {
+      "seconds": 15
+    },
     "pieces": [
       {
         "id": "plate",
@@ -107,6 +120,10 @@
     "areaId": "tumble-p-crank-gate",
     "name": "The Crank Gate",
     "hint": "Keep the crank turning and step on the plate past the gate.",
+    "help": "Say Stay two steps from the crank: your friend turns it while you go.",
+    "par": {
+      "seconds": 20
+    },
     "pieces": [
       {
         "id": "crank",
@@ -148,6 +165,10 @@
     "areaId": "tumble-p-sock-sort",
     "name": "Sock Sorting",
     "hint": "Hold the plate to open the sock line, then peg each sock to its color.",
+    "help": "Your friend holds the plate. Talk to each sock until it matches the dot below it.",
+    "par": {
+      "seconds": 40
+    },
     "pieces": [
       {
         "id": "plate",
@@ -206,6 +227,10 @@
     "areaId": "tumble-p-seesaw-lift",
     "name": "The Seesaw Lift",
     "hint": "Sit one on each end of the seesaw and the lift comes down.",
+    "help": "Sit on one seat and say Stay, then walk over to the other seat.",
+    "par": {
+      "seconds": 15
+    },
     "pieces": [
       {
         "id": "seesaw",
@@ -230,10 +255,276 @@
     "again": true
   },
   {
+    "id": "tumble-p-runaway",
+    "areaId": "tumble-p-runaway",
+    "name": "The Runaway Basket",
+    "hint": "This basket has wheels and no brakes. It rolls until it bumps into something!",
+    "help": "Roll it to the right wall first, then up. The little wall stops it on the plate.",
+    "par": {
+      "seconds": 15,
+      "pushes": 2
+    },
+    "pieces": [
+      {
+        "id": "trolley",
+        "kind": "block",
+        "look": "trolley",
+        "slide": true,
+        "col": 4,
+        "row": 10
+      },
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 20,
+        "row": 6
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 3,
+        "row": 13
+      }
+    ],
+    "goal": [
+      "plate"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-p-cheeky-bells",
+    "areaId": "tumble-p-cheeky-bells",
+    "name": "The Cheeky Bells",
+    "hint": "Bonk one bell and the other one answers! Both must ring at once.",
+    "help": "Leave your friend by the same bell you bonk.",
+    "par": {
+      "seconds": 20
+    },
+    "pieces": [
+      {
+        "id": "bell-a",
+        "kind": "bell",
+        "group": "pair",
+        "answers": "bell-b",
+        "col": 2,
+        "row": 6
+      },
+      {
+        "id": "bell-b",
+        "kind": "bell",
+        "group": "pair",
+        "answers": "bell-a",
+        "col": 19,
+        "row": 6
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 10,
+        "row": 11
+      }
+    ],
+    "goal": [
+      "bell-a"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-p-sock-muddle",
+    "areaId": "tumble-p-sock-muddle",
+    "name": "The Sock Muddle",
+    "hint": "Turn a sock and its neighbor wiggles too! Get every sock to its color.",
+    "help": "The middle sock moves every time. Try the two end socks, once each.",
+    "par": {
+      "seconds": 40
+    },
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 4,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "plate"
+        ],
+        "col": 10,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "sock-1",
+        "kind": "sock",
+        "colors": 3,
+        "turns": [
+          "sock-2"
+        ],
+        "col": 6,
+        "row": 2
+      },
+      {
+        "id": "sock-2",
+        "kind": "sock",
+        "colors": 3,
+        "turns": [
+          "sock-1",
+          "sock-3"
+        ],
+        "col": 11,
+        "row": 2
+      },
+      {
+        "id": "sock-3",
+        "kind": "sock",
+        "colors": 3,
+        "turns": [
+          "sock-2"
+        ],
+        "col": 16,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 15,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "sock-1=1",
+      "sock-2=2",
+      "sock-3=1"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-p-hop-lever",
+    "areaId": "tumble-p-hop-lever",
+    "name": "Hop and Flip",
+    "hint": "Hop to the island and flip the lever while someone stands on the plate.",
+    "help": "Press Jump while you walk to hop the water. Leave your friend on the plate first.",
+    "par": {
+      "seconds": 25
+    },
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 5,
+        "row": 9
+      },
+      {
+        "id": "lever",
+        "kind": "lever",
+        "col": 15,
+        "row": 5
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 3,
+        "row": 12
+      }
+    ],
+    "goal": [
+      "lever",
+      "plate"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-p-quick-feet",
+    "areaId": "tumble-p-quick-feet",
+    "name": "Quick Feet",
+    "hint": "The plate stays down a moment after you step off. Run for the gate!",
+    "help": "Step on, step off and dash through. Or have your friend wait on the plate.",
+    "par": {
+      "seconds": 10
+    },
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "linger": 90,
+        "col": 11,
+        "row": 7
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "plate"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "latch",
+        "kind": "plate",
+        "hold": false,
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 16,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "latch"
+    ],
+    "again": true
+  },
+  {
+    "id": "tumble-p-crank-plate",
+    "areaId": "tumble-p-crank-plate",
+    "name": "Crank and Plate",
+    "hint": "The crank must turn while the plate is held. Two jobs, one moment!",
+    "help": "Say Stay near the crank, then run and stand on the plate.",
+    "par": {
+      "seconds": 15
+    },
+    "pieces": [
+      {
+        "id": "crank",
+        "kind": "crank",
+        "col": 4,
+        "row": 4
+      },
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 17,
+        "row": 8
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 3,
+        "row": 11
+      }
+    ],
+    "goal": [
+      "crank",
+      "plate"
+    ],
+    "again": true
+  },
+  {
     "id": "tumble-fold-1",
     "areaId": "tumble-fold-1",
     "name": "Stand Here",
     "hint": "Stand on the plate and the gate opens. Tell your friend to stay on it, then go!",
+    "help": "Stand on the plate and press Talk: your friend stays there. Now walk to the gate.",
+    "par": {
+      "seconds": 30
+    },
     "pieces": [
       {
         "id": "plate",
@@ -280,6 +571,11 @@
     "areaId": "tumble-fold-2",
     "name": "Push the Basket",
     "hint": "Lean on the basket to push it onto the plate. Stuck? Pull the reset lever.",
+    "help": "Walk into the basket and keep going: it slides one tile. Line it up with the plate.",
+    "par": {
+      "seconds": 45,
+      "pushes": 7
+    },
     "pieces": [
       {
         "id": "plate",
@@ -332,6 +628,10 @@
     "areaId": "tumble-fold-3",
     "name": "Two Bells, One Ding",
     "hint": "Both bells must ring at once. Leave your friend by one bell and bonk the other!",
+    "help": "Your friend rings a bell it stands beside when the other one rings. Bonk the far one.",
+    "par": {
+      "seconds": 40
+    },
     "pieces": [
       {
         "id": "bell-a",
@@ -385,6 +685,10 @@
     "areaId": "tumble-fold-4",
     "name": "Keep It Turning",
     "hint": "The gate opens only while the crank turns. Hold Talk on it, or leave a friend there.",
+    "help": "Say Stay two steps from the crank: your friend trots over and turns it for you.",
+    "par": {
+      "seconds": 30
+    },
     "pieces": [
       {
         "id": "crank",
@@ -430,6 +734,10 @@
     "areaId": "tumble-fold-5",
     "name": "Peg the Socks",
     "hint": "Peg each sock to the color under it. The plate opens the sock room.",
+    "help": "Talk to a sock to change its color. Match the little color dot below each one.",
+    "par": {
+      "seconds": 60
+    },
     "pieces": [
       {
         "id": "plate",
@@ -508,6 +816,11 @@
     "areaId": "tumble-fold-6",
     "name": "The Seesaw",
     "hint": "The seesaw needs weight on both seats. A friend on one, the basket on the other?",
+    "help": "Push the basket onto the right-hand seat, then leave your friend on the other.",
+    "par": {
+      "seconds": 45,
+      "pushes": 3
+    },
     "pieces": [
       {
         "id": "seesaw",
@@ -564,6 +877,10 @@
     "areaId": "tumble-fold-7",
     "name": "The Washing Line",
     "hint": "One holds the washing line by its post, one crosses. The lever is over the water.",
+    "help": "Leave your friend at the post: the line drops so you can cross to the lever.",
+    "par": {
+      "seconds": 45
+    },
     "pieces": [
       {
         "id": "post",
@@ -627,6 +944,11 @@
     "areaId": "tumble-fold-8",
     "name": "The Grand Fold",
     "hint": "Everything at once! Plates, a lever, two bells. Stay, come, stay again.",
+    "help": "Crate on the far plate, friend on the near one, then the lever, then the bells.",
+    "par": {
+      "seconds": 120,
+      "pushes": 6
+    },
     "pieces": [
       {
         "id": "plate-a",
@@ -722,10 +1044,705 @@
     }
   },
   {
+    "id": "tumble-fold-9",
+    "areaId": "tumble-fold-9",
+    "name": "Wheee!",
+    "hint": "This basket has wheels! Push it once and wheee, off it rolls until it bumps.",
+    "help": "It only stops when it hits something. Which wall would stop it on the plate?",
+    "par": {
+      "seconds": 40,
+      "pushes": 2
+    },
+    "pieces": [
+      {
+        "id": "trolley",
+        "kind": "block",
+        "look": "trolley",
+        "slide": true,
+        "col": 5,
+        "row": 10
+      },
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 20,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "plate"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 3,
+        "row": 13
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 18,
+      "materials": {
+        "gel": 2
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-10",
+    "areaId": "tumble-fold-10",
+    "name": "The Bell That Answers Back",
+    "hint": "These bells are cheeky. Bonk one and the OTHER one rings!",
+    "help": "Both must ring together. Try leaving your friend right by the bell you bonk.",
+    "par": {
+      "seconds": 40
+    },
+    "pieces": [
+      {
+        "id": "bell-a",
+        "kind": "bell",
+        "group": "pair",
+        "answers": "bell-b",
+        "col": 2,
+        "row": 7
+      },
+      {
+        "id": "bell-b",
+        "kind": "bell",
+        "group": "pair",
+        "answers": "bell-a",
+        "col": 19,
+        "row": 7
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "bell-a"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 10,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 18,
+      "materials": {
+        "petal": 2
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-11",
+    "areaId": "tumble-fold-11",
+    "name": "Socks That Sort Themselves",
+    "hint": "These socks sort themselves, all wrong! Turn one and its neighbor wiggles too.",
+    "help": "The middle sock moves every time. Try turning only the socks at the ends.",
+    "par": {
+      "seconds": 60
+    },
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 5,
+        "row": 8
+      },
+      {
+        "id": "sock-gate",
+        "kind": "door",
+        "when": [
+          "plate"
+        ],
+        "col": 16,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "sock-1",
+        "kind": "sock",
+        "colors": 3,
+        "turns": [
+          "sock-2"
+        ],
+        "col": 14,
+        "row": 2
+      },
+      {
+        "id": "sock-2",
+        "kind": "sock",
+        "colors": 3,
+        "turns": [
+          "sock-1",
+          "sock-3"
+        ],
+        "col": 17,
+        "row": 2
+      },
+      {
+        "id": "sock-3",
+        "kind": "sock",
+        "colors": 3,
+        "turns": [
+          "sock-2"
+        ],
+        "col": 20,
+        "row": 2
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "sock-1=1",
+          "sock-2=2",
+          "sock-3=1"
+        ],
+        "col": 7,
+        "row": 5,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 4,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 16,
+        "row": 10
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 20,
+      "materials": {
+        "lanes-sock": 2
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-12",
+    "areaId": "tumble-fold-12",
+    "name": "Hop to It",
+    "hint": "The lever is on an island! Hop over the water: press Jump while you walk.",
+    "help": "The gate wants the lever AND the plate. Who stays on the plate while you hop?",
+    "par": {
+      "seconds": 45
+    },
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 5,
+        "row": 11
+      },
+      {
+        "id": "lever",
+        "kind": "lever",
+        "col": 17,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "lever",
+          "plate"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 3,
+        "row": 13
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 20,
+      "materials": {
+        "wing": 2
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-13",
+    "areaId": "tumble-fold-13",
+    "name": "Run For It!",
+    "hint": "This plate stays down a little while after you step off. How fast can you run?",
+    "help": "Step on, step off, and run straight for the gate. Or have your friend wait there.",
+    "par": {
+      "seconds": 15
+    },
+    "pieces": [
+      {
+        "id": "plate",
+        "kind": "plate",
+        "linger": 120,
+        "col": 14,
+        "row": 8
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "plate"
+        ],
+        "col": 10,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 10,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 3,
+        "row": 12
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 16,
+      "materials": {
+        "silk": 1
+      }
+    }
+  },
+  {
+    "id": "tumble-fold-14",
+    "areaId": "tumble-fold-14",
+    "name": "The Big Wash",
+    "hint": "A big room for two! Crank, lever, rolling basket, cheeky bells. One thing at a time.",
+    "help": "Friend turns the crank. Cross, pull the lever so it can follow, then roll the basket.",
+    "par": {
+      "seconds": 150,
+      "pushes": 3
+    },
+    "pieces": [
+      {
+        "id": "crank",
+        "kind": "crank",
+        "col": 4,
+        "row": 15
+      },
+      {
+        "id": "bridge",
+        "kind": "door",
+        "look": "bridge",
+        "when": [
+          "crank"
+        ],
+        "col": 8,
+        "row": 13,
+        "w": 2
+      },
+      {
+        "id": "lever",
+        "kind": "lever",
+        "col": 24,
+        "row": 11
+      },
+      {
+        "id": "back-door",
+        "kind": "door",
+        "when": [
+          "lever"
+        ],
+        "col": 20,
+        "row": 13,
+        "w": 2
+      },
+      {
+        "id": "trolley",
+        "kind": "block",
+        "look": "trolley",
+        "slide": true,
+        "col": 6,
+        "row": 10
+      },
+      {
+        "id": "plate",
+        "kind": "plate",
+        "col": 28,
+        "row": 8
+      },
+      {
+        "id": "hall-door",
+        "kind": "door",
+        "when": [
+          "plate"
+        ],
+        "col": 14,
+        "row": 7,
+        "w": 2
+      },
+      {
+        "id": "bell-a",
+        "kind": "bell",
+        "group": "pair",
+        "answers": "bell-b",
+        "col": 1,
+        "row": 5
+      },
+      {
+        "id": "bell-b",
+        "kind": "bell",
+        "group": "pair",
+        "answers": "bell-a",
+        "col": 28,
+        "row": 5
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "bell-a"
+        ],
+        "col": 14,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 13,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 6,
+        "row": 17
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 40,
+      "materials": {
+        "crystal": 1,
+        "silk": 2
+      },
+      "clothes": "t-glitter-blouse"
+    }
+  },
+  {
+    "id": "tumble-fold-15",
+    "areaId": "tumble-fold-15",
+    "name": "The Great Sock Sort",
+    "hint": "Two plates, an island lever and the muddliest socks of all. Better with a friend!",
+    "help": "Roll the basket into the corner plate. Hop for the lever. Then count sock wiggles.",
+    "par": {
+      "seconds": 180,
+      "pushes": 2
+    },
+    "pieces": [
+      {
+        "id": "trolley",
+        "kind": "block",
+        "look": "trolley",
+        "slide": true,
+        "col": 5,
+        "row": 16
+      },
+      {
+        "id": "plate-a",
+        "kind": "plate",
+        "col": 10,
+        "row": 15
+      },
+      {
+        "id": "plate-b",
+        "kind": "plate",
+        "col": 28,
+        "row": 18
+      },
+      {
+        "id": "middle-door",
+        "kind": "door",
+        "when": [
+          "plate-a",
+          "plate-b"
+        ],
+        "col": 8,
+        "row": 13,
+        "w": 2
+      },
+      {
+        "id": "lever",
+        "kind": "lever",
+        "col": 22,
+        "row": 10
+      },
+      {
+        "id": "sock-door",
+        "kind": "door",
+        "when": [
+          "lever"
+        ],
+        "col": 14,
+        "row": 8,
+        "w": 2
+      },
+      {
+        "id": "back-door",
+        "kind": "door",
+        "when": [
+          "lever"
+        ],
+        "col": 20,
+        "row": 13,
+        "w": 2
+      },
+      {
+        "id": "sock-1",
+        "kind": "sock",
+        "colors": 3,
+        "turns": [
+          "sock-2"
+        ],
+        "col": 5,
+        "row": 6
+      },
+      {
+        "id": "sock-2",
+        "kind": "sock",
+        "colors": 3,
+        "turns": [
+          "sock-1",
+          "sock-3"
+        ],
+        "col": 13,
+        "row": 6
+      },
+      {
+        "id": "sock-3",
+        "kind": "sock",
+        "colors": 3,
+        "turns": [
+          "sock-2"
+        ],
+        "col": 21,
+        "row": 6
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "sock-1=2",
+          "sock-2=0",
+          "sock-3=1"
+        ],
+        "col": 14,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 13,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 21,
+        "row": 17
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 40,
+      "materials": {
+        "lanes-sock": 3,
+        "petal": 2
+      },
+      "clothes": "t-coral"
+    }
+  },
+  {
+    "id": "tumble-fold-16",
+    "areaId": "tumble-fold-16",
+    "name": "The Grand Finale",
+    "hint": "The last room! The big plate needs two at once. After that, crank, lever and bells.",
+    "help": "Both on the big plate. Friend turns the crank, you pull the lever, then ring together.",
+    "par": {
+      "seconds": 150
+    },
+    "pieces": [
+      {
+        "id": "big-plate",
+        "kind": "plate",
+        "look": "big",
+        "need": 2,
+        "hold": false,
+        "col": 10,
+        "row": 16
+      },
+      {
+        "id": "middle-door",
+        "kind": "door",
+        "when": [
+          "big-plate"
+        ],
+        "col": 8,
+        "row": 13,
+        "w": 2
+      },
+      {
+        "id": "crank",
+        "kind": "crank",
+        "col": 4,
+        "row": 10
+      },
+      {
+        "id": "bridge",
+        "kind": "door",
+        "look": "bridge",
+        "when": [
+          "crank"
+        ],
+        "col": 14,
+        "row": 10,
+        "h": 2
+      },
+      {
+        "id": "lever",
+        "kind": "lever",
+        "col": 23,
+        "row": 10
+      },
+      {
+        "id": "west-door",
+        "kind": "door",
+        "when": [
+          "lever"
+        ],
+        "col": 7,
+        "row": 7,
+        "w": 2
+      },
+      {
+        "id": "east-door",
+        "kind": "door",
+        "when": [
+          "lever"
+        ],
+        "col": 20,
+        "row": 7,
+        "w": 2
+      },
+      {
+        "id": "bell-a",
+        "kind": "bell",
+        "group": "pair",
+        "col": 1,
+        "row": 5
+      },
+      {
+        "id": "bell-b",
+        "kind": "bell",
+        "group": "pair",
+        "col": 28,
+        "row": 5
+      },
+      {
+        "id": "gate",
+        "kind": "door",
+        "when": [
+          "bell-a"
+        ],
+        "col": 14,
+        "row": 4,
+        "w": 2
+      },
+      {
+        "id": "chest",
+        "kind": "chest",
+        "col": 13,
+        "row": 2
+      },
+      {
+        "id": "reset",
+        "kind": "reset",
+        "col": 5,
+        "row": 18
+      }
+    ],
+    "goal": [
+      "chest"
+    ],
+    "reward": {
+      "coins": 50,
+      "materials": {
+        "crystal": 2
+      },
+      "clothes": "t-amethyst"
+    }
+  },
+  {
     "id": "tumble-hedge-room",
     "areaId": "tumble-hedge-room",
     "name": "The Hedge Chamber",
     "hint": "Two plates, one gate. Who stands, and what gets pushed?",
+    "help": "Push the basket onto one plate and leave your friend on the other.",
+    "par": {
+      "seconds": 50,
+      "pushes": 8
+    },
     "pieces": [
       {
         "id": "plate-a",
@@ -786,6 +1803,10 @@
     "areaId": "tumble-root-room",
     "name": "The Root Cellar",
     "hint": "Ring both bells together, then keep the crank turning for the bridge.",
+    "help": "Friend by one bell, you bonk the other. Then say Stay near the crank.",
+    "par": {
+      "seconds": 60
+    },
     "pieces": [
       {
         "id": "bell-a",
@@ -857,6 +1878,11 @@
     "areaId": "tumble-barn-room",
     "name": "The Barn Loft",
     "hint": "Balance the seesaw to open the sock room, then peg the socks to match.",
+    "help": "Basket onto the nearer seat, friend on the other. Then match each sock's color dot.",
+    "par": {
+      "seconds": 90,
+      "pushes": 4
+    },
     "pieces": [
       {
         "id": "seesaw",

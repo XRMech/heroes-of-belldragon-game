@@ -101,18 +101,219 @@
       "Every room up the stair is a puzzle. Plates to stand on, baskets to push, bells to ring at once.",
       "Most of them need two. If you came alone, ask your little friend to help: press Talk where there is nothing to talk to, and it stays right there.",
       "Press Talk again and your friend comes running. Stay, come. Stay, come. Like folding a sheet!",
+      "A crank needs turning? Say Stay two steps from it and your friend trots over and turns it.",
       "Stuck? Every room has a reset lever with a round arrow. Pull it and everything goes back.",
+      "I chalk your best time by every door. Beat it and I chalk it again. I love chalk. Do not tell Spindle.",
       "Why did the sock go to the puzzle room? It wanted to find its pair. Ha! That one is folded twice."
     ],
     "lineSets": [
+      {
+        "when": { "flag": "puzzle:tumble-fold-16:done" },
+        "lines": [
+          "The Grand Finale! You folded the whole tower! I am so proud my creases have creases.",
+          "Go back and beat your chalked times. Tidy and quick gets a shiny star.",
+          "Collect enough stars and a golden peg turns up. Pegs are very proud things."
+        ]
+      },
       {
         "when": { "flag": "puzzle:tumble-fold-8:done" },
         "lines": [
           "You did the Grand Fold! I am so proud I could crease.",
           "There are more puzzles out in the world, I hear. Little rooms off the meadow, the woods and the fields.",
-          "The Tumble Tower has puzzle rooms too now. The drum likes a brain teaser."
+          "The Tumble Tower has puzzle rooms too now. The drum likes a brain teaser.",
+          "Up the stair there is more! Rolling baskets, cheeky bells and very muddled socks."
         ]
       }
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-1",
+    "name": "Talking Iron",
+    "sprite": "tumble-talk-iron",
+    "lines": [
+      "Psst! I am an iron. I press things. Mostly shirts. Sometimes my luck.",
+      "Plates like company. Stand on one and see what opens.",
+      "Why was the shirt so calm? It had been pressed for time and still kept its cool."
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-2",
+    "name": "Bar of Soap",
+    "sprite": "tumble-talk-soap",
+    "lines": [
+      "Hello! I am soap. I am very clean and slightly slippery.",
+      "That basket is lazy. It only moves when somebody leans on it.",
+      "What did the bubble say to the other bubble? Nothing. It popped. Sorry."
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-3",
+    "name": "Steamy Kettle",
+    "sprite": "tumble-talk-kettle",
+    "lines": [
+      "Toot! I whistle when I am happy. And when I am hot. Mostly hot.",
+      "Bells are shy. They will only stay rung if they ring together.",
+      "Why did the kettle blush? It saw the teapot without its lid on!"
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-4",
+    "name": "Clothes Peg",
+    "sprite": "tumble-talk-peg",
+    "lines": [
+      "I hold on tight! It is my whole job. I am very good at it.",
+      "Cranks are tiring. Say Stay a couple of steps away and let your friend do the turning.",
+      "What is a peg's favorite music? Hang-on music. Get it? Hang on!"
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-5",
+    "name": "Odd Sock",
+    "sprite": "tumble-talk-sock",
+    "lines": [
+      "Have you seen my other half? Red, a bit holey, answers to Lefty.",
+      "Every sock wants its color. Look at the little dot under each one.",
+      "Why do socks never win at hide and seek? They always turn up in pairs. Except me."
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-6",
+    "name": "Talking Iron",
+    "sprite": "tumble-talk-iron",
+    "lines": [
+      "A seesaw! Up, down, up, down. I get dizzy just looking.",
+      "One seat is not enough. It wants weight on both at once.",
+      "Why did the iron sit on the seesaw? It wanted to smooth things out."
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-7",
+    "name": "Bar of Soap",
+    "sprite": "tumble-talk-soap",
+    "lines": [
+      "Shhh! It is night in here. The washing is asleep on the line.",
+      "Hold the post and the line drops low enough to step over.",
+      "Why was the night laundry so quiet? Everything was folded in for the night."
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-8",
+    "name": "Steamy Kettle",
+    "sprite": "tumble-talk-kettle",
+    "lines": [
+      "The Grand Fold! Plates, a crate, a lever and bells. I need a sit down.",
+      "Do one thing at a time. Stay, come, stay again.",
+      "What do you call a kettle that tells jokes? A real steam-up comedian!"
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-9",
+    "name": "Clothes Peg",
+    "sprite": "tumble-talk-peg",
+    "lines": [
+      "Watch out! That basket has wheels and it does not believe in brakes.",
+      "It rolls until it bumps. So what would make it stop on the plate?",
+      "Why did the basket go so fast? It was on a roll!"
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-10",
+    "name": "Odd Sock",
+    "sprite": "tumble-talk-sock",
+    "lines": [
+      "Those bells are so rude. You bonk one and the OTHER one rings. Every time!",
+      "Maybe ask your friend to stand by the bell you bonk. Just a thought.",
+      "What did the bell say when it was cheeky? Nothing. It let the other bell say it."
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-11",
+    "name": "Talking Iron",
+    "sprite": "tumble-talk-iron",
+    "lines": [
+      "Those socks try to sort themselves and get it wrong every time. Bless them.",
+      "Turn one and its neighbor wiggles too. The middle one wiggles most.",
+      "How do socks say goodbye? See you next wash!"
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-12",
+    "name": "Bar of Soap",
+    "sprite": "tumble-talk-soap",
+    "lines": [
+      "A lever on an island! Who puts a lever on an island? Silly tower.",
+      "You can hop over the water. Press Jump while you walk.",
+      "Why did the soap go to the island? It wanted to get away from all the scrubbing."
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-13",
+    "name": "Steamy Kettle",
+    "sprite": "tumble-talk-kettle",
+    "lines": [
+      "That plate is slow to pop up. Very slow. Like me in the morning.",
+      "Step on, step off, run! Or let your friend wait there. Both are fine.",
+      "Why did the towel run? It heard there was a dry spell coming!"
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-14",
+    "name": "Clothes Peg",
+    "sprite": "tumble-talk-peg",
+    "lines": [
+      "The Big Wash! The biggest room yet. Bring a friend and a sandwich.",
+      "Friend on the crank, you over the bridge. Then the lever lets your friend follow.",
+      "What did the boiler say to the pipe? You really let off steam today!"
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-15",
+    "name": "Odd Sock",
+    "sprite": "tumble-talk-sock",
+    "lines": [
+      "The Great Sock Sort! My cousins are up there. They are very muddled.",
+      "Count the wiggles. Each sock you turn wiggles the ones beside it.",
+      "Why was the sock so tired? It had been running in circles in the drum all day."
+    ]
+  },
+  {
+    "id": "tumble-talk-fold-16",
+    "name": "Talking Iron",
+    "sprite": "tumble-talk-iron",
+    "lines": [
+      "The Grand Finale! I ironed my best shirt for this. Then I ironed it again.",
+      "The big plate needs two at once. After that it stays down for good.",
+      "What did the last room say? You have folded me completely!"
+    ]
+  },
+  {
+    "id": "tumble-talk-hedge-room",
+    "name": "Clothes Peg",
+    "sprite": "tumble-talk-peg",
+    "lines": [
+      "A hedge chamber! I came for the leaves. Leaves are like little green socks.",
+      "Two plates. A basket can sit on one and a friend on the other.",
+      "Why did the hedge go to school? To get a little sharper. Snip snip!"
+    ]
+  },
+  {
+    "id": "tumble-talk-root-room",
+    "name": "Steamy Kettle",
+    "sprite": "tumble-talk-kettle",
+    "lines": [
+      "It is cozy down here among the roots. A bit damp. Good for steaming.",
+      "Ring the two bells together first. Then keep the crank turning.",
+      "What do roots do at a party? They dig the music!"
+    ]
+  },
+  {
+    "id": "tumble-talk-barn-room",
+    "name": "Bar of Soap",
+    "sprite": "tumble-talk-soap",
+    "lines": [
+      "The barn loft! It smells of hay. I smell of roses. We do not mix.",
+      "Balance the seesaw to open the sock room, then match the colors.",
+      "Why did the cow wash its socks? It wanted to be udderly clean!"
     ]
   },
   {

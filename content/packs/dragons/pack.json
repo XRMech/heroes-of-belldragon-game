@@ -2,7 +2,7 @@
   "pack": {
     "id": "dragons",
     "name": "The Dragons of Snorehill",
-    "version": 9,
+    "version": 11,
     "description": "After the bell: Toasty Trail, Wobble Gorge, the Snoozery, the Cosy Den and Snorehill Top, north of the meadow, and a taco feast.",
     "requires": {
       "base": 15
@@ -57,7 +57,17 @@
   ],
   "placements": [
     "data/placements.json",
-    "data/after-bell-placements.json"
+    "data/after-bell-placements.json",
+    "data/broom-placements.json"
+  ],
+  "furnishings": [
+    "data/broom-furnishings.json"
+  ],
+  "brooms": [
+    "data/brooms.json"
+  ],
+  "flights": [
+    "data/flights.json"
   ],
   "heroAnims": [
     "data/hero-anims.json"
@@ -82,6 +92,12 @@
   ],
   "friends": [
     "data/friends.json"
+  ],
+  "plants": [
+    "data/plants.json"
+  ],
+  "crafts": [
+    "data/crafts.json"
   ],
   "bonks": [
     "data/bonks.json"

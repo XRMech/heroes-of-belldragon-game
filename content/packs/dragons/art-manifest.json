@@ -16,8 +16,20 @@
     "source": "family-dragons"
   },
   {
+    "path": "art/brooms/broom-dragontail.png",
+    "source": "family-brooms"
+  },
+  {
     "path": "art/companions/dragons-puff-friend.png",
     "source": "family-dragons"
+  },
+  {
+    "path": "art/furnishings/broompost.png",
+    "source": "family-brooms"
+  },
+  {
+    "path": "art/furnishings/flightpost.png",
+    "source": "family-brooms"
   },
   {
     "path": "art/fx/dragons-bubble.png",
@@ -44,12 +56,36 @@
     "source": "family-dragons"
   },
   {
+    "path": "art/garden/dragons-nacho-hat.png",
+    "source": "family-garden"
+  },
+  {
+    "path": "art/garden/dragons-salsa.png",
+    "source": "family-garden"
+  },
+  {
+    "path": "art/garden/dragons-taco.png",
+    "source": "family-garden"
+  },
+  {
+    "path": "art/garden/plant-dragons-chili.png",
+    "source": "family-garden"
+  },
+  {
     "path": "art/gathers/dragons-pepper-bush.png",
     "source": "family-dragons"
   },
   {
     "path": "art/gathers/dragons-shell-rack.png",
     "source": "family-dragons"
+  },
+  {
+    "path": "art/icons/dragons-chili-seed.png",
+    "source": "family-garden"
+  },
+  {
+    "path": "art/icons/dragons-chili.png",
+    "source": "family-garden"
   },
   {
     "path": "art/icons/dragons-pepper.png",

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "lanes-row-broompost",
+    "kind": "broompost",
+    "name": "Broom Post",
+    "sprite": "lanes-broompost",
+    "line": "A broom post on Washday Row. Somebody has pegged a sock to it. Of course they have."
+  },
+  {
+    "id": "lanes-rooftop-pegs-post",
+    "kind": "flightpost",
+    "name": "Rooftop Pegs",
+    "sprite": "lanes-flightpost",
+    "line": "Rooftop Pegs. Under every washing line over the roofs. Count the pegs as you go."
+  }
+]

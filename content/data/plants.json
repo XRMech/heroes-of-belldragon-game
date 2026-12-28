@@ -1,0 +1,201 @@
+[
+  {
+    "id": "carrot",
+    "name": "Sunny Carrot",
+    "description": "The quickest plant in the garden. Ready before you finish your snack.",
+    "seed": "seed-carrot",
+    "sprite": "plant-carrot",
+    "stages": [1, 1, 1],
+    "yields": [{ "materialId": "carrot", "min": 2, "max": 3 }],
+    "pick": "Pop! Out come the carrots, smiling."
+  },
+  {
+    "id": "pea",
+    "name": "Puff Pea",
+    "description": "Climbs its little stick, then puffs out a whole bunch of pods.",
+    "seed": "seed-pea",
+    "sprite": "plant-pea",
+    "stages": [1, 1, 2],
+    "yields": [{ "materialId": "peapod", "min": 2, "max": 3 }],
+    "pick": "Pff! Pff! Pff! The pods puff hello."
+  },
+  {
+    "id": "wheat",
+    "name": "Tickle Wheat",
+    "description": "Golden stalks that wave and giggle in the wind.",
+    "seed": "seed-wheat",
+    "sprite": "plant-wheat",
+    "stages": [1, 2, 2],
+    "yields": [{ "materialId": "wheat", "min": 2, "max": 4 }],
+    "odd": { "chancePct": 30, "line": "The wheat giggles so hard it drops a coin it was hiding.", "coins": 2 },
+    "pick": "Hee hee hee! Tickly wheat, all bundled up."
+  },
+  {
+    "id": "mint",
+    "name": "Teapot Mint",
+    "description": "A fresh little bush that smells like a cup of tea.",
+    "seed": "seed-mint",
+    "sprite": "plant-mint",
+    "stages": [2, 2, 2],
+    "yields": [{ "materialId": "mint", "min": 2, "max": 3 }],
+    "pick": "Mmm. The whole garden smells like tea now."
+  },
+  {
+    "id": "bell",
+    "name": "Bell-Flower",
+    "description": "Its flowers are little bells. They ring when they are ready. Loudly.",
+    "seed": "seed-bell",
+    "sprite": "plant-bell",
+    "stages": [2, 3, 3],
+    "yields": [{ "materialId": "bellbloom", "min": 1, "max": 2 }],
+    "odd": { "chancePct": 25, "line": "DING! It rang so loud a coin jumped out of the soil.", "coins": 3 },
+    "pick": "Ding-a-ling! Ding! ...ding.",
+    "sound": "bell"
+  },
+  {
+    "id": "turnip",
+    "name": "Arguing Turnip",
+    "description": "It talks back. It says it is ready when it is NOT. Then it is.",
+    "seed": "seed-turnip",
+    "sprite": "plant-turnip",
+    "stages": [3, 3, 4],
+    "yields": [{ "materialId": "turnip", "min": 1, "max": 2 }],
+    "odd": { "chancePct": 40, "line": "\"I was READY,\" huffs the turnip. \"Were YOU?\" It hands you a coin, grumpily.", "coins": 2 },
+    "pick": "\"Put me DOWN. ...Actually, this is nice.\""
+  },
+  {
+    "id": "tomato",
+    "name": "Honey Tomato",
+    "description": "A bushy plant of sweet red tomatoes. Picks again and again.",
+    "seed": "seed-tomato",
+    "sprite": "plant-tomato",
+    "stages": [3, 4, 5],
+    "yields": [{ "materialId": "tomato", "min": 2, "max": 3 }],
+    "again": true,
+    "pick": "Sticky, sweet and very red. A bee waves at you."
+  },
+  {
+    "id": "berry",
+    "name": "Giggleberry Bush",
+    "description": "A purple bush that shakes with laughter. Picks again and again.",
+    "seed": "seed-berry",
+    "sprite": "plant-berry",
+    "stages": [2, 3, 3],
+    "yields": [{ "materialId": "giggleberry", "min": 2, "max": 4 }],
+    "again": true,
+    "pick": "Tee hee! The bush laughs all the way to the basket.",
+    "sound": "giggle"
+  },
+  {
+    "id": "pepper",
+    "name": "Sneezepepper",
+    "description": "Tiny hot peppers. Stand back when you pick them.",
+    "seed": "seed-pepper",
+    "sprite": "plant-pepper",
+    "stages": [3, 3, 4],
+    "yields": [{ "materialId": "sneezepepper", "min": 1, "max": 3 }],
+    "odd": { "chancePct": 30, "line": "A-CHOO! The pepper sneezed first. A seed flew out.", "materialId": "seed-pepper" },
+    "pick": "A... a... ah... phew. No sneeze. This time.",
+    "sound": "sneeze"
+  },
+  {
+    "id": "corn",
+    "name": "Rainbow Corn",
+    "description": "Tall stalks with cobs of every color.",
+    "seed": "seed-corn",
+    "sprite": "plant-corn",
+    "stages": [4, 6, 8],
+    "yields": [{ "materialId": "corn", "min": 2, "max": 3 }],
+    "pick": "Red, orange, yellow, green, blue, purple! All on one cob."
+  },
+  {
+    "id": "rose",
+    "name": "Blush Rose",
+    "description": "A pink rose bush. It blushes when you say it looks nice. Picks again.",
+    "seed": "seed-rose",
+    "sprite": "plant-rose",
+    "stages": [4, 4, 6],
+    "yields": [{ "materialId": "rose", "min": 2, "max": 3 }],
+    "again": true,
+    "pick": "Oh! The roses went even pinker."
+  },
+  {
+    "id": "cotton",
+    "name": "Cloud Cotton",
+    "description": "Fluffy white puffs, like little clouds that landed on a stick.",
+    "seed": "seed-cotton",
+    "sprite": "plant-cotton",
+    "stages": [6, 8, 10],
+    "yields": [{ "materialId": "cotton", "min": 2, "max": 3 }],
+    "pick": "So soft! One puff tries to float away. Got it."
+  },
+  {
+    "id": "glowcap",
+    "name": "Glowcap",
+    "description": "A cluster of mushrooms that glow softly. Grows in the shade of itself.",
+    "seed": "seed-glowcap",
+    "sprite": "plant-glowcap",
+    "stages": [8, 8, 8],
+    "yields": [{ "materialId": "glowcap", "min": 1, "max": 2 }],
+    "odd": { "chancePct": 20, "line": "A little wisp was napping under the caps. It comes too.", "materialId": "wisp" },
+    "pick": "They glow a bit brighter, just for you."
+  },
+  {
+    "id": "iris",
+    "name": "Sky-Iris",
+    "description": "Tall blue flowers that smell of rain.",
+    "seed": "seed-iris",
+    "sprite": "plant-iris",
+    "stages": [5, 5, 5],
+    "yields": [{ "materialId": "iris", "min": 2, "max": 3 }],
+    "pick": "A little patch of sky, picked and in your bag."
+  },
+  {
+    "id": "peach",
+    "name": "Fuzzy Peach Tree",
+    "description": "A small tree of very fuzzy peaches. Slow, but it fruits again and again.",
+    "seed": "seed-peach",
+    "sprite": "plant-peach",
+    "stages": [10, 20, 30],
+    "yields": [{ "materialId": "peach", "min": 3, "max": 5 }],
+    "again": true,
+    "pick": "Fuzzy, fuzzy, fuzzy! A peach sneezes. Peaches do not sneeze. Hm."
+  },
+  {
+    "id": "sock",
+    "name": "Sock Tree",
+    "description": "Nobody knows how. Nobody asks. It grows socks. Picks again and again.",
+    "seed": "seed-sock",
+    "sprite": "plant-sock",
+    "stages": [5, 10, 15],
+    "yields": [{ "materialId": "sockfruit", "min": 2, "max": 4 }],
+    "again": true,
+    "odd": { "chancePct": 20, "line": "One sock has a hole in the toe. It waves at you through it.", "materialId": "silk" },
+    "pick": "Socks! Clean socks! None of them match."
+  },
+  {
+    "id": "melon",
+    "name": "Moon Melon",
+    "description": "A big pale melon that takes its time. Glows at bedtime.",
+    "seed": "seed-melon",
+    "sprite": "plant-melon",
+    "stages": [20, 30, 40],
+    "yields": [{ "materialId": "moonmelon", "min": 1, "max": 2 }],
+    "odd": { "chancePct": 30, "line": "A wisp of moonlight comes off the melon and into your bag.", "materialId": "wisp" },
+    "pick": "Heave! It is heavy as a moon. A small moon."
+  },
+  {
+    "id": "pumpkin",
+    "name": "Snore Pumpkin",
+    "description": "The slowest plant of all. It snores while it grows, so be quiet.",
+    "seed": "seed-pumpkin",
+    "sprite": "plant-pumpkin",
+    "stages": [30, 60, 90],
+    "yields": [
+      { "materialId": "pumpkin", "min": 1, "max": 2 },
+      { "materialId": "seed-pumpkin", "min": 1, "max": 1 }
+    ],
+    "odd": { "chancePct": 50, "line": "It was snoring. Now it is yawning. It pays you to let it nap.", "coins": 10 },
+    "pick": "ZZZ... zzz... *snort* Oh! Picked already?"
+  }
+]

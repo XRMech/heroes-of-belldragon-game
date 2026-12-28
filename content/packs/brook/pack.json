@@ -2,7 +2,7 @@
   "pack": {
     "id": "brook",
     "name": "The Singing Brook",
-    "version": 11,
+    "version": 13,
     "description": "",
     "requires": {
       "base": 15
@@ -42,7 +42,8 @@
     "data/areas.json"
   ],
   "furnishings": [
-    "data/furnishings.json"
+    "data/furnishings.json",
+    "data/broom-furnishings.json"
   ],
   "notes": [
     "data/notes.json"
@@ -66,7 +67,14 @@
     "data/animals.json"
   ],
   "placements": [
-    "data/placements.json"
+    "data/placements.json",
+    "data/broom-placements.json"
+  ],
+  "brooms": [
+    "data/brooms.json"
+  ],
+  "flights": [
+    "data/flights.json"
   ],
   "heroAnims": [
     "data/hero-anims.json"
@@ -91,6 +99,12 @@
   ],
   "friends": [
     "data/friends.json"
+  ],
+  "plants": [
+    "data/plants.json"
+  ],
+  "crafts": [
+    "data/crafts.json"
   ],
   "credits": [
     "data/credits.json"

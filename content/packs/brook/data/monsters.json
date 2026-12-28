@@ -19,7 +19,10 @@
     },
     "sightRange": 150,
     "points": 1,
-    "drops": [{ "materialId": "brook-shell", "chance": 1, "min": 1, "max": 1 }],
+    "drops": [
+      { "materialId": "brook-shell", "chance": 1, "min": 1, "max": 1 },
+      { "materialId": "brook-lily-seed", "chance": 0.3, "min": 1, "max": 1 }
+    ],
     "description": "A grimy crab that scuttles sideways, fast. It thinks that is forwards."
   }
 ]

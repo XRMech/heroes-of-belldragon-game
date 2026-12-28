@@ -1,0 +1,10 @@
+[
+  {
+    "id": "lanes-broom-sock",
+    "name": "Odd Sock Special",
+    "description": "A gold ribbon on Rooftop Pegs. Bristles made of every sock that ever went missing.",
+    "sprite": "lanes-broom-sockbroom",
+    "trail": "#c98bdb",
+    "how": { "from": "gold", "courseId": "lanes-rooftop-pegs" }
+  }
+]

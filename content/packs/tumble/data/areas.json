@@ -492,6 +492,54 @@
     "safe": false
   },
   {
+    "id": "tumble-p-runaway",
+    "name": "The Runaway Basket",
+    "view": "topdown",
+    "mapFile": "maps/p-runaway.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-p-cheeky-bells",
+    "name": "The Cheeky Bells",
+    "view": "topdown",
+    "mapFile": "maps/p-cheeky-bells.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-p-sock-muddle",
+    "name": "The Sock Muddle",
+    "view": "topdown",
+    "mapFile": "maps/p-sock-muddle.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-p-hop-lever",
+    "name": "Hop and Flip",
+    "view": "topdown",
+    "mapFile": "maps/p-hop-lever.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-p-quick-feet",
+    "name": "Quick Feet",
+    "view": "topdown",
+    "mapFile": "maps/p-quick-feet.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
+    "id": "tumble-p-crank-plate",
+    "name": "Crank and Plate",
+    "view": "topdown",
+    "mapFile": "maps/p-crank-plate.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": false
+  },
+  {
     "id": "tumble-fold-hall",
     "name": "The Folding Rooms",
     "view": "topdown",
@@ -561,6 +609,70 @@
     "name": "The Grand Fold",
     "view": "topdown",
     "mapFile": "maps/fold-8.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-9",
+    "name": "Wheee!",
+    "view": "topdown",
+    "mapFile": "maps/fold-9.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-10",
+    "name": "The Bell That Answers Back",
+    "view": "topdown",
+    "mapFile": "maps/fold-10.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-11",
+    "name": "Socks That Sort Themselves",
+    "view": "topdown",
+    "mapFile": "maps/fold-11.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-12",
+    "name": "Hop to It",
+    "view": "topdown",
+    "mapFile": "maps/fold-12.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-13",
+    "name": "Run For It!",
+    "view": "topdown",
+    "mapFile": "maps/fold-13.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-14",
+    "name": "The Big Wash",
+    "view": "topdown",
+    "mapFile": "maps/fold-14.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-15",
+    "name": "The Great Sock Sort",
+    "view": "topdown",
+    "mapFile": "maps/fold-15.json",
+    "music": "audio/music/rooms.ogg",
+    "safe": true
+  },
+  {
+    "id": "tumble-fold-16",
+    "name": "The Grand Finale",
+    "view": "topdown",
+    "mapFile": "maps/fold-16.json",
     "music": "audio/music/rooms.ogg",
     "safe": true
   },

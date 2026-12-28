@@ -358,6 +358,66 @@
       }
     }
   },
+  "dragons-broom-dragontail": {
+    "sheet": "art/brooms/broom-dragontail.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-broompost": {
+    "sheet": "art/furnishings/broompost.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-craft-nacho-hat": {
+    "sheet": "art/garden/dragons-nacho-hat.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-craft-salsa": {
+    "sheet": "art/garden/dragons-salsa.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-craft-taco": {
+    "sheet": "art/garden/dragons-taco.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "dragons-egg-nest": {
     "sheet": "art/things/dragons-egg-nest.png",
     "frameW": 48,
@@ -463,6 +523,18 @@
         "row": 0,
         "frames": 2,
         "fps": 2
+      }
+    }
+  },
+  "dragons-flightpost": {
+    "sheet": "art/furnishings/flightpost.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
       }
     }
   },
@@ -1277,6 +1349,18 @@
       "idle-right": {
         "row": 0,
         "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "dragons-plant-chili": {
+    "sheet": "art/garden/plant-dragons-chili.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
         "fps": 1
       }
     }

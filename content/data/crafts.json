@@ -1,0 +1,658 @@
+[
+  {
+    "id": "carrot-sticks",
+    "bench": "kitchen",
+    "name": "Crunchy Carrot Sticks",
+    "description": "Gus cuts them very straight. He is very proud of how straight.",
+    "hint": "Two carrots, nothing else. Gus says even he can't burn that.",
+    "needs": { "carrot": 2 },
+    "makes": { "kind": "dish", "heal": 15 },
+    "sprite": "craft-carrot-sticks",
+    "starter": true,
+    "slip": "oops-crunchy-lump",
+    "orders": [
+      { "npcId": "child", "line": "Carrot sticks, please! The straight ones! Gus's are the straightest.", "coins": 5 },
+      { "friendId": "knotscale", "line": "It is pointing at the carrots with its tail. Again and again.", "coins": 5 }
+    ]
+  },
+  {
+    "id": "well-done-toast",
+    "bench": "kitchen",
+    "name": "Well-Done Toast",
+    "description": "Not burnt. WELL DONE. Very, very well done. Crunch.",
+    "hint": "Two bundles of wheat. Gus will handle the rest. Do not say burnt.",
+    "needs": { "wheat": 2 },
+    "makes": { "kind": "dish", "heal": 15 },
+    "sprite": "craft-well-done-toast",
+    "starter": true,
+    "orders": [
+      { "npcId": "innkeeper", "line": "Two slices of well done toast for the guests. WELL DONE, Gus says.", "coins": 5 }
+    ]
+  },
+  {
+    "id": "pea-soup",
+    "bench": "kitchen",
+    "name": "Puff Pea Soup",
+    "description": "A green soup that goes pff! when you blow on it.",
+    "hint": "Something that puffs, twice, and a pinch of herb.",
+    "needs": { "peapod": 2, "herb": 1 },
+    "makes": { "kind": "dish", "heal": 25 },
+    "sprite": "craft-pea-soup",
+    "slip": "oops-soup-maybe",
+    "orders": [
+      { "friendId": "grubling", "line": "The grubling is hungry for puffy pea soup. It wiggles hopefully.", "coins": 6 }
+    ]
+  },
+  {
+    "id": "mint-tea",
+    "bench": "kitchen",
+    "name": "Bubbly Mint Tea",
+    "description": "So fresh it blows bubbles out of your ears for a minute.",
+    "hint": "A leaf from the teapot plant and a pinch of herb.",
+    "needs": { "mint": 1, "herb": 1 },
+    "makes": { "kind": "dish", "heal": 20, "fizz": "bubbles", "seconds": 60 },
+    "sprite": "craft-mint-tea",
+    "slip": "oops-wobble",
+    "orders": [
+      { "npcId": "healer", "line": "Mint tea for my patients. Bubbles out of the ears help, I promise.", "coins": 6 }
+    ]
+  },
+  {
+    "id": "jam-sandwich",
+    "bench": "kitchen",
+    "name": "Giggle Jam Sandwich",
+    "description": "Jam made of giggleberries. You will laugh with your mouth full.",
+    "hint": "Two berries that laugh and a bundle of wheat for the bread.",
+    "needs": { "giggleberry": 2, "wheat": 1 },
+    "makes": { "kind": "dish", "heal": 25, "fizz": "giggle", "seconds": 60 },
+    "sprite": "craft-jam-sandwich"
+  },
+  {
+    "id": "tomato-soup",
+    "bench": "kitchen",
+    "name": "Honey Tomato Soup",
+    "description": "Sweet, red and warm all the way to your toes.",
+    "hint": "Two sweet red things and a pinch of herb.",
+    "needs": { "tomato": 2, "herb": 1 },
+    "makes": { "kind": "dish", "heal": 30 },
+    "sprite": "craft-tomato-soup",
+    "slip": "oops-soup-maybe",
+    "orders": [
+      { "npcId": "gardener", "line": "Tomato soup from my own tomatoes! Well, the garden's. Well, yours.", "coins": 7 }
+    ]
+  },
+  {
+    "id": "turnip-mash",
+    "bench": "kitchen",
+    "name": "Argued-Over Mash",
+    "description": "The turnips argued the whole time. It is still delicious.",
+    "hint": "Two grumpy roots and something gooey to make it smooth.",
+    "needs": { "turnip": 2, "gel": 1 },
+    "makes": { "kind": "dish", "heal": 30 },
+    "sprite": "craft-turnip-mash"
+  },
+  {
+    "id": "rainbow-popcorn",
+    "bench": "kitchen",
+    "name": "Rainbow Popcorn",
+    "description": "Pop! Pop! A rainbow follows you around for a minute.",
+    "hint": "Two cobs of every color. Gus will make them pop.",
+    "needs": { "corn": 2 },
+    "makes": { "kind": "dish", "heal": 15, "fizz": "rainbow", "seconds": 60 },
+    "sprite": "craft-rainbow-popcorn"
+  },
+  {
+    "id": "sneezy-stew",
+    "bench": "kitchen",
+    "name": "Sneezy Stew",
+    "description": "Hot and peppery. A-CHOO! Your sneezes even clean grime a bit.",
+    "hint": "A sneezy pepper, an orange root and a sweet red one.",
+    "needs": { "sneezepepper": 1, "carrot": 1, "tomato": 1 },
+    "makes": { "kind": "dish", "heal": 35, "fizz": "sneeze", "seconds": 60 },
+    "sprite": "craft-sneezy-stew",
+    "slip": "oops-soup-maybe"
+  },
+  {
+    "id": "peach-pie",
+    "bench": "kitchen",
+    "name": "Fuzzy Peach Pie",
+    "description": "A big golden pie. The peaches lost their fuzz in the oven.",
+    "hint": "Two fuzzy fruits and two bundles of wheat for the crust.",
+    "needs": { "peach": 2, "wheat": 2 },
+    "makes": { "kind": "dish", "heal": 45 },
+    "sprite": "craft-peach-pie"
+  },
+  {
+    "id": "melon-slices",
+    "bench": "kitchen",
+    "name": "Floaty Moon Melon",
+    "description": "Cool moon melon with mint. You float a little, just for a bit.",
+    "hint": "A melon as pale as the moon, and a fresh leaf.",
+    "needs": { "moonmelon": 1, "mint": 1 },
+    "makes": { "kind": "dish", "heal": 40, "fizz": "floaty", "seconds": 60 },
+    "sprite": "craft-melon-slices"
+  },
+  {
+    "id": "pumpkin-pie",
+    "bench": "kitchen",
+    "name": "Snore Pumpkin Pie",
+    "description": "The best pie in Belldragon. It makes YOU sleepy, but in a good way.",
+    "hint": "The slowest plant of all, and two bundles of wheat.",
+    "needs": { "pumpkin": 1, "wheat": 2 },
+    "makes": { "kind": "dish", "heal": 50 },
+    "sprite": "craft-pumpkin-pie"
+  },
+  {
+    "id": "glow-soup",
+    "bench": "kitchen",
+    "name": "Glowcap Soup",
+    "description": "A mushroom soup that makes you glow like a nightlight.",
+    "hint": "A shy glowing mushroom and two pinches of herb.",
+    "needs": { "glowcap": 1, "herb": 2 },
+    "makes": { "kind": "dish", "heal": 25, "fizz": "glow", "seconds": 90 },
+    "sprite": "craft-glow-soup",
+    "slip": "oops-soup-maybe"
+  },
+  {
+    "id": "zoom-salad",
+    "bench": "kitchen",
+    "name": "Zoom Salad",
+    "description": "Crunchy, fresh and fast. Your feet go zoom for a minute.",
+    "hint": "A pod, an orange root and a fresh leaf, all crunched up.",
+    "needs": { "peapod": 1, "carrot": 1, "mint": 1 },
+    "makes": { "kind": "dish", "heal": 20, "fizz": "speedy", "seconds": 60 },
+    "sprite": "craft-zoom-salad"
+  },
+  {
+    "id": "bouncy-buns",
+    "bench": "kitchen",
+    "name": "Bouncy Buns",
+    "description": "Soft little buns. Boing! So are you, for a minute.",
+    "hint": "Two bundles of wheat and something gooey and boingy.",
+    "needs": { "wheat": 2, "gel": 1 },
+    "makes": { "kind": "dish", "heal": 20, "fizz": "bouncy", "seconds": 60 },
+    "sprite": "craft-bouncy-buns"
+  },
+  {
+    "id": "sock-soup",
+    "bench": "kitchen",
+    "name": "Sock Soup (Clean!)",
+    "description": "Gus swears the socks were clean. Your voice squeaks for a minute.",
+    "hint": "Two things from a very odd tree, and a pinch of herb.",
+    "needs": { "sockfruit": 2, "herb": 1 },
+    "makes": { "kind": "dish", "heal": 20, "fizz": "squeak", "seconds": 60 },
+    "sprite": "craft-sock-soup",
+    "slip": "oops-soup-maybe"
+  },
+  {
+    "id": "rose-cake",
+    "bench": "kitchen",
+    "name": "Blush Rose Cake",
+    "description": "A pink cake. Flowers pop up wherever you walk for a while.",
+    "hint": "A blushing flower, a laughing berry and two bundles of wheat.",
+    "needs": { "rose": 1, "giggleberry": 1, "wheat": 2 },
+    "makes": { "kind": "dish", "heal": 30, "fizz": "flowers", "seconds": 90 },
+    "sprite": "craft-rose-cake"
+  },
+  {
+    "id": "ding-pudding",
+    "bench": "kitchen",
+    "name": "Ding-Dong Pudding",
+    "description": "A wobbly pudding that rings. You grow a grand moustache.",
+    "hint": "A bell from the garden, something gooey and a bundle of wheat.",
+    "needs": { "bellbloom": 1, "gel": 1, "wheat": 1 },
+    "makes": { "kind": "dish", "heal": 25, "fizz": "moustache", "seconds": 60 },
+    "sprite": "craft-ding-pudding"
+  },
+  {
+    "id": "cotton-candy",
+    "bench": "kitchen",
+    "name": "Cloud Cotton Candy",
+    "description": "Pink and fluffy. A little rain cloud follows you about.",
+    "hint": "A puff of cloud and a laughing berry to make it pink.",
+    "needs": { "cotton": 1, "giggleberry": 1 },
+    "makes": { "kind": "dish", "heal": 15, "fizz": "cloud", "seconds": 60 },
+    "sprite": "craft-cotton-candy"
+  },
+  {
+    "id": "iris-lolly",
+    "bench": "kitchen",
+    "name": "Sky-Iris Ice Lolly",
+    "description": "A blue ice lolly so cold it shrinks you for a minute. Brrr!",
+    "hint": "A flower like the sky and a fresh leaf.",
+    "needs": { "iris": 1, "mint": 1 },
+    "makes": { "kind": "dish", "heal": 15, "fizz": "tiny", "seconds": 60 },
+    "sprite": "craft-iris-lolly"
+  },
+  {
+    "id": "talking-stew",
+    "bench": "kitchen",
+    "name": "Gus's Talking Stew",
+    "description": "The stew pot says it needs more salt. It does not. Gus says so.",
+    "hint": "Four things: an orange root, a grumpy root, a red one and a herb.",
+    "needs": { "carrot": 1, "turnip": 1, "tomato": 1, "herb": 1 },
+    "makes": { "kind": "dish", "heal": 40 },
+    "sprite": "craft-talking-stew",
+    "slip": "oops-soup-maybe"
+  },
+  {
+    "id": "hero-breakfast",
+    "bench": "kitchen",
+    "name": "Hero's Breakfast",
+    "description": "Toast, peach and giggle jam. Every hero needs a good breakfast.",
+    "hint": "A fuzzy fruit, a laughing berry and a bundle of wheat.",
+    "needs": { "peach": 1, "giggleberry": 1, "wheat": 1 },
+    "makes": { "kind": "dish", "heal": 35 },
+    "sprite": "craft-hero-breakfast",
+    "orders": [
+      { "npcId": "scout", "line": "A hero's breakfast for a scout! I have a lot of looking to do today.", "coins": 9 }
+    ]
+  },
+  {
+    "id": "corn-rounds",
+    "bench": "kitchen",
+    "name": "Sunny Corn Rounds",
+    "description": "Little round corn cakes. Gus says they are sunshine you can hold.",
+    "hint": "A golden cob and a bundle of wheat to hold it together.",
+    "needs": { "corn": 1, "wheat": 1 },
+    "makes": { "kind": "dish", "heal": 20 },
+    "sprite": "craft-corn-rounds",
+    "slip": "oops-crunchy-lump",
+    "orders": [
+      { "npcId": "farmer", "line": "Corn rounds, please! Made from my own corn. Well, the garden's corn.", "coins": 6 }
+    ]
+  },
+  {
+    "id": "peach-fizz",
+    "bench": "kitchen",
+    "name": "Peach Fizz",
+    "description": "A peachy drink so fizzy it blows bubbles out of your hat.",
+    "hint": "A fuzzy fruit and a teapot leaf, shaken up with a big grin.",
+    "needs": { "peach": 1, "mint": 1 },
+    "makes": { "kind": "dish", "heal": 25, "fizz": "bubbles", "seconds": 60 },
+    "sprite": "craft-peach-fizz",
+    "slip": "oops-wobble",
+    "orders": [
+      { "npcId": "bellkeeper", "line": "Something fizzy! Ringing a bell all day is thirsty work.", "coins": 7 }
+    ]
+  },
+  {
+    "id": "turnip-fries",
+    "bench": "kitchen",
+    "name": "Purple Turnip Fries",
+    "description": "Long purple fries. They squeak a tiny bit when you dip them.",
+    "hint": "Two purple roots, cut into sticks. That is the whole secret.",
+    "needs": { "turnip": 2 },
+    "makes": { "kind": "dish", "heal": 20 },
+    "sprite": "craft-turnip-fries",
+    "slip": "oops-crunchy-lump",
+    "orders": [
+      { "friendId": "burrower", "line": "Fries! Turnip fries! It dug a tunnel just to say please.", "coins": 6 }
+    ]
+  },
+  {
+    "id": "pumpkin-soup",
+    "bench": "kitchen",
+    "name": "Cosy Pumpkin Soup",
+    "description": "Thick orange soup that warms you from your toes to your ears.",
+    "hint": "A big round pumpkin, an orange root and a red tomato.",
+    "needs": { "pumpkin": 1, "carrot": 1, "tomato": 1 },
+    "makes": { "kind": "dish", "heal": 45 },
+    "sprite": "craft-pumpkin-soup",
+    "slip": "oops-soup-maybe",
+    "orders": [
+      { "npcId": "elder", "line": "A bowl of pumpkin soup for my old bones, if you would be so kind.", "coins": 11 }
+    ]
+  },
+  {
+    "id": "berry-pancakes",
+    "bench": "kitchen",
+    "name": "Giggle Pancakes",
+    "description": "A stack of pancakes with laughing berries. Flip them high!",
+    "hint": "One laughing berry and two bundles of wheat. Flip, flip, flip!",
+    "needs": { "giggleberry": 1, "wheat": 2 },
+    "makes": { "kind": "dish", "heal": 30, "fizz": "giggle", "seconds": 60 },
+    "sprite": "craft-berry-pancakes",
+    "orders": [
+      { "npcId": "child", "line": "Pancakes! The ones that make you giggle! Pleeeease?", "coins": 8 },
+      { "friendId": "mossblob", "line": "It is bouncing in a circle. That means pancakes.", "coins": 7 }
+    ]
+  },
+  {
+    "id": "moon-ice",
+    "bench": "kitchen",
+    "name": "Moon Ice",
+    "description": "A pale cold scoop that makes you feel light as a cloud.",
+    "hint": "A pale melon and a blue flower, very cold. Gus whistles at it.",
+    "needs": { "moonmelon": 1, "iris": 1 },
+    "makes": { "kind": "dish", "heal": 30, "fizz": "cloud", "seconds": 60 },
+    "sprite": "craft-moon-ice",
+    "slip": "oops-wobble",
+    "orders": [
+      { "friendId": "glimmer", "line": "It twinkles at the moon ice. Twinkling means yes please.", "coins": 9 }
+    ]
+  },
+  {
+    "id": "tomato-toastie",
+    "bench": "kitchen",
+    "name": "Tomato Toastie",
+    "description": "Hot toast with tomato in the middle. Well done, of course.",
+    "hint": "A red tomato between two bundles of wheat. Gus toasts it his way.",
+    "needs": { "tomato": 1, "wheat": 2 },
+    "makes": { "kind": "dish", "heal": 30 },
+    "sprite": "craft-tomato-toastie",
+    "orders": [
+      { "npcId": "pedlar", "line": "A toastie to eat on the road. Not in the pack. Never in the pack.", "coins": 7 }
+    ]
+  },
+  {
+    "id": "garden-pizza",
+    "bench": "kitchen",
+    "name": "Garden Pizza",
+    "description": "A round flat bread with a bit of everything from the garden on top.",
+    "hint": "Wheat for the base, then a tomato, a puffy pod and a golden cob.",
+    "needs": { "wheat": 1, "tomato": 1, "peapod": 1, "corn": 1 },
+    "makes": { "kind": "dish", "heal": 45 },
+    "sprite": "craft-garden-pizza",
+    "orders": [
+      { "npcId": "smith", "line": "Pizza for the forge! Hot food for a hot job. Extra corn.", "coins": 12 },
+      { "npcId": "baker", "line": "I bake bread, but pizza is Gus's. I will not tell if you will not.", "coins": 10 }
+    ]
+  },
+  {
+    "id": "oops-flat-pancake",
+    "bench": "kitchen",
+    "name": "Very Flat Pancake",
+    "description": "So flat you can read through it. Tastes fine, though!",
+    "hint": "Only a slip at the stove makes this one.",
+    "needs": {},
+    "makes": { "kind": "dish", "heal": 12 },
+    "sprite": "craft-oops-flat-pancake",
+    "oops": true
+  },
+  {
+    "id": "oops-soup-maybe",
+    "bench": "kitchen",
+    "name": "Soup, Probably",
+    "description": "It might be soup. It might be a hat. Gus says drink it quick.",
+    "hint": "Only a slip at the stove makes this one.",
+    "needs": {},
+    "makes": { "kind": "dish", "heal": 12 },
+    "sprite": "craft-oops-soup-maybe",
+    "oops": true
+  },
+  {
+    "id": "oops-crunchy-lump",
+    "bench": "kitchen",
+    "name": "The Crunchy Lump",
+    "description": "A lump. It crunches. Gus calls it a new kind of snack.",
+    "hint": "Only a slip at the stove makes this one.",
+    "needs": {},
+    "makes": { "kind": "dish", "heal": 12, "fizz": "sneeze", "seconds": 60 },
+    "sprite": "craft-oops-crunchy-lump",
+    "oops": true
+  },
+  {
+    "id": "oops-wobble",
+    "bench": "kitchen",
+    "name": "Wobbly Surprise",
+    "description": "It wobbles on the plate and then you wobble too. Bouncy!",
+    "hint": "Only a slip at the stove makes this one.",
+    "needs": {},
+    "makes": { "kind": "dish", "heal": 12, "fizz": "bouncy", "seconds": 60 },
+    "sprite": "craft-oops-wobble",
+    "oops": true
+  },
+  {
+    "id": "dye-carrot",
+    "bench": "workshop",
+    "name": "Carrot Orange Dye",
+    "description": "A new orange for your clothes and trims. Wear it at the mirror.",
+    "hint": "Two orange roots and something gooey so the color sticks.",
+    "needs": { "carrot": 2, "gel": 1 },
+    "makes": { "kind": "treasure", "treasureId": "t-dye-carrot" },
+    "sprite": "craft-dye-carrot",
+    "starter": true
+  },
+  {
+    "id": "dye-blush",
+    "bench": "workshop",
+    "name": "Blush Rose Dye",
+    "description": "A soft rose pink for clothes and trims.",
+    "hint": "Two blushing flowers and something gooey.",
+    "needs": { "rose": 2, "gel": 1 },
+    "makes": { "kind": "treasure", "treasureId": "t-dye-blush" },
+    "sprite": "craft-dye-blush"
+  },
+  {
+    "id": "dye-iris",
+    "bench": "workshop",
+    "name": "Sky-Iris Dye",
+    "description": "A bright sky blue for clothes and trims.",
+    "hint": "Two flowers like the sky and something gooey.",
+    "needs": { "iris": 2, "gel": 1 },
+    "makes": { "kind": "treasure", "treasureId": "t-dye-iris" },
+    "sprite": "craft-dye-iris"
+  },
+  {
+    "id": "dye-sprout",
+    "bench": "workshop",
+    "name": "Sprout Green Dye",
+    "description": "A fresh spring green for clothes and trims.",
+    "hint": "Two pods and a fresh leaf, mashed up.",
+    "needs": { "peapod": 2, "mint": 1 },
+    "makes": { "kind": "treasure", "treasureId": "t-dye-sprout" },
+    "sprite": "craft-dye-sprout"
+  },
+  {
+    "id": "dye-glowcap",
+    "bench": "workshop",
+    "name": "Glowcap Lime Dye",
+    "description": "A zingy lime green that almost glows.",
+    "hint": "Two shy glowing mushrooms and something gooey.",
+    "needs": { "glowcap": 2, "gel": 1 },
+    "makes": { "kind": "treasure", "treasureId": "t-dye-glowcap" },
+    "sprite": "craft-dye-glowcap"
+  },
+  {
+    "id": "dye-berry",
+    "bench": "workshop",
+    "name": "Giggleberry Dye",
+    "description": "A deep giggly purple for clothes and trims.",
+    "hint": "Three laughing berries. They do not stop laughing.",
+    "needs": { "giggleberry": 3 },
+    "makes": { "kind": "treasure", "treasureId": "t-dye-berry" },
+    "sprite": "craft-dye-berry"
+  },
+  {
+    "id": "dye-moonglow",
+    "bench": "workshop",
+    "name": "Moon Melon Dye",
+    "description": "A pale moonlight color with a soft glow.",
+    "hint": "A melon as pale as the moon and something gooey.",
+    "needs": { "moonmelon": 1, "gel": 1 },
+    "makes": { "kind": "treasure", "treasureId": "t-dye-moonglow" },
+    "sprite": "craft-dye-moonglow"
+  },
+  {
+    "id": "dye-pumpkin",
+    "bench": "workshop",
+    "name": "Pumpkin Spice Dye",
+    "description": "A warm, cozy pumpkin orange.",
+    "hint": "The slowest plant of all, and something gooey.",
+    "needs": { "pumpkin": 1, "gel": 1 },
+    "makes": { "kind": "treasure", "treasureId": "t-dye-pumpkin" },
+    "sprite": "craft-dye-pumpkin"
+  },
+  {
+    "id": "dye-corngold",
+    "bench": "workshop",
+    "name": "Corn Gold Dye",
+    "description": "A shining gold, squeezed from the yellow kernels.",
+    "hint": "Two cobs of every color and something gooey.",
+    "needs": { "corn": 2, "gel": 1 },
+    "makes": { "kind": "treasure", "treasureId": "t-dye-corngold" },
+    "sprite": "craft-dye-corngold"
+  },
+  {
+    "id": "dye-peach",
+    "bench": "workshop",
+    "name": "Fuzzy Peach Dye",
+    "description": "A soft peachy color. Not fuzzy. Probably.",
+    "hint": "Two fuzzy fruits and something gooey.",
+    "needs": { "peach": 2, "gel": 1 },
+    "makes": { "kind": "treasure", "treasureId": "t-dye-peach" },
+    "sprite": "craft-dye-peach"
+  },
+  {
+    "id": "rose-vase",
+    "bench": "workshop",
+    "name": "Blush Rose Vase",
+    "description": "A vase of roses for the Heroes' Loft. They blush when you walk in.",
+    "hint": "Three blushing flowers and a stick of wood to make the vase.",
+    "needs": { "rose": 3, "wood": 1 },
+    "makes": { "kind": "keepsake", "keepsakeId": "rose-vase" },
+    "sprite": "keepsake-rose-vase"
+  },
+  {
+    "id": "pumpkin-lantern",
+    "bench": "workshop",
+    "name": "Snoring Lantern",
+    "description": "A carved pumpkin lantern for the loft. It still snores, softly.",
+    "hint": "The slowest plant of all, and a shy glowing mushroom inside.",
+    "needs": { "pumpkin": 1, "glowcap": 1 },
+    "makes": { "kind": "keepsake", "keepsakeId": "pumpkin-lantern" },
+    "sprite": "keepsake-pumpkin-lantern"
+  },
+  {
+    "id": "sock-wreath",
+    "bench": "workshop",
+    "name": "Sock Wreath",
+    "description": "A ring of socks from the sock tree, for the loft wall. None match.",
+    "hint": "Three things from a very odd tree and a bit of silk to tie them.",
+    "needs": { "sockfruit": 3, "silk": 1 },
+    "makes": { "kind": "keepsake", "keepsakeId": "sock-wreath" },
+    "sprite": "keepsake-sock-wreath"
+  },
+  {
+    "id": "corn-dolly",
+    "bench": "workshop",
+    "name": "Corn Dolly",
+    "description": "A little doll woven of wheat and corn, for a loft table.",
+    "hint": "Two bundles of wheat and a cob of every color.",
+    "needs": { "wheat": 2, "corn": 1 },
+    "makes": { "kind": "keepsake", "keepsakeId": "corn-dolly" },
+    "sprite": "keepsake-corn-dolly"
+  },
+  {
+    "id": "flower-crown",
+    "bench": "workshop",
+    "name": "Flower Crown",
+    "description": "A gift any friend on the green will love. It suits them.",
+    "hint": "Two blushing flowers and a bell from the garden.",
+    "needs": { "rose": 2, "bellbloom": 1 },
+    "makes": { "kind": "gift" },
+    "sprite": "craft-flower-crown"
+  },
+  {
+    "id": "snuggle-scarf",
+    "bench": "workshop",
+    "name": "Snuggle Scarf",
+    "description": "A gift any friend on the green will love. So cozy.",
+    "hint": "Two puffs of cloud and some silk.",
+    "needs": { "cotton": 2, "silk": 1 },
+    "makes": { "kind": "gift" },
+    "sprite": "craft-snuggle-scarf"
+  },
+  {
+    "id": "bouncy-ball",
+    "bench": "workshop",
+    "name": "Bouncy Ball",
+    "description": "A gift any friend on the green will love. BOING.",
+    "hint": "Two gooey things and a cob of every color for the stripes.",
+    "needs": { "gel": 2, "corn": 1 },
+    "makes": { "kind": "gift" },
+    "sprite": "craft-bouncy-ball"
+  },
+  {
+    "id": "sock-puppet-gift",
+    "bench": "workshop",
+    "name": "Sock Puppet Pal",
+    "description": "A gift any friend on the green will love. It has button eyes.",
+    "hint": "Two things from a very odd tree and a blushing flower for the nose.",
+    "needs": { "sockfruit": 2, "rose": 1 },
+    "makes": { "kind": "gift" },
+    "sprite": "craft-sock-puppet-gift"
+  },
+  {
+    "id": "watering-can",
+    "bench": "workshop",
+    "name": "Big Watering Can",
+    "description": "For the garden. One splash waters a whole row of plots.",
+    "hint": "Two sticks of wood and two pods. Orla shows you how.",
+    "needs": { "wood": 2, "peapod": 2 },
+    "makes": { "kind": "helper", "helper": "can" },
+    "sprite": "craft-watering-can",
+    "starter": true
+  },
+  {
+    "id": "scarecrow",
+    "bench": "workshop",
+    "name": "Silly Scarecrow",
+    "description": "For the garden. It scares nothing, but plants grow faster to get away from its jokes.",
+    "hint": "Two sticks of wood, a sock from the odd tree and a bundle of wheat.",
+    "needs": { "wood": 2, "sockfruit": 1, "wheat": 1 },
+    "makes": { "kind": "helper", "helper": "scarecrow" },
+    "sprite": "craft-scarecrow"
+  },
+  {
+    "id": "beehive",
+    "bench": "workshop",
+    "name": "Busy Beehive",
+    "description": "For the garden. The bees help: every harvest gives one more.",
+    "hint": "Two sticks of wood, a bell from the garden and a blushing flower.",
+    "needs": { "wood": 2, "bellbloom": 1, "rose": 1 },
+    "makes": { "kind": "helper", "helper": "beehive" },
+    "sprite": "craft-beehive"
+  },
+  {
+    "id": "broom-handle",
+    "bench": "workshop",
+    "name": "Broom Handle",
+    "description": "A smooth, strong handle. Keep it for the broomsticks to come.",
+    "hint": "Two sticks of wood and a fuzzy fruit's stone... no, the fruit.",
+    "needs": { "wood": 2, "peach": 1 },
+    "makes": { "kind": "broom", "part": "handle" },
+    "sprite": "craft-broom-handle"
+  },
+  {
+    "id": "broom-bristles",
+    "bench": "workshop",
+    "name": "Broom Bristles",
+    "description": "A bundle of tickly bristles. Keep it for the broomsticks to come.",
+    "hint": "Three bundles of wheat and a stick of wood to bind them.",
+    "needs": { "wheat": 3, "wood": 1 },
+    "makes": { "kind": "broom", "part": "bristles" },
+    "sprite": "craft-broom-bristles"
+  },
+  {
+    "id": "broom-ribbon",
+    "bench": "workshop",
+    "name": "Broom Ribbon",
+    "description": "A pretty ribbon to tie on. Keep it for the broomsticks to come.",
+    "hint": "Two puffs of cloud and a blushing flower for the color.",
+    "needs": { "cotton": 2, "rose": 1 },
+    "makes": { "kind": "broom", "part": "ribbon" },
+    "sprite": "craft-broom-ribbon"
+  },
+  {
+    "id": "broom-bell",
+    "bench": "workshop",
+    "name": "Broom Bell",
+    "description": "A tiny bell that dings as you fly. Keep it for the broomsticks to come.",
+    "hint": "Two bells from the garden and a lump of ore.",
+    "needs": { "bellbloom": 2, "ore": 1 },
+    "makes": { "kind": "broom", "part": "bell" },
+    "sprite": "craft-broom-bell"
+  }
+]

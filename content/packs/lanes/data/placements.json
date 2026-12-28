@@ -20,5 +20,12 @@
     "kind": "npc-spawn",
     "npcId": "lanes-sign-woods",
     "pos": { "x": 1648, "y": 176 }
+  },
+  {
+    "id": "lanes-pegbag-row",
+    "areaId": "lanes-row",
+    "kind": "gather-spawn",
+    "gatherId": "lanes-pegbag",
+    "pos": { "x": 272, "y": 208 }
   }
 ]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "brook-broom-reedy",
+    "name": "Reedy Rush",
+    "description": "A gold ribbon on the Brook Skim. Made of reeds. Smells a bit of duck.",
+    "sprite": "brook-broom-reedy",
+    "trail": "#7fbf6a",
+    "how": { "from": "gold", "courseId": "brook-skim" }
+  }
+]

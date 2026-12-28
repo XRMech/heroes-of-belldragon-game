@@ -6,5 +6,20 @@
     "description": "From a cleaned Pinchy Crab. Hold it to your ear and it hums the brook's tune. Slightly off key.",
     "sell": 2,
     "essence": "sparkly"
+  },
+  {
+    "id": "brook-lily-seed",
+    "name": "Brook Lily Bulb",
+    "icon": "art/icons/brook-lily-seed.png",
+    "description": "A wet little bulb a crab was keeping. Plant it in the village garden.",
+    "sell": 2
+  },
+  {
+    "id": "brook-lily",
+    "name": "Brook Lily",
+    "icon": "art/icons/brook-lily.png",
+    "description": "A water lily that hums the brook's tune. In tune, for once.",
+    "sell": 1,
+    "essence": "gooey"
   }
 ]

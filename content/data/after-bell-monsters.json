@@ -32,7 +32,8 @@
     "points": 8,
     "drops": [
       { "materialId": "gel", "chance": 1, "min": 4, "max": 6 },
-      { "materialId": "petal", "chance": 1, "min": 2, "max": 3 }
+      { "materialId": "petal", "chance": 1, "min": 2, "max": 3 },
+      { "materialId": "seed-melon", "chance": 1, "min": 1, "max": 2 }
     ],
     "description": "Every blob in the meadow, stuck together. Very slow. Very, VERY big.",
     "sightText": "Squelch. ...Squelch. Give me a minute. SQUELCH.",
@@ -58,7 +59,7 @@
       }
     ],
     "points": 0,
-    "drops": [],
+    "drops": [{ "materialId": "seed-berry", "chance": 1, "min": 2, "max": 3 }],
     "description": "A grand duskwing in a grand hat. Bonk the hat off first.",
     "sightText": "Admire my hat. It is for a WEDDING. Mine. Probably.",
     "cleanText": "MY HAT! That was my BEST hat!"
@@ -90,7 +91,8 @@
     "points": 8,
     "drops": [
       { "materialId": "wing", "chance": 1, "min": 3, "max": 4 },
-      { "materialId": "silk", "chance": 1, "min": 2, "max": 3 }
+      { "materialId": "silk", "chance": 1, "min": 2, "max": 3 },
+      { "materialId": "seed-peach", "chance": 1, "min": 1, "max": 2 }
     ],
     "description": "Without the hat she is just as grand. And twice as cross.",
     "sightText": "You owe me a hat. A BIGGER one.",

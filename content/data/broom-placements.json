@@ -1,0 +1,102 @@
+[
+  {
+    "id": "bs-post-village",
+    "areaId": "village",
+    "kind": "furnishing",
+    "furnishingId": "village-broompost",
+    "pos": {
+      "x": 368,
+      "y": 752
+    }
+  },
+  {
+    "id": "bs-post-meadow",
+    "areaId": "meadow",
+    "kind": "furnishing",
+    "furnishingId": "meadow-broompost",
+    "pos": {
+      "x": 80,
+      "y": 784
+    }
+  },
+  {
+    "id": "bs-post-woods",
+    "areaId": "woods",
+    "kind": "furnishing",
+    "furnishingId": "woods-broompost",
+    "pos": {
+      "x": 528,
+      "y": 656
+    }
+  },
+  {
+    "id": "bs-post-fields",
+    "areaId": "fields",
+    "kind": "furnishing",
+    "furnishingId": "fields-broompost",
+    "pos": {
+      "x": 144,
+      "y": 240
+    }
+  },
+  {
+    "id": "bs-rack",
+    "areaId": "loft",
+    "kind": "furnishing",
+    "furnishingId": "loft-broomrack",
+    "pos": {
+      "x": 304,
+      "y": 176
+    }
+  },
+  {
+    "id": "bs-washday-loop",
+    "areaId": "village",
+    "kind": "furnishing",
+    "furnishingId": "washday-loop-post",
+    "pos": {
+      "x": 208,
+      "y": 464
+    }
+  },
+  {
+    "id": "bs-dandelion-dash",
+    "areaId": "meadow",
+    "kind": "furnishing",
+    "furnishingId": "dandelion-dash-post",
+    "pos": {
+      "x": 208,
+      "y": 624
+    }
+  },
+  {
+    "id": "bs-treetop-weave",
+    "areaId": "woods",
+    "kind": "furnishing",
+    "furnishingId": "treetop-weave-post",
+    "pos": {
+      "x": 304,
+      "y": 624
+    }
+  },
+  {
+    "id": "bs-haystack-hurdles",
+    "areaId": "fields",
+    "kind": "furnishing",
+    "furnishingId": "haystack-hurdles-post",
+    "pos": {
+      "x": 80,
+      "y": 432
+    }
+  },
+  {
+    "id": "bs-keeper",
+    "areaId": "village",
+    "kind": "npc-spawn",
+    "npcId": "old-bristle",
+    "pos": {
+      "x": 112,
+      "y": 624
+    }
+  }
+]

@@ -1,0 +1,4 @@
+[
+  { "id": "festboard", "kind": "festboard", "name": "Festival Calendar", "sprite": "furnishing-festboard", "line": "The year's festivals, one square each. A ribbon marks today." },
+  { "id": "feststall", "kind": "feststall", "name": "Festival Stall", "sprite": "furnishing-feststall", "line": "The village's festival stall. It has a game ready whenever a festival is on." }
+]

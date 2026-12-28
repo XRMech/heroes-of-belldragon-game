@@ -1,0 +1,4 @@
+[
+  { "id": "fe-board-inn", "areaId": "inn", "kind": "furnishing", "furnishingId": "festboard", "pos": { "x": 204, "y": 72 } },
+  { "id": "fe-stall", "areaId": "village", "kind": "furnishing", "furnishingId": "feststall", "pos": { "x": 816, "y": 264 } }
+]

@@ -80,6 +80,33 @@
       }
     }
   },
+  "tumble-gold-peg": {
+    "sheet": "art/things/tumble-gold-peg.png",
+    "frameW": 26,
+    "frameH": 30,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "tumble-hamperpillar": {
     "sheet": "art/monsters/tumble-hamperpillar.png",
     "frameW": 128,
@@ -447,6 +474,141 @@
       },
       "spent": {
         "row": 1,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "tumble-talk-iron": {
+    "sheet": "art/things/tumble-talk-iron.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "tumble-talk-kettle": {
+    "sheet": "art/things/tumble-talk-kettle.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "tumble-talk-peg": {
+    "sheet": "art/things/tumble-talk-peg.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "tumble-talk-soap": {
+    "sheet": "art/things/tumble-talk-soap.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "tumble-talk-sock": {
+    "sheet": "art/things/tumble-talk-sock.png",
+    "frameW": 32,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
         "frames": 1,
         "fps": 1
       }

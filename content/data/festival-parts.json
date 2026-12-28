@@ -1,0 +1,108 @@
+[
+  {
+    "id": "cape-fe-lantern",
+    "slot": "cape",
+    "name": "Lantern Night Cape",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/cape-bubbly.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      { "sheet": "art/lpc/cape-bubbly-l1.png", "z": 5, "ramp": "wardrobe" },
+      { "sheet": "art/wardrobe/lanterns-cape-{body}.png", "z": 48, "ramp": "trim", "trim": true }
+    ]
+  },
+  {
+    "id": "neck-fe-wash",
+    "slot": "neck",
+    "name": "Great Fresh Wash Scarf",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/neck-bubbly-scarf.png",
+    "ramp": "wardrobe",
+    "z": 50,
+    "layers": [
+      { "sheet": "art/wardrobe/suds-scarf-{body}.png", "z": 51, "ramp": "trim", "trim": true }
+    ]
+  },
+  {
+    "id": "hat-fe-bell",
+    "slot": "hat",
+    "name": "Bell's Birthday Hat",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/hat-bubbly.png",
+    "ramp": "wardrobe",
+    "z": 90,
+    "layers": [
+      { "sheet": "art/wardrobe/bells-hat-{body}.png", "z": 91, "ramp": "trim", "trim": true }
+    ]
+  },
+  {
+    "id": "bottom-fe-kite",
+    "slot": "bottom",
+    "name": "Kite Day Skirt",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/bottom-bubbly-skirt-{body}.png",
+    "ramp": "wardrobe",
+    "z": 15,
+    "layers": [
+      { "sheet": "art/wardrobe/kites-skirt-{body}.png", "z": 16, "ramp": "trim", "trim": true }
+    ]
+  },
+  {
+    "id": "extra-fe-taco",
+    "slot": "extra",
+    "name": "Taco Moon Apron",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/extra-potion-apron-{body}.png",
+    "ramp": "wardrobe",
+    "z": 26,
+    "layers": [
+      { "sheet": "art/wardrobe/tacos-apron-{body}.png", "z": 27, "ramp": "trim", "trim": true }
+    ]
+  },
+  {
+    "id": "legs-fe-turnip",
+    "slot": "legs",
+    "name": "Turnip Fair Tights",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/legs-bubbly-tights-{body}.png",
+    "ramp": "wardrobe",
+    "z": 11,
+    "layers": [
+      { "sheet": "art/wardrobe/turnips-tights-{body}.png", "z": 11, "ramp": "trim", "trim": true }
+    ]
+  },
+  {
+    "id": "cape-fe-ghost",
+    "slot": "cape",
+    "name": "Sock Ghost Cape",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/cape-starry.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      { "sheet": "art/lpc/cape-starry-l1.png", "z": 5, "ramp": "wardrobe" },
+      { "sheet": "art/wardrobe/ghosts-cape-{body}.png", "z": 48, "ramp": "trim", "trim": true }
+    ]
+  },
+  {
+    "id": "top-fe-pudding",
+    "slot": "top",
+    "name": "Pudding Week Top",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/top-patchwork-{body}.png",
+    "ramp": "wardrobe",
+    "z": 22,
+    "layers": [
+      { "sheet": "art/wardrobe/puddings-top-{body}.png", "z": 23, "ramp": "trim", "trim": true }
+    ]
+  }
+]

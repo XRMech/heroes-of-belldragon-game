@@ -1,0 +1,243 @@
+[
+  {
+    "id": "washday-loop",
+    "name": "Washday Loop",
+    "blurb": "Round the village green, under the washing and back. A nice gentle one.",
+    "areaId": "village",
+    "postId": "washday-loop-post",
+    "start": {
+      "x": 176,
+      "y": 560
+    },
+    "gates": [
+      {
+        "kind": "hoop",
+        "x": 233,
+        "y": 225
+      },
+      {
+        "kind": "hoop",
+        "x": 669,
+        "y": 97
+      },
+      {
+        "kind": "line",
+        "x": 1083,
+        "y": 257
+      },
+      {
+        "kind": "hoop",
+        "x": 1163,
+        "y": 585
+      },
+      {
+        "kind": "hoop",
+        "x": 849,
+        "y": 834
+      },
+      {
+        "kind": "line",
+        "x": 378,
+        "y": 817
+      }
+    ],
+    "ribbons": {
+      "gold": 20,
+      "silver": 27,
+      "bronze": 36
+    },
+    "level": 1
+  },
+  {
+    "id": "dandelion-dash",
+    "name": "Dandelion Dash",
+    "blurb": "Fluffy hoops over the meadow. Mind the dandelion fluff up your nose.",
+    "areaId": "meadow",
+    "postId": "dandelion-dash-post",
+    "start": {
+      "x": 144,
+      "y": 528
+    },
+    "gates": [
+      {
+        "kind": "hoop",
+        "x": 505,
+        "y": 189
+      },
+      {
+        "kind": "hoop",
+        "x": 1138,
+        "y": 173
+      },
+      {
+        "kind": "bell",
+        "x": 1695,
+        "y": 392
+      },
+      {
+        "kind": "hoop",
+        "x": 1717,
+        "y": 849
+      },
+      {
+        "kind": "hoop",
+        "x": 1415,
+        "y": 1251
+      },
+      {
+        "kind": "bell",
+        "x": 782,
+        "y": 1267
+      },
+      {
+        "kind": "hoop",
+        "x": 225,
+        "y": 1048
+      }
+    ],
+    "ribbons": {
+      "gold": 30,
+      "silver": 40,
+      "bronze": 53
+    },
+    "level": 1
+  },
+  {
+    "id": "treetop-weave",
+    "name": "Treetop Weave",
+    "blurb": "In and out of the treetops. The owls have hung their washing up here too.",
+    "areaId": "woods",
+    "postId": "treetop-weave-post",
+    "start": {
+      "x": 208,
+      "y": 560
+    },
+    "gates": [
+      {
+        "kind": "hoop",
+        "x": 346,
+        "y": 281
+      },
+      {
+        "kind": "line",
+        "x": 847,
+        "y": 355
+      },
+      {
+        "kind": "bell",
+        "x": 1258,
+        "y": 134
+      },
+      {
+        "kind": "hoop",
+        "x": 1374,
+        "y": 494
+      },
+      {
+        "kind": "line",
+        "x": 1822,
+        "y": 673
+      },
+      {
+        "kind": "bell",
+        "x": 1416,
+        "y": 898
+      },
+      {
+        "kind": "hoop",
+        "x": 1378,
+        "y": 1266
+      },
+      {
+        "kind": "line",
+        "x": 925,
+        "y": 1094
+      },
+      {
+        "kind": "bell",
+        "x": 445,
+        "y": 1221
+      },
+      {
+        "kind": "hoop",
+        "x": 475,
+        "y": 852
+      }
+    ],
+    "ribbons": {
+      "gold": 32,
+      "silver": 43,
+      "bronze": 57
+    },
+    "level": 3
+  },
+  {
+    "id": "haystack-hurdles",
+    "name": "Haystack Hurdles",
+    "blurb": "Hop the haystacks from above. A scarecrow keeps the time and loses count.",
+    "areaId": "fields",
+    "postId": "haystack-hurdles-post",
+    "start": {
+      "x": 176,
+      "y": 496
+    },
+    "gates": [
+      {
+        "kind": "hoop",
+        "x": 389,
+        "y": 251
+      },
+      {
+        "kind": "hoop",
+        "x": 888,
+        "y": 374
+      },
+      {
+        "kind": "bell",
+        "x": 1313,
+        "y": 151
+      },
+      {
+        "kind": "line",
+        "x": 1365,
+        "y": 529
+      },
+      {
+        "kind": "hoop",
+        "x": 1824,
+        "y": 715
+      },
+      {
+        "kind": "hoop",
+        "x": 1369,
+        "y": 907
+      },
+      {
+        "kind": "bell",
+        "x": 1325,
+        "y": 1286
+      },
+      {
+        "kind": "line",
+        "x": 895,
+        "y": 1066
+      },
+      {
+        "kind": "hoop",
+        "x": 399,
+        "y": 1195
+      },
+      {
+        "kind": "hoop",
+        "x": 497,
+        "y": 821
+      }
+    ],
+    "ribbons": {
+      "gold": 33,
+      "silver": 44,
+      "bronze": 59
+    },
+    "level": 3
+  }
+]

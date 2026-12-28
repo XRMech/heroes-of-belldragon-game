@@ -111,6 +111,14 @@
       "Somebody ate Gerald. I am not cross. I am just going to look at Wren for a while."
     ],
     "lineSets": [
+      { "when": { "flag": "fest:lantern" }, "lines": ["Lantern Night! I baked lantern buns. They glow a bit. That is the jam.", "Mind the river. Do not float the buns."] },
+      { "when": { "flag": "fest:wash" }, "lines": ["Great Fresh Wash! I washed my apron. Twice. It came out the same. Soapier.", "Gerald has been washed. He is smaller now. And shinier."] },
+      { "when": { "flag": "fest:bell" }, "lines": ["Bell's Birthday! I made a bell-shaped bun. It goes ding if you drop it.", "Happy birthday, Bell! You do not look a day over ding."] },
+      { "when": { "flag": "fest:kite" }, "lines": ["Kite-and-Sheet Day! A bun flew off my tray. It is a kite bun now.", "Tie a string on your bun. Trust me."] },
+      { "when": { "flag": "fest:taco" }, "lines": ["Taco Moon! I do not bake tacos. I bake taco-shaped buns. They are bread. Sorry.", "Eat under the moon. Crumbs under the moon are free."] },
+      { "when": { "flag": "fest:turnip" }, "lines": ["Turnip Fair! Turnip buns! Turnip bread! Turnip... bun. It is mostly turnip.", "I won a ribbon last year. For being the only entry."] },
+      { "when": { "flag": "fest:ghost" }, "lines": ["Sock Ghost Night! Boo-berry buns. They are just blueberry. Boo.", "A sock ghost took a bun. I let it. It looked cold."] },
+      { "when": { "flag": "fest:pudding" }, "lines": ["Pudding Week! It is not my week. But I will lend my spoon.", "Pass the pudding to the left. No, my left. No, MY left."] },
       {
         "when": { "flag": "story:clean:neverbeast" },
         "lines": [
@@ -170,6 +178,14 @@
       "Everything here is named Bell or Dragon. My left boot is Bell. Guess the right one."
     ],
     "lineSets": [
+      { "when": { "flag": "fest:lantern" }, "lines": ["I am allowed to stay up for Lantern Night! I will watch the lanterns. And blink. Not at the same time.", "My lantern is the best lantern. It is also on fire a bit. Grown-ups are helping."] },
+      { "when": { "flag": "fest:wash" }, "lines": ["It is the Great Fresh Wash! I get to jump in the suds. It is a rule.", "I washed my left boot. Bell is very clean now."] },
+      { "when": { "flag": "fest:bell" }, "lines": ["It is the bell's birthday! Is it a hundred? Is it a thousand? Does it get cake?", "I rang the bell and it rang me back. I think."] },
+      { "when": { "flag": "fest:kite" }, "lines": ["I have a kite! It is a sheet! It is also my bed! I am not sleeping tonight.", "Higher! Higher! Okay, that is too high. Come back!"] },
+      { "when": { "flag": "fest:taco" }, "lines": ["Taco Moon! The moon looks like a taco! Or the taco looks like the moon! Or both.", "I put beans on the bottom. Everybody knows beans go on the bottom."] },
+      { "when": { "flag": "fest:turnip" }, "lines": ["The turnip is bigger than me! I measured. I stood on a box. It was still bigger.", "I rolled a turnip and it went around the whole lane! It was lost. It came back."] },
+      { "when": { "flag": "fest:ghost" }, "lines": ["Sock Ghost Night! I am not scared. My knees are just doing a dance.", "I found a ghost! It was my other sock. It said boo. I said hi."] },
+      { "when": { "flag": "fest:pudding" }, "lines": ["Pudding Week! Pass it to me! No, to me! I am the best at holding.", "I counted the passes. I counted wrong. Pudding is hard."] },
       {
         "when": { "flag": "story:clean:neverbeast" },
         "lines": [
@@ -683,6 +699,38 @@
           "Dark Lord Evil asked if I was a real dragon. I said no. He looked so sad I let him hold a spoon.",
           "My stew pot says the bell is back. For once it is right. Do not tell it I said so."
         ]
+      },
+      {
+        "when": { "flag": "ck:ordered" },
+        "lines": [
+          "The orders keep coming! The whole village wants your cooking now.",
+          "I pin the order slips by the counter. Make what is asked and I send it out.",
+          "Someone sent back an empty plate with a drawing of a smile. I have it on my wall."
+        ]
+      },
+      {
+        "when": { "flag": "ck:together" },
+        "lines": [
+          "Two cooks at two stoves! The kitchen has not been this busy since the great toast rush.",
+          "When you make a dish together, you both get a helping. That is the rule. I made it up.",
+          "One stirs, one flips. That is teamwork. And soup."
+        ]
+      },
+      {
+        "when": { "flag": "ck:great" },
+        "lines": [
+          "Three stars! Not even I get three stars. Well. Sometimes. On toast.",
+          "Perfect cooking makes two helpings. Eat one, share one. Or eat both. I will not look.",
+          "Did you see the order slips? People are asking for your dishes by name."
+        ]
+      },
+      {
+        "when": { "flag": "ck:cooked" },
+        "lines": [
+          "You stirred! You flipped! You chopped! You are a real chef now. Mostly.",
+          "A slip is not a mistake. It is a surprise dish. I invented most of mine that way.",
+          "Bring a friend. The other stove gets lonely."
+        ]
       }
     ]
   },
@@ -805,6 +853,27 @@
       "'GONE OUT. I am NOT at bath. I am NEVER at bath. Signed, Dark Lord Evil.'",
       "'Moved to the village, by the washing line. Do NOT visit. ...Unless you bring toast.'",
       "'P.S. If you see a lavender villain in a towel, that is NOT me. It is a different one.'"
+    ]
+  },
+  {
+    "id": "old-bristle",
+    "name": "Old Bristle",
+    "sprite": "thing-old-bristle",
+    "lines": [
+      "I was the best broom in Belldragon. Swept every floor. Then I retired. Now I teach.",
+      "A broom is not for sweeping, dearie. Well. It IS. But it is also for flying.",
+      "Help an old broom out and I shall find you a broom of your own. I know people. Brooms. People."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "q-broom-3" },
+        "lines": [
+          "Off you pop! Point your broom at a broom post to fly somewhere you have been.",
+          "Jump, and jump again in the air, to hop on. Jump to hop off. No broom in a fight!",
+          "Courses at the flight posts! Hoops, bells and washing lines. I used to be a washing line. Long story.",
+          "More brooms? Win ribbons on the courses. Or make one in the workshop, bit by bit."
+        ]
+      }
     ]
   }
 ]
