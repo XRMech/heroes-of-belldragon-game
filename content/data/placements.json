@@ -12,7 +12,7 @@
   { "id": "photobooth-village", "areaId": "village", "kind": "furnishing", "furnishingId": "village-photobooth", "pos": { "x": 544, "y": 668 } },
   { "id": "photoframe-loft-1", "areaId": "loft", "kind": "furnishing", "furnishingId": "photo-frame-1", "pos": { "x": 332, "y": 90 } },
   { "id": "photoframe-loft-2", "areaId": "loft", "kind": "furnishing", "furnishingId": "photo-frame-2", "pos": { "x": 64, "y": 90 } },
-  { "id": "photoframe-loft-3", "areaId": "loft", "kind": "furnishing", "furnishingId": "photo-frame-3", "pos": { "x": 480, "y": 376 } },
+  { "id": "photoframe-loft-3", "areaId": "loft", "kind": "furnishing", "furnishingId": "photo-frame-3", "pos": { "x": 416, "y": 376 } },
   { "id": "say-stone", "areaId": "meadow", "kind": "npc-spawn", "npcId": "stone", "pos": { "x": 272, "y": 400 } },
   { "id": "say-gerald-meadow", "areaId": "meadow", "kind": "npc-spawn", "npcId": "gerald", "pos": { "x": 1840, "y": 1360 } },
   { "id": "bush-meadow-1", "areaId": "meadow", "kind": "gather-spawn", "gatherId": "rustle-bush", "pos": { "x": 336, "y": 848 } },
