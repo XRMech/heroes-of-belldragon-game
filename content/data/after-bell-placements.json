@@ -1,7 +1,7 @@
 [
   { "id": "ab-say-signpost", "areaId": "village", "kind": "npc-spawn", "npcId": "signpost-fresh", "pos": { "x": 912, "y": 400 }, "when": { "from": { "questDone": "q-bell" } } },
   { "id": "ab-say-washing", "areaId": "village", "kind": "npc-spawn", "npcId": "washing-full", "pos": { "x": 176, "y": 816 }, "when": { "from": { "questDone": "q-bell" } } },
-  { "id": "ab-say-washing-2", "areaId": "village", "kind": "npc-spawn", "npcId": "washing-full", "pos": { "x": 1072, "y": 848 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-say-washing-2", "areaId": "village", "kind": "npc-spawn", "npcId": "washing-full", "pos": { "x": 1008, "y": 848 }, "when": { "from": { "questDone": "q-bell" } } },
   { "id": "ab-say-evil-wall", "areaId": "village", "kind": "npc-spawn", "npcId": "evil-wall", "pos": { "x": 1200, "y": 912 }, "when": { "from": { "questDone": "q-bell" } } },
   { "id": "ab-say-bunting", "areaId": "village", "kind": "npc-spawn", "npcId": "bunting", "pos": { "x": 656, "y": 336 }, "when": { "from": { "questDone": "q-bell" } } },
   { "id": "ab-say-bunting-2", "areaId": "village", "kind": "npc-spawn", "npcId": "bunting", "pos": { "x": 1040, "y": 336 }, "when": { "from": { "questDone": "q-bell" } } },

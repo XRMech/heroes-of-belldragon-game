@@ -129,8 +129,8 @@
      "rotation": 0,
      "type": "exit",
      "visible": true,
-     "width": 32,
-     "x": 224,
+     "width": 96,
+     "x": 192,
      "y": 256,
      "properties": [
       {
@@ -169,8 +169,8 @@
      "rotation": 0,
      "type": "exit",
      "visible": true,
-     "width": 32,
-     "x": 960,
+     "width": 96,
+     "x": 928,
      "y": 256,
      "properties": [
       {
@@ -209,8 +209,8 @@
      "rotation": 0,
      "type": "exit",
      "visible": true,
-     "width": 32,
-     "x": 224,
+     "width": 96,
+     "x": 192,
      "y": 736,
      "properties": [
       {
@@ -254,8 +254,8 @@
      "rotation": 0,
      "type": "exit",
      "visible": true,
-     "width": 32,
-     "x": 960,
+     "width": 96,
+     "x": 928,
      "y": 736,
      "properties": [
       {
