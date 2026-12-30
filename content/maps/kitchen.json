@@ -104,7 +104,7 @@
      "type": "npc-spawn",
      "visible": true,
      "width": 0,
-     "x": 144,
+     "x": 176,
      "y": 176,
      "point": true,
      "properties": [
@@ -199,7 +199,7 @@
      "type": "npc-spawn",
      "visible": true,
      "width": 0,
-     "x": 432,
+     "x": 368,
      "y": 336,
      "point": true,
      "properties": [

@@ -26,6 +26,6 @@
     "areaId": "lanes-row",
     "kind": "gather-spawn",
     "gatherId": "lanes-pegbag",
-    "pos": { "x": 272, "y": 208 }
+    "pos": { "x": 304, "y": 176 }
   }
 ]
