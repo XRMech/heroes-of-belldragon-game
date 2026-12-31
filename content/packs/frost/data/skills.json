@@ -1,0 +1,10 @@
+[
+  {
+    "id": "frost-snowball",
+    "name": "Snowball Toss",
+    "description": "Pip throws a soft snowball at the nearest monster. It stops to brush it off.",
+    "icon": "art/icons/skill-frost-snowball.png",
+    "cooldownMs": 8000,
+    "effect": { "kind": "stun", "radius": 140, "durationMs": 1400, "nearestOnly": true, "damageMult": 0.4 }
+  }
+]

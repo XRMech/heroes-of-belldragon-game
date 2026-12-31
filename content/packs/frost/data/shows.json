@@ -1,0 +1,92 @@
+[
+  {
+    "id": "frost-contest",
+    "name": "the snowman contest",
+    "trigger": { "questDone": "frost-q-contest" },
+    "stage": "art/show/contest-stage.png",
+    "seenHint": "contest-seen",
+    "credits": true,
+    "pages": [
+      {
+        "speaker": "frost-hattie",
+        "text": "Welcome, everyone, to the Great Snowman Contest! Cocoa is on the table. Mittens are on the hooks.",
+        "enter": ["frost-thing-cocoa"]
+      },
+      {
+        "speaker": "frost-snowbert",
+        "text": "Actually... I mean... hello! I'm the judge. I will judge very NICELY.",
+        "enter": ["frost-npc-snowbert"]
+      },
+      {
+        "text": "Farmer Tobin's snowman has a turnip nose. The turnip has its own little snowman.",
+        "enter": ["frost-thing-snowman-small"]
+      },
+      {
+        "speaker": "frost-skidsy",
+        "text": "Mine is a snowman ON a sledge. It is going quite fast. It has left.",
+        "enter": ["frost-thing-sledges"]
+      },
+      {
+        "text": "Pim's snowman holds a fishing rod. It has already caught more than Pim. A boot.",
+        "enter": ["frost-thing-boot"]
+      },
+      {
+        "speaker": "frost-dottie",
+        "text": "Mine is four hundred icicles. I have named every one. That one is Sir Drips-a-Lot Junior.",
+        "enter": ["frost-thing-icicle"]
+      },
+      {
+        "speaker": "frost-evil",
+        "text": "Mine is a snowman of ME. Holding a sign. The sign says SORRY. It is a VERY small sign.",
+        "enter": ["frost-thing-snow-heap"]
+      },
+      {
+        "speaker": "frost-snowbert",
+        "text": "Most Improved goes to... Dark Lord Evil!",
+        "enter": ["frost-thing-cups"]
+      },
+      {
+        "speaker": "frost-evil",
+        "text": "I have never won ANYTHING. I am not crying. It is snow. In my eye. Both eyes.",
+        "enter": ["frost-npc-evil"]
+      },
+      {
+        "text": "The helmet goes in a drawer. With a lock. And a note on the lock that says NO.",
+        "enter": ["frost-thing-helmet"]
+      },
+      { "thanks": true },
+      {
+        "text": "Up on the summit, the Frostbell rings all by itself. Tinkle.",
+        "enter": ["frost-thing-frostbell"],
+        "sound": "frost-tinkle"
+      },
+      {
+        "text": "The snow comes down clean and white. Perfect for one thing."
+      },
+      {
+        "text": "SPLAT!",
+        "big": true,
+        "enter": ["fx-frost-puff"],
+        "sound": "frost-splat"
+      },
+      {
+        "speaker": "frost-hattie",
+        "text": "Cocoa for everyone! Even snowmen. Especially snowmen. Mind the steam, Snowbert."
+      }
+    ],
+    "after": [
+      {
+        "text": "A snowball with a letter in it hit Elder Maren's window. Something is wrong up on the Frostbell Peaks.",
+        "when": { "from": { "questDone": "q-bell" }, "until": { "questDone": "frost-q-letter" } }
+      },
+      {
+        "text": "The Frostbell rings clean. The snow is white. Go and throw some.",
+        "when": { "from": { "questDone": "frost-q-contest" } }
+      },
+      {
+        "text": "Snowbert judges a snowman every day now. Everyone wins. Nicely.",
+        "when": { "from": { "questDone": "frost-q-contest" } }
+      }
+    ]
+  }
+]

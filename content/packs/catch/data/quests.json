@@ -1,0 +1,46 @@
+[
+  {
+    "id": "catch-q-pond",
+    "title": "Something From the Pond",
+    "giverNpcId": "elder",
+    "askText": "I would love a Shimmer Scale for my window. Fish like to be asked nicely. Two, please!",
+    "thanksText": "Look how it glitters! The window is the best in the village now. The fish may take a bow.",
+    "requires": ["q-pledge"],
+    "objectives": [{ "kind": "collect", "materialId": "catch-scale", "count": 2 }],
+    "reward": { "points": 2, "materials": { "herb": 2 }, "coins": 5 },
+    "remindText": "Two Shimmer Scales from a pond. Be patient. Fish are not in a hurry."
+  },
+  {
+    "id": "catch-q-bubbles",
+    "title": "Jars of Bubbles",
+    "giverNpcId": "healer",
+    "askText": "Bubble Jars make my patients smile. Could you fish for three? Do not pop them. They are shy.",
+    "thanksText": "Three jars of bubbles! The whole clinic is giggling. I call that medicine.",
+    "requires": ["q-pledge"],
+    "objectives": [{ "kind": "collect", "materialId": "catch-bubble", "count": 3 }],
+    "reward": { "points": 2, "materials": { "mint": 2 }, "coins": 5 },
+    "remindText": "Three Bubble Jars, please. Any pond has some, if you are quick and kind."
+  },
+  {
+    "id": "catch-q-honey",
+    "title": "Buzz Honey for Toast",
+    "giverNpcId": "farmer",
+    "askText": "My toast wants Buzz Honey. Creep up on the bugs in a flower bed and say please. Two dabs!",
+    "thanksText": "Mmm, it hums on the toast! The cows are listening. They have never heard toast hum.",
+    "requires": ["q-pledge"],
+    "objectives": [{ "kind": "collect", "materialId": "catch-honey", "count": 2 }],
+    "reward": { "points": 2, "materials": { "wheat": 2 }, "coins": 5 },
+    "remindText": "Two dabs of Buzz Honey from the bug patches. Creep. Do not stomp."
+  },
+  {
+    "id": "catch-q-glow",
+    "title": "A Night Light",
+    "giverNpcId": "smith",
+    "askText": "My forge is too bright to sleep by. A pinch of Glow Dust makes a night light. Two pinches? Catch some bugs!",
+    "thanksText": "A soft little glow, just right. Now my forge sleeps like a log. A very quiet log.",
+    "requires": ["q-pledge"],
+    "objectives": [{ "kind": "collect", "materialId": "catch-glow", "count": 2 }],
+    "reward": { "points": 3, "materials": { "wood": 2 }, "coins": 8 },
+    "remindText": "Two pinches of Glow Dust. Fireflies and moths in the quiet places have it."
+  }
+]

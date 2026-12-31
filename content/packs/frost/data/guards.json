@@ -1,0 +1,26 @@
+[
+  {
+    "id": "frost-lake-guard",
+    "areaId": "frost-lake",
+    "monsterId": "frost-great-skiddle",
+    "pos": { "x": 1264, "y": 464 },
+    "chest": {
+      "pos": { "x": 1136, "y": 464 },
+      "materials": { "frost-icicle": 2, "frost-snowberry": 2, "frost-bean-seed": 1 },
+      "treasure": "frost-t-hood"
+    },
+    "gate": { "x": 1184, "y": 192, "w": 160, "h": 32 }
+  },
+  {
+    "id": "frost-caves-guard",
+    "areaId": "frost-caves",
+    "monsterId": "frost-mount-woollump",
+    "pos": { "x": 1744, "y": 176 },
+    "chest": {
+      "pos": { "x": 1872, "y": 176 },
+      "materials": { "frost-wool": 3, "frost-coal": 2 },
+      "treasure": "frost-t-glacier"
+    },
+    "gate": { "x": 2048, "y": 128, "w": 32, "h": 96 }
+  }
+]

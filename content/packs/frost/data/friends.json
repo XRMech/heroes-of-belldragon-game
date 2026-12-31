@@ -1,0 +1,72 @@
+[
+  {
+    "monsterId": "frost-slushpup",
+    "snack": "frost-snowberry",
+    "dish": "frost-cocoa",
+    "run": "bounce",
+    "lines": [
+      "Throw me! No, wait! Don't! Okay, maybe!",
+      "I'm a snowball AND a puppy. Twice as good.",
+      "It's a bit warm down here. I'm fine. *drip*",
+      "Snowberries make me fizzy. In a good way."
+    ],
+    "yum": "Berry! I'm a pink snowball now! Wait. Oh no.",
+    "nope": "Not that. But you can throw me. Gently."
+  },
+  {
+    "monsterId": "frost-skiddle",
+    "snack": "frost-icicle",
+    "dish": "frost-snowman-soup",
+    "run": "waddle",
+    "lines": [
+      "Tummy slide! Tummy slide! Watch!",
+      "I slid here all the way from the lake. Mostly.",
+      "Grass is NOT good for sliding. I checked.",
+      "An icicle would be lovely. Just saying."
+    ],
+    "yum": "Crunchy! Like a tummy slide for your mouth!",
+    "nope": "No thank you. I only eat things that crunch."
+  },
+  {
+    "monsterId": "frost-lobsnob",
+    "snack": "frost-coal",
+    "dish": "frost-snowman-soup",
+    "run": "hop",
+    "lines": [
+      "I've decided to be humble now. It's going very well.",
+      "Catch! ...Oh, I don't throw things anymore.",
+      "I'm missing a button. A coal button. Very smart.",
+      "Snowbert says hello. He says it NICELY now."
+    ],
+    "yum": "A BUTTON! Look how smart I am now! Humbly smart!",
+    "nope": "Hmph. Not a button. Not even slightly buttony."
+  },
+  {
+    "monsterId": "frost-woollump",
+    "snack": "frost-bean",
+    "dish": "frost-marshmallow",
+    "run": "nap",
+    "lines": [
+      "Mmm. Soft grass. Soft snow. Soft everything.",
+      "I counted sheep. Then I remembered I am one.",
+      "Stroke the wool. It's very fluffy. Mmm.",
+      "Something chocolatey would be nice. Mmm."
+    ],
+    "yum": "Mmm. Chocolatey. Time for a lie down.",
+    "nope": "Mmmff. Not that one. Too... not beany."
+  },
+  {
+    "monsterId": "frost-flurrybat",
+    "snack": "frost-icicle",
+    "dish": "frost-cocoa",
+    "run": "flutter",
+    "lines": [
+      "Flap! Hello! Flap! That's all. Flap!",
+      "I'm twinkly. Did you notice? Look. LOOK.",
+      "Caves are dark. The green is bright. Ow. Nice.",
+      "Sparkly icicles are my favourite things."
+    ],
+    "yum": "It sparkles! Now I sparkle! We BOTH sparkle!",
+    "nope": "Flap! No! Flap flap! I mean, no thank you."
+  }
+]

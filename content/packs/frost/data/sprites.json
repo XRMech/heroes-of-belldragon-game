@@ -1,0 +1,2282 @@
+{
+  "companion-frost-pip": {
+    "sheet": "art/companions/frost-pip.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move": {
+        "row": 0,
+        "frames": 2,
+        "fps": 4
+      },
+      "cheer": {
+        "row": 1,
+        "frames": 2,
+        "fps": 6
+      }
+    }
+  },
+  "frost-ab-bobble-pup": {
+    "sheet": "art/monsters/frost-ab-bobble-pup.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-ab-half-snow": {
+    "sheet": "art/monsters/frost-ab-half-snow.png",
+    "frameW": 96,
+    "frameH": 96,
+    "scale": 1,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-ab-skate-skiddle": {
+    "sheet": "art/monsters/frost-ab-skate-skiddle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-ab-twinkle-bat": {
+    "sheet": "art/monsters/frost-ab-twinkle-bat.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-bean-pod": {
+    "sheet": "art/gathers/frost-bean-pod.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "ready": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "spent": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-broom-icicle": {
+    "sheet": "art/brooms/broom-icicle.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
+  "frost-broompost": {
+    "sheet": "art/furnishings/broompost.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-craft-cocoa": {
+    "sheet": "art/garden/frost-cocoa.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-craft-marshmallow": {
+    "sheet": "art/garden/frost-marshmallow.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-craft-snowglobe": {
+    "sheet": "art/garden/frost-snowglobe.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-craft-snowman-soup": {
+    "sheet": "art/garden/frost-snowman-soup.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-flightpost": {
+    "sheet": "art/furnishings/flightpost.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-flurrybat": {
+    "sheet": "art/monsters/frost-flurrybat.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-great-skiddle": {
+    "sheet": "art/monsters/frost-great-skiddle.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-keepsake-fr-flurrybat": {
+    "sheet": "art/keepsakes/fr-frost-flurrybat.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-keepsake-fr-lobsnob": {
+    "sheet": "art/keepsakes/fr-frost-lobsnob.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-keepsake-fr-skiddle": {
+    "sheet": "art/keepsakes/fr-frost-skiddle.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-keepsake-fr-slushpup": {
+    "sheet": "art/keepsakes/fr-frost-slushpup.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-keepsake-fr-woollump": {
+    "sheet": "art/keepsakes/fr-frost-woollump.png",
+    "frameW": 28,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-keepsake-frostbell": {
+    "sheet": "art/keepsakes/frost-frostbell.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-keepsake-sledge": {
+    "sheet": "art/keepsakes/frost-sledge.png",
+    "frameW": 40,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-keepsake-snowglobe": {
+    "sheet": "art/keepsakes/frost-snowglobe.png",
+    "frameW": 24,
+    "frameH": 28,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-lobsnob": {
+    "sheet": "art/monsters/frost-lobsnob.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-mount-woollump": {
+    "sheet": "art/monsters/frost-mount-woollump.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-npc-evil": {
+    "sheet": "art/npcs/frost-evil.png",
+    "frameW": 64,
+    "frameH": 64,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      }
+    }
+  },
+  "frost-npc-flurrybat-clean": {
+    "sheet": "art/npcs/frost-flurrybat-clean.png",
+    "frameW": 64,
+    "frameH": 64,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-npc-lobsnob-clean": {
+    "sheet": "art/npcs/frost-lobsnob-clean.png",
+    "frameW": 64,
+    "frameH": 64,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-npc-skiddle-calm": {
+    "sheet": "art/npcs/frost-skiddle-calm.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      }
+    }
+  },
+  "frost-npc-skiddle-clean": {
+    "sheet": "art/npcs/frost-skiddle-clean.png",
+    "frameW": 64,
+    "frameH": 64,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-npc-slushpup-clean": {
+    "sheet": "art/npcs/frost-slushpup-clean.png",
+    "frameW": 64,
+    "frameH": 64,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-npc-snowbert": {
+    "sheet": "art/npcs/frost-snowbert.png",
+    "frameW": 160,
+    "frameH": 180,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      }
+    }
+  },
+  "frost-npc-woollump-calm": {
+    "sheet": "art/npcs/frost-woollump-calm.png",
+    "frameW": 128,
+    "frameH": 128,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 1
+      }
+    }
+  },
+  "frost-npc-woollump-clean": {
+    "sheet": "art/npcs/frost-woollump-clean.png",
+    "frameW": 64,
+    "frameH": 64,
+    "scale": 1,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-plant-bean": {
+    "sheet": "art/garden/plant-frost-bean.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 1
+      }
+    }
+  },
+  "frost-skiddle": {
+    "sheet": "art/monsters/frost-skiddle.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-sledge": {
+    "sheet": "art/rides/frost-sledge.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
+  "frost-slushpup": {
+    "sheet": "art/monsters/frost-slushpup.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-snow-it-all": {
+    "sheet": "art/monsters/frost-snow-it-all.png",
+    "frameW": 180,
+    "frameH": 180,
+    "scale": 1,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "frost-snowberry-bush": {
+    "sheet": "art/gathers/frost-snowberry-bush.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "ready": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "spent": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-boot": {
+    "sheet": "art/things/frost-boot.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-brazier": {
+    "sheet": "art/things/frost-brazier.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 3
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 3
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 3
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 3
+      }
+    }
+  },
+  "frost-thing-chime": {
+    "sheet": "art/things/frost-chime.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-cocoa": {
+    "sheet": "art/things/frost-cocoa.png",
+    "frameW": 48,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-cups": {
+    "sheet": "art/things/frost-cups.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-echo": {
+    "sheet": "art/things/frost-echo.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-fish-ice": {
+    "sheet": "art/things/frost-fish-ice.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    },
+    "bakedShadow": true
+  },
+  "frost-thing-frostbell": {
+    "sheet": "art/things/frost-frostbell.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-frostbell-grey": {
+    "sheet": "art/things/frost-frostbell-grey.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-glow": {
+    "sheet": "art/things/frost-glow.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 2,
+        "fps": 2
+      }
+    }
+  },
+  "frost-thing-helmet": {
+    "sheet": "art/things/frost-helmet.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-hole": {
+    "sheet": "art/things/frost-hole.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    },
+    "bakedShadow": true
+  },
+  "frost-thing-hooks": {
+    "sheet": "art/things/frost-hooks.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-icicle": {
+    "sheet": "art/things/frost-icicle.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-letter": {
+    "sheet": "art/things/frost-letter.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-mitten-left": {
+    "sheet": "art/things/frost-mitten-left.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-mitten-right": {
+    "sheet": "art/things/frost-mitten-right.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-scarecrow": {
+    "sheet": "art/things/frost-scarecrow.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-sign": {
+    "sheet": "art/things/frost-sign.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-sledges": {
+    "sheet": "art/things/frost-sledges.png",
+    "frameW": 48,
+    "frameH": 40,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-slush": {
+    "sheet": "art/things/frost-slush.png",
+    "frameW": 48,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    },
+    "bakedShadow": true
+  },
+  "frost-thing-snail": {
+    "sheet": "art/things/frost-snail.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-snow-cat": {
+    "sheet": "art/things/frost-snow-cat.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-snow-heap": {
+    "sheet": "art/things/frost-snow-heap.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-snowman": {
+    "sheet": "art/things/frost-snowman.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-thing-snowman-small": {
+    "sheet": "art/things/frost-snowman-small.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "frost-woollump": {
+    "sheet": "art/monsters/frost-woollump.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "wobble": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4
+      },
+      "blink": {
+        "row": 3,
+        "frames": 3,
+        "fps": 4
+      },
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-left": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-left": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-down": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      },
+      "idle-right": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 1,
+        "frames": 4,
+        "fps": 6
+      },
+      "attack-right": {
+        "row": 2,
+        "frames": 3,
+        "fps": 8
+      }
+    }
+  },
+  "fx-frost-puff": {
+    "sheet": "art/fx/frost-puff.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "play": {
+        "row": 0,
+        "frames": 4,
+        "fps": 10
+      }
+    }
+  },
+  "fx-frost-slushball": {
+    "sheet": "art/fx/frost-slushball.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "play": {
+        "row": 0,
+        "frames": 4,
+        "fps": 8
+      }
+    }
+  },
+  "npc-frost-dottie": {
+    "sheet": "art/npcs/frost-dottie.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "npc-frost-hattie": {
+    "sheet": "art/npcs/frost-hattie.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "npc-frost-pim": {
+    "sheet": "art/npcs/frost-pim.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "npc-frost-skidsy": {
+    "sheet": "art/npcs/frost-skidsy.png",
+    "frameW": 64,
+    "frameH": 64,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  }
+}

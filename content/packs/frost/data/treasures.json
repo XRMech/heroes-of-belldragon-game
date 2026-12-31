@@ -1,0 +1,33 @@
+[
+  {
+    "id": "frost-t-scarf",
+    "name": "Snowflake Scarf",
+    "description": "A long woolly scarf with snowflakes all over. Hattie knitted it.",
+    "parts": ["frost-neck-scarf"]
+  },
+  {
+    "id": "frost-t-hood",
+    "name": "Snowflake Hood",
+    "description": "A cosy hood with snowflakes. Your ears say thank you.",
+    "parts": ["frost-hat-hood"]
+  },
+  {
+    "id": "frost-t-tights",
+    "name": "Snowflake Tights",
+    "description": "Warm tights with tiny snowflakes. Toasty knees!",
+    "parts": ["frost-legs-tights"],
+    "price": 60
+  },
+  {
+    "id": "frost-t-cape",
+    "name": "Snowflake Cape",
+    "description": "A swishy cape that sparkles like new snow. Very heroic. Very warm.",
+    "parts": ["frost-cape"]
+  },
+  {
+    "id": "frost-t-glacier",
+    "name": "Glacier",
+    "description": "A cool icy blue, like the inside of a glacier. Brrr-illiant.",
+    "colours": ["glacier"]
+  }
+]

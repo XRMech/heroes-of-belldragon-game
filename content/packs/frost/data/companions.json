@@ -1,0 +1,19 @@
+[
+  {
+    "id": "frost-pip",
+    "name": "Pip",
+    "description": "A Slushpup from Mitten Path. After the contest it asked if it could come along. You said yes.",
+    "sprite": "companion-frost-pip",
+    "moves": "walks",
+    "strength": { "defense": 1 },
+    "skillId": "frost-snowball",
+    "aid": {
+      "name": "Fluffy Bump",
+      "description": "When a monster bumps you, Pip bumps it back, all fluff, and it gets pushed away.",
+      "cooldownMs": 15000,
+      "trigger": "hurtClose",
+      "effect": { "kind": "pushBack", "distance": 48 }
+    },
+    "onlyWhen": { "questDone": "frost-q-contest" }
+  }
+]

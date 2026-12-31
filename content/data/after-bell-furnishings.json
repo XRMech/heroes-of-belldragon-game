@@ -5,5 +5,12 @@
     "name": "Second Helpings",
     "sprite": "furnishing-ab-helpings",
     "line": "Miss the mess? Pick a place and it gets grubby again, just for you. Clean it for a thank-you!"
+  },
+  {
+    "id": "bell-rope",
+    "kind": "bellrope",
+    "name": "Bell Rope",
+    "sprite": "furnishing-bellrope",
+    "line": "Ring the Great Bell again? Every place wakes up grumpy, with new tricks and new prizes."
   }
 ]

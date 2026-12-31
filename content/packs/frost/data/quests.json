@@ -1,0 +1,113 @@
+[
+  {
+    "id": "frost-q-letter",
+    "title": "A Snowy Letter",
+    "giverNpcId": "elder",
+    "askText": "A snowball hit my window with a letter inside! The rest is stuck on the west gate. Go and read it, dear?",
+    "remindText": "The snowball is stuck on the west gate. Gently. It is a letter.",
+    "thanksText": "Hattie at the Frostbell Lodge needs help! I've opened the west gate. Wrap up warm, dears.",
+    "requires": ["q-bell"],
+    "objectives": [{ "kind": "talk", "npcId": "frost-letter" }],
+    "reward": { "points": 1, "materials": {}, "coins": 5 }
+  },
+  {
+    "id": "frost-q-welcome",
+    "title": "A Warm Welcome",
+    "giverNpcId": "frost-hattie",
+    "askText": "Welcome, dears! Come in, get warm. That sulking heap by the fire knows what went wrong. Ask him.",
+    "remindText": "He's by the fire, in three blankets. He won't bite. He might sulk.",
+    "thanksText": "A snowman in his old helmet. Of course. Here, a scarf each. Try it on at my mirror!",
+    "requires": ["frost-q-letter"],
+    "objectives": [{ "kind": "talk", "npcId": "frost-evil" }],
+    "reward": { "points": 1, "materials": {}, "coins": 5, "treasure": "frost-t-scarf" }
+  },
+  {
+    "id": "frost-q-slush",
+    "title": "Grubby Snowballs",
+    "giverNpcId": "frost-hattie",
+    "askText": "The Slushpups on the path are all over slush, poor things. Bonk five of them clean for me?",
+    "remindText": "Five Slushpups, bonked clean. They're grubby, not bad.",
+    "thanksText": "Listen to them yapping! Happy pups. Here, frost beans. For cocoa.",
+    "requires": ["frost-q-welcome"],
+    "objectives": [{ "kind": "defeat", "monsterId": "frost-slushpup", "count": 5 }],
+    "reward": { "points": 2, "materials": { "frost-bean": 2 }, "coins": 8 }
+  },
+  {
+    "id": "frost-q-run",
+    "title": "First Run",
+    "giverNpcId": "frost-skidsy",
+    "askText": "Want a go on the Sledge Run? It goes all the way down! Stopping is optional. Mostly.",
+    "remindText": "The Run starts just east of here. Sit down and go WHEE.",
+    "thanksText": "You went WHEEEE, didn't you? I heard you from up here. Again! Again!",
+    "requires": ["frost-q-welcome"],
+    "objectives": [{ "kind": "reach", "areaId": "frost-run" }],
+    "reward": { "points": 1, "materials": {}, "coins": 6 }
+  },
+  {
+    "id": "frost-q-berries",
+    "title": "Snowberry Picking",
+    "giverNpcId": "frost-pim",
+    "askText": "Twenty years I've fished here. Eleven boots. I'd like a snack. Five snowberries? The islands have lots.",
+    "remindText": "Snowberries grow on the islands. Slide over. Mind the edges. There are no edges.",
+    "thanksText": "Lovely! Tart and cold, like me. Here, a few coins. Not boots. I checked.",
+    "requires": ["frost-q-welcome"],
+    "objectives": [{ "kind": "collect", "materialId": "frost-snowberry", "count": 5 }],
+    "reward": { "points": 2, "materials": {}, "coins": 8 }
+  },
+  {
+    "id": "frost-q-pim",
+    "title": "Keep Pim Safe",
+    "giverNpcId": "frost-pim",
+    "askText": "Here come the Skiddles, sliding at my fishing hole! Stand by me while they come? Three of them.",
+    "remindText": "Tummies coming! Keep them off my hole, please.",
+    "thanksText": "Three clean Skiddles, sliding off happy. And my hole is still a hole!",
+    "failText": "Whoosh. Right over me. Shall we try that again?",
+    "requires": ["frost-q-berries"],
+    "objectives": [{ "kind": "protect", "npcId": "frost-pim", "monsterId": "frost-skiddle", "waves": 3, "perWave": 1 }],
+    "reward": { "points": 2, "materials": { "frost-icicle": 2 }, "coins": 10 }
+  },
+  {
+    "id": "frost-q-bats",
+    "title": "Name That Icicle",
+    "giverNpcId": "frost-dottie",
+    "askText": "Flurrybats keep knocking my icicles! I've named them all. Bonk four bats clean, please. Gently!",
+    "remindText": "Four Flurrybats. They land after a swoop. That's when to bonk.",
+    "thanksText": "Thank you! Sir Drips-a-Lot is safe. So are both Mrs. Pointys.",
+    "requires": ["frost-q-welcome"],
+    "objectives": [{ "kind": "defeat", "monsterId": "frost-flurrybat", "count": 4 }],
+    "reward": { "points": 2, "materials": {}, "coins": 10 }
+  },
+  {
+    "id": "frost-q-coal",
+    "title": "Buttons Wanted",
+    "giverNpcId": "frost-hattie",
+    "askText": "My contest snowman has no buttons. Cleaned Lobsnobs drop coal. Four lumps, dear?",
+    "remindText": "Four coal lumps, from cleaned Lobsnobs. Buttons!",
+    "thanksText": "Perfect buttons. He looks very smart. And very cold. Well, he is a snowman.",
+    "requires": ["frost-q-slush"],
+    "objectives": [{ "kind": "collect", "materialId": "frost-coal", "count": 4 }],
+    "reward": { "points": 2, "materials": {}, "coins": 8 }
+  },
+  {
+    "id": "frost-q-summit",
+    "title": "The Snow-It-All",
+    "giverNpcId": "frost-evil",
+    "askText": "Fine. FINE. It was my helmet. The snowman is on the summit. Bonk it clean. And bring my helmet.",
+    "remindText": "The summit. A big snowman. Says 'actually'. You can hear it from HERE.",
+    "thanksText": "My helmet! It goes in a drawer. With a lock. Thank you. Don't tell anyone I said thank you.",
+    "requires": ["frost-q-slush", "frost-q-bats"],
+    "objectives": [{ "kind": "defeat", "monsterId": "frost-snow-it-all", "count": 1 }],
+    "reward": { "points": 3, "materials": { "frost-icicle": 3 }, "coins": 20 }
+  },
+  {
+    "id": "frost-q-contest",
+    "title": "Snowman Contest",
+    "giverNpcId": "frost-hattie",
+    "askText": "The Snow-It-All is a nice snowman now! Snowbert, he says. Ask him to judge our contest?",
+    "remindText": "Snowbert is in the yard, practising his nice voice.",
+    "thanksText": "The contest is on! Everybody to the yard. Cocoa first!",
+    "requires": ["frost-q-summit", "frost-q-coal"],
+    "objectives": [{ "kind": "talk", "npcId": "frost-snowbert" }],
+    "reward": { "points": 1, "materials": {}, "coins": 15 }
+  }
+]

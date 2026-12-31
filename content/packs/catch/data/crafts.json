@@ -1,0 +1,162 @@
+[
+  {
+    "id": "catch-bubble-pudding",
+    "bench": "kitchen",
+    "name": "Bubble Pop Pudding",
+    "description": "A wobbly pudding with a jar of bubbles in the middle. Pop! Pop! Pop!",
+    "hint": "Two jars of pond bubbles and a handful of wheat.",
+    "needs": { "catch-bubble": 2, "wheat": 1 },
+    "makes": { "kind": "dish", "heal": 30, "fizz": "bubbles", "seconds": 90 },
+    "sprite": "catch-craft-pudding"
+  },
+  {
+    "id": "catch-shimmer-crisps",
+    "bench": "kitchen",
+    "name": "Shimmer Crisps",
+    "description": "Crunchy corn crisps that glitter. Gus says it is crunchy sunshine.",
+    "hint": "A scale that glitters and a cob of corn.",
+    "needs": { "catch-scale": 1, "corn": 1 },
+    "makes": { "kind": "dish", "heal": 25 },
+    "sprite": "catch-craft-crisps"
+  },
+  {
+    "id": "catch-honey-toast",
+    "bench": "kitchen",
+    "name": "Honey Buzz Toast",
+    "description": "Warm toast with humming honey. You feel zippy and a bit buzzy.",
+    "hint": "A dab of humming honey and two handfuls of wheat.",
+    "needs": { "catch-honey": 1, "wheat": 2 },
+    "makes": { "kind": "dish", "heal": 35, "fizz": "speedy", "seconds": 60 },
+    "sprite": "catch-craft-toast"
+  },
+  {
+    "id": "catch-glow-jam",
+    "bench": "kitchen",
+    "name": "Glow Jam Roll",
+    "description": "A soft roll with glowing jam. You glow a little too. Cozy.",
+    "hint": "Glow dust, a peach and a handful of wheat.",
+    "needs": { "catch-glow": 1, "peach": 1, "wheat": 1 },
+    "makes": { "kind": "dish", "heal": 40, "fizz": "glow", "seconds": 90 },
+    "sprite": "catch-craft-roll"
+  },
+  {
+    "id": "catch-pearl-pudding",
+    "bench": "kitchen",
+    "name": "Pearl Pudding",
+    "description": "A smooth, pale pudding with a pearl on top. Fancy, and very good.",
+    "hint": "A pond pearl and a moonmelon.",
+    "needs": { "catch-pearl": 1, "moonmelon": 1 },
+    "makes": { "kind": "dish", "heal": 55 },
+    "sprite": "catch-craft-pudding"
+  },
+  {
+    "id": "catch-reed-soup",
+    "bench": "kitchen",
+    "name": "Tickle Reed Soup",
+    "description": "A green soup that tickles all the way down. Hee hee!",
+    "hint": "Two tickly reeds and a carrot.",
+    "needs": { "catch-reed": 2, "carrot": 1 },
+    "makes": { "kind": "dish", "heal": 30, "fizz": "giggle", "seconds": 60 },
+    "sprite": "catch-craft-soup"
+  },
+  {
+    "id": "catch-drop-fizz",
+    "bench": "kitchen",
+    "name": "Splash Drop Fizz",
+    "description": "A fizzy mint drink with a big drop in it. Your feet go boing.",
+    "hint": "Two splash drops and a fresh leaf of mint.",
+    "needs": { "catch-drop": 2, "mint": 1 },
+    "makes": { "kind": "dish", "heal": 20, "fizz": "bouncy", "seconds": 60 },
+    "sprite": "catch-craft-fizz"
+  },
+  {
+    "id": "catch-frill-pie",
+    "bench": "kitchen",
+    "name": "Fin Frill Pie",
+    "description": "A frilly little pie with a tomato middle. Very fancy at the edges.",
+    "hint": "A frill of fin, a tomato and a handful of wheat.",
+    "needs": { "catch-frill": 1, "tomato": 1, "wheat": 1 },
+    "makes": { "kind": "dish", "heal": 38 },
+    "sprite": "catch-craft-pie"
+  },
+  {
+    "id": "catch-chirp-crunch",
+    "bench": "kitchen",
+    "name": "Chirp Crunch",
+    "description": "A crunchy snack that squeaks when you chew. Squeak, crunch, squeak.",
+    "hint": "Two chirp pips and a cob of corn.",
+    "needs": { "catch-chirp": 2, "corn": 1 },
+    "makes": { "kind": "dish", "heal": 28, "fizz": "squeak", "seconds": 60 },
+    "sprite": "catch-craft-crisps"
+  },
+  {
+    "id": "catch-shine-brittle",
+    "bench": "kitchen",
+    "name": "Beetle Shine Brittle",
+    "description": "A shiny sweet slab. It is hard. It is not a beetle. Promise.",
+    "hint": "A flake of beetle shine and a pumpkin.",
+    "needs": { "catch-shine": 1, "pumpkin": 1 },
+    "makes": { "kind": "dish", "heal": 36 },
+    "sprite": "catch-craft-toast"
+  },
+  {
+    "id": "catch-flutter-cloud",
+    "bench": "kitchen",
+    "name": "Flutter Fluff Cloud",
+    "description": "A cloud of sweet fluff. It floats off the plate. Catch it!",
+    "hint": "Two puffs of flutter fluff and a giggleberry.",
+    "needs": { "catch-flutter": 2, "giggleberry": 1 },
+    "makes": { "kind": "dish", "heal": 24, "fizz": "floaty", "seconds": 60 },
+    "sprite": "catch-craft-roll"
+  },
+  {
+    "id": "catch-spark-stew",
+    "bench": "kitchen",
+    "name": "Warm Spark Stew",
+    "description": "A cozy stew with a warm spark in it. Butterflies come to sit by you.",
+    "hint": "A warm spark, a turnip and a leaf of herb.",
+    "needs": { "catch-spark": 1, "turnip": 1, "herb": 1 },
+    "makes": { "kind": "dish", "heal": 42, "fizz": "butterflies", "seconds": 90 },
+    "sprite": "catch-craft-soup"
+  },
+  {
+    "id": "catch-bubble-wand",
+    "bench": "workshop",
+    "name": "Bubble Wand",
+    "description": "A gift any friend on the green will love. Blow, and the bubbles dance.",
+    "hint": "Two jars of bubbles and a bit of wood.",
+    "needs": { "catch-bubble": 2, "wood": 1 },
+    "makes": { "kind": "gift" },
+    "sprite": "catch-craft-wand"
+  },
+  {
+    "id": "catch-chirp-box",
+    "bench": "workshop",
+    "name": "Chirp Box",
+    "description": "A gift any friend on the green will love. It chirps when it is opened.",
+    "hint": "Two chirp pips and a bit of wood.",
+    "needs": { "catch-chirp": 2, "wood": 1 },
+    "makes": { "kind": "gift" },
+    "sprite": "catch-craft-box"
+  },
+  {
+    "id": "catch-glow-jar",
+    "bench": "workshop",
+    "name": "Glow Jar",
+    "description": "A gift any friend on the green will love. A night light that hums.",
+    "hint": "Glow dust and a jar of bubbles.",
+    "needs": { "catch-glow": 1, "catch-bubble": 1 },
+    "makes": { "kind": "gift" },
+    "sprite": "catch-craft-jar"
+  },
+  {
+    "id": "catch-tidy-bow",
+    "bench": "workshop",
+    "name": "Tidy Bow",
+    "description": "A gift any friend on the green will love. It ties itself. Magic.",
+    "hint": "Two tidy threads and a blushing rose.",
+    "needs": { "catch-thread": 2, "rose": 1 },
+    "makes": { "kind": "gift" },
+    "sprite": "catch-craft-bow"
+  }
+]

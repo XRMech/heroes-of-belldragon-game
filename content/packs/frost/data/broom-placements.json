@@ -1,0 +1,6 @@
+[
+  { "id": "frost-bs-post-lodge", "areaId": "frost-lodge", "kind": "furnishing", "furnishingId": "frost-lodge-broompost", "pos": { "x": 736, "y": 640 } },
+  { "id": "frost-bs-post-summit", "areaId": "frost-summit", "kind": "furnishing", "furnishingId": "frost-summit-broompost", "pos": { "x": 272, "y": 528 } },
+  { "id": "frost-bs-run-post", "areaId": "frost-run", "kind": "furnishing", "furnishingId": "frost-run-post", "pos": { "x": 544, "y": 96 } },
+  { "id": "frost-bs-lake-post", "areaId": "frost-lake", "kind": "furnishing", "furnishingId": "frost-lake-flightpost", "pos": { "x": 1344, "y": 640 } }
+]

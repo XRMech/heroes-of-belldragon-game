@@ -1,0 +1,43 @@
+[
+  {
+    "id": "frost-skidsy-pal",
+    "name": "Skidsy Whizzlethorpe",
+    "appearance": {
+      "body": "male",
+      "kind": "human",
+      "animalId": null,
+      "parts": {
+        "body": "body",
+        "eyes": "eyes",
+        "hair": "hair-messy",
+        "top": "top-longsleeve",
+        "bottom": "bottom-pants",
+        "shoes": "shoes-boots",
+        "neck": "neck-scarf",
+        "hat": "hat-pointed"
+      },
+      "colours": {
+        "body": "light",
+        "eyes": "green",
+        "hair": "orange",
+        "top": "red",
+        "bottom": "blue",
+        "shoes": "brown",
+        "neck": "yellow",
+        "hat": "sky"
+      }
+    },
+    "weaponId": "katana",
+    "companionId": "frost-pip",
+    "power": { "kind": "heal", "pct": 20 },
+    "powerName": "Cocoa Break",
+    "card": "Has never stopped a sledge on purpose. Brought cocoa anyway.",
+    "sharePct": 20,
+    "lines": {
+      "hello": ["Off we go! Fast! Faster! Is there a faster?", "Hello! I just slid here. From the mountain. Don't ask how."],
+      "realHero": ["Your friend's here! I'll go and slide down something."],
+      "cheer": ["Cocoa break! Here, a sip. It's still warm!"],
+      "idle": ["Stopping is just crashing slowly.", "I once slid all the way to the meadow. On a tray."]
+    }
+  }
+]

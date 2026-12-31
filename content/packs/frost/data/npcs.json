@@ -1,0 +1,352 @@
+[
+  {
+    "id": "frost-hattie",
+    "name": "Hattie Hearthwhistle",
+    "sprite": "npc-frost-hattie",
+    "lines": [
+      "Cocoa first. Questions after. Questions are colder.",
+      "I knitted a hat for every hero who ever came up. And one for a goat."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-contest" },
+        "lines": ["Best contest ever. Snowbert judged so nicely he cried a bit. Slush tears."]
+      }
+    ]
+  },
+  {
+    "id": "frost-skidsy",
+    "name": "Skidsy Whizzlethorpe",
+    "sprite": "npc-frost-skidsy",
+    "lines": [
+      "Stopping is just crashing slowly.",
+      "The Run goes all the way to the bottom. Then it stops. Then I go again."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-contest" },
+        "lines": ["My snowman on a sledge came back! It went round the whole mountain."]
+      }
+    ]
+  },
+  {
+    "id": "frost-pim",
+    "name": "Pim Puddlefoot",
+    "sprite": "npc-frost-pim",
+    "lines": ["Twenty years. Eleven boots. One day, a fish.", "The ice is very thick. I checked. With my face."],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-contest" },
+        "lines": ["I caught a boot with a fish IN it! Well. A fish-shaped ice. Close."]
+      }
+    ]
+  },
+  {
+    "id": "frost-dottie",
+    "name": "Dr. Dottie Drizzle",
+    "sprite": "npc-frost-dottie",
+    "lines": [
+      "Every icicle has a name. Mine is Dottie. I'm not an icicle.",
+      "Drip. Drip. That's icicle for 'good morning'."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-contest" },
+        "lines": ["Four hundred and one icicles now. A new one! I've called it Snowbert Junior."]
+      }
+    ]
+  },
+  {
+    "id": "frost-evil",
+    "name": "Dark Lord Evil",
+    "sprite": "frost-npc-evil",
+    "lines": [
+      "I am NOT cold. I am wearing three blankets for STYLE.",
+      "It was meant to be TALL. Not evil. TALL.",
+      "Do not touch the helmet when you find it. It is... sentimental."
+    ],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-summit" },
+        "lines": [
+          "My helmet is in a drawer. With a lock. I have swallowed the key. Not really.",
+          "Snowbert waved at me. I waved back. With one blanket. Casually."
+        ]
+      },
+      {
+        "when": { "questDone": "frost-q-welcome" },
+        "lines": [
+          "Fine. I left my old helmet on the mountain. A snowman put it on. Now he is in charge.",
+          "Clean the Slushpups and the Flurrybats first. Then I will tell you the rest.",
+          "I am NOT cold. I am wearing three blankets for STYLE."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "frost-snowbert",
+    "name": "Snowbert",
+    "sprite": "frost-npc-snowbert",
+    "onlyWhen": { "questDone": "frost-q-summit" },
+    "lines": [
+      "I'm practising my nice voice. Hello. HELLO. Too loud? Hello.",
+      "I don't know anything. It's very relaxing.",
+      "Every snowman is a winner. Except ones made of slush. Those are puddles."
+    ]
+  },
+  {
+    "id": "frost-skiddle-calm",
+    "name": "The Great Skiddle",
+    "sprite": "frost-npc-skiddle-calm",
+    "onlyWhen": { "flag": "guard:frost-lake-guard" },
+    "lines": ["I'm Great. That's my name AND my opinion.", "I'll slide you some hearts up top. Tummy-first."]
+  },
+  {
+    "id": "frost-woollump-calm",
+    "name": "Mount Woollump",
+    "sprite": "frost-npc-woollump-calm",
+    "onlyWhen": { "flag": "guard:frost-caves-guard" },
+    "lines": ["Mmm. Clean wool is the best wool.", "I'll toss hearts at the summit. Gently. I'm very big."]
+  },
+  {
+    "id": "frost-rim-skiddle",
+    "name": "The Great Skiddle",
+    "sprite": "frost-npc-skiddle-calm",
+    "onlyWhen": { "flag": "guard:frost-lake-guard" },
+    "lines": ["Heart coming! Tummy-first! Catch it!", "Bonk him from the side. His helmet only looks forwards."],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-summit" },
+        "lines": ["We did it! I slid the hearts AND I cheered. Two jobs. Great at both."]
+      }
+    ]
+  },
+  {
+    "id": "frost-rim-woollump",
+    "name": "Mount Woollump",
+    "sprite": "frost-npc-woollump-calm",
+    "onlyWhen": { "flag": "guard:frost-caves-guard" },
+    "lines": ["Mmm. A heart for you. A soft one.", "Wait for his stamp to finish. Then bonk. Mmm."],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-summit" },
+        "lines": ["Mmm. All clean. Time for a very big nap."]
+      }
+    ]
+  },
+  {
+    "id": "frost-letter",
+    "name": "The Snowy Letter",
+    "sprite": "frost-thing-letter",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": ["A snowball with a soggy letter inside. It says: Help. Hat. Cocoa. Love, Hattie."],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-letter" },
+        "lines": ["The letter is dry now. Someone has drawn a snowman on the back. It is winking."]
+      }
+    ]
+  },
+  {
+    "id": "frost-sign-village",
+    "name": "A Signpost",
+    "sprite": "frost-thing-sign",
+    "onlyWhen": { "questDone": "q-bell" },
+    "lines": ["Up to the Frostbell Peaks. Mind the slush. Mind the ice. Mind your nose."]
+  },
+  {
+    "id": "frost-sign-slippy",
+    "name": "A Sign",
+    "sprite": "frost-thing-sign",
+    "lines": ["Slippy! Push the way you want to go, and wait. Or just go WHEE."]
+  },
+  {
+    "id": "frost-sign-path",
+    "name": "A Signpost",
+    "sprite": "frost-thing-sign",
+    "lines": ["Up: the Lodge. Down: home. Sideways: snow."]
+  },
+  {
+    "id": "frost-sign-lake",
+    "name": "A Sign",
+    "sprite": "frost-thing-sign",
+    "lines": ["ICE. Wheee. Push and wait."]
+  },
+  {
+    "id": "frost-thing-mitten",
+    "name": "A Mitten",
+    "sprite": "frost-thing-mitten-left",
+    "lines": ["A lost mitten. The LEFT one. It is waiting for the right one."]
+  },
+  {
+    "id": "frost-thing-mitten-r",
+    "name": "A Mitten",
+    "sprite": "frost-thing-mitten-right",
+    "lines": ["The RIGHT mitten! The left one is on Mitten Path. They have a lot to talk about."]
+  },
+  {
+    "id": "frost-thing-second",
+    "name": "A Snowman",
+    "sprite": "frost-thing-snowman",
+    "lines": ["A snowman. It came second last year. It is not over it."],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-contest" },
+        "lines": ["A snowman. It came second AGAIN. It says it is fine. It is not fine."]
+      }
+    ]
+  },
+  {
+    "id": "frost-thing-scarecrow",
+    "name": "A Scarecrow",
+    "sprite": "frost-thing-scarecrow",
+    "lines": ["A frozen scarecrow. The crows left for somewhere warm. So did its hat. Nearly."]
+  },
+  {
+    "id": "frost-thing-chime",
+    "name": "Wind Chime",
+    "sprite": "frost-thing-chime",
+    "lines": ["An icicle wind chime. Tinkle. Tinkle. Tonk. One icicle is a bit flat."]
+  },
+  {
+    "id": "frost-thing-slush",
+    "name": "Slush Heap",
+    "sprite": "frost-thing-slush",
+    "lines": ["A heap of grey slush. It smells of old helmets. Something up the mountain is wrong."]
+  },
+  {
+    "id": "frost-thing-brazier",
+    "name": "Brazier",
+    "sprite": "frost-thing-brazier",
+    "lines": [
+      "Crackle, crackle. Stand close and get toasty! Mind your mittens.",
+      "A cosy brazier. Your toes say thank you. Your nose says MORE."
+    ]
+  },
+  {
+    "id": "frost-thing-glow",
+    "name": "Glow Crystal",
+    "sprite": "frost-thing-glow",
+    "lines": ["A crystal that glows warm, like a sleepy lamp. Hold your hands near it. Ahh."]
+  },
+  {
+    "id": "frost-thing-sledges",
+    "name": "Sledge Rack",
+    "sprite": "frost-thing-sledges",
+    "lines": ["Sledges! Take one. Bring it back. Or don't. They come back on their own. Somehow."]
+  },
+  {
+    "id": "frost-thing-winner",
+    "name": "A Snowman",
+    "sprite": "frost-thing-snowman-small",
+    "lines": ["Last year's winner: a snowman shaped like a smaller snowman."],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-contest" },
+        "lines": ["This year it has a smaller snowman of its own. It is a proud snowman."]
+      }
+    ]
+  },
+  {
+    "id": "frost-thing-cat",
+    "name": "A Snow Cat",
+    "sprite": "frost-thing-snow-cat",
+    "lines": ["A snow cat. It is ignoring you. Very lifelike."],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-contest" },
+        "lines": ["The snow cat won Best Ignoring. It is ignoring its ribbon."]
+      }
+    ]
+  },
+  {
+    "id": "frost-thing-heap",
+    "name": "A Heap",
+    "sprite": "frost-thing-snow-heap",
+    "lines": ["A heap. With a frown. The label says MY BEST WORK."],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-contest" },
+        "lines": ["The heap has a new label: MOST IMPROVED (THE ARTIST, NOT THE HEAP)."]
+      }
+    ]
+  },
+  {
+    "id": "frost-thing-cocoa",
+    "name": "Cocoa Table",
+    "sprite": "frost-thing-cocoa",
+    "lines": ["Three mugs of cocoa. One says HATTIE. One says GUESTS. One says NOT YOURS, EVIL."]
+  },
+  {
+    "id": "frost-thing-cups",
+    "name": "Contest Cups",
+    "sprite": "frost-thing-cups",
+    "lines": ["Snowman contest cups. Each one is a little bit dented. Snowmen hug too hard."]
+  },
+  {
+    "id": "frost-thing-hooks",
+    "name": "Mitten Hooks",
+    "sprite": "frost-thing-hooks",
+    "lines": ["Mittens on hooks, drying. Not one of them is a pair. Hattie says that's normal."]
+  },
+  {
+    "id": "frost-thing-hole",
+    "name": "Pim's Fishing Hole",
+    "sprite": "frost-thing-hole",
+    "lines": ["A round hole in the ice. Pim's line goes in. A boot looks out."]
+  },
+  {
+    "id": "frost-thing-fish",
+    "name": "Suspicious Ice",
+    "sprite": "frost-thing-fish-ice",
+    "lines": ["Suspicious ice. It is shaped like a fish. It is not a fish."]
+  },
+  {
+    "id": "frost-thing-boot",
+    "name": "A Boot",
+    "sprite": "frost-thing-boot",
+    "lines": ["Boot number twelve. Pim says he is not counting."]
+  },
+  {
+    "id": "frost-thing-icicle",
+    "name": "Sir Drips-a-Lot",
+    "sprite": "frost-thing-icicle",
+    "lines": ["This icicle is Sir Drips-a-Lot. Dottie says hello to him every morning."]
+  },
+  {
+    "id": "frost-thing-echo",
+    "name": "Echo Ice",
+    "sprite": "frost-thing-echo",
+    "lines": ["Hello... hello... ACTUALLY... oh no, even the echo."],
+    "lineSets": [
+      {
+        "when": { "questDone": "frost-q-summit" },
+        "lines": ["Hello... hello... hello. Just hello now. Lovely."]
+      }
+    ]
+  },
+  {
+    "id": "frost-thing-snail",
+    "name": "A Snail in Ice",
+    "sprite": "frost-thing-snail",
+    "lines": ["A snail in the ice. It looks calm about it."]
+  },
+  {
+    "id": "frost-frostbell-grey",
+    "name": "The Frostbell",
+    "sprite": "frost-thing-frostbell-grey",
+    "lines": ["A bell made of ice, gone grey and dull. It does not ring. It sort of goes 'thup'."]
+  },
+  {
+    "id": "frost-frostbell",
+    "name": "The Frostbell",
+    "sprite": "frost-thing-frostbell",
+    "lines": ["The Frostbell rings clear and bright. Tinkle! The snow sparkles a little."]
+  },
+  {
+    "id": "frost-helmet",
+    "name": "A Spiky Helmet",
+    "sprite": "frost-thing-helmet",
+    "lines": ["Dark Lord Evil's old helmet, in a snowdrift. It looks embarrassed. Take it to him."]
+  }
+]

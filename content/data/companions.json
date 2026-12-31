@@ -7,6 +7,7 @@
     "moves": "walks",
     "strength": { "attack": 1 },
     "skillId": "pounce",
+    "dance": ["hop", "spin", "wiggle", "bow"],
     "aid": {
       "name": "Claw Strike",
       "description": "When a monster hits you, your kitten scratches it back.",
@@ -23,6 +24,7 @@
     "moves": "walks",
     "strength": { "attack": 1 },
     "skillId": "loud-quack",
+    "dance": ["wiggle", "hop", "wiggle", "bow"],
     "aid": {
       "name": "Wing Flap",
       "description": "A monster that gets too close is flapped away.",
@@ -40,6 +42,7 @@
     "moves": "walks",
     "strength": { "attack": 1 },
     "skillId": "tongue-grab",
+    "dance": ["flip", "wiggle", "flip", "bow"],
     "aid": {
       "name": "Sticky Feet",
       "description": "The next push against you does nothing.",
@@ -56,6 +59,7 @@
     "moves": "hovers",
     "strength": { "attack": 1 },
     "skillId": "dart",
+    "dance": ["spin", "bounce", "spin", "bow"],
     "aid": {
       "name": "Blur",
       "description": "Every fifth hit against you misses.",
@@ -73,6 +77,7 @@
     "moves": "hovers",
     "strength": { "attack": 1 },
     "skillId": "wise-hoot",
+    "dance": ["bow", "hop", "flip", "bow"],
     "aid": {
       "name": "Night Watch",
       "description": "When you are badly hurt, monsters near you stop.",
@@ -89,6 +94,7 @@
     "moves": "walks",
     "strength": { "attack": 1 },
     "skillId": "spike-ball",
+    "dance": ["bounce", "flip", "bounce", "bow"],
     "aid": {
       "name": "Prickle",
       "description": "A monster that hits you from close up gets pricked.",
@@ -105,6 +111,7 @@
     "moves": "walks",
     "strength": { "attack": 1 },
     "skillId": "quick-feet",
+    "dance": ["hop", "bounce", "hop", "spin", "bow"],
     "aid": {
       "name": "Warning Thump",
       "description": "The next hit you take does half damage.",
@@ -121,6 +128,7 @@
     "moves": "walks",
     "strength": { "attack": 1 },
     "skillId": "shell-up",
+    "dance": ["wiggle", "spin", "bow"],
     "aid": {
       "name": "Shell Shield",
       "description": "When you are badly hurt, the next hit does nothing.",
@@ -137,6 +145,7 @@
     "moves": "hovers",
     "strength": { "attack": 1 },
     "skillId": "screech",
+    "dance": ["flip", "spin", "flip", "bow"],
     "aid": {
       "name": "Swoop",
       "description": "Your bat nips a monster near you and you feel a little better.",
@@ -154,6 +163,7 @@
     "moves": "hovers",
     "strength": { "attack": 1 },
     "skillId": "light-burst",
+    "dance": ["bounce", "wiggle", "spin", "bow"],
     "aid": {
       "name": "Glow Guard",
       "description": "Helping a friend up near you is quicker, and she gets up stronger.",

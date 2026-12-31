@@ -1,0 +1,43 @@
+[
+  {
+    "id": "frost-cocoa",
+    "bench": "kitchen",
+    "name": "Hattie's Hot Cocoa",
+    "description": "Thick, sweet and steaming. Hattie's secret is a snowberry. Shh.",
+    "hint": "A cold bean and a tart berry, stirred warm.",
+    "needs": { "frost-bean": 1, "frost-snowberry": 1 },
+    "makes": { "kind": "dish", "heal": 20, "warm": 120 },
+    "sprite": "frost-craft-cocoa",
+    "starter": true
+  },
+  {
+    "id": "frost-marshmallow",
+    "bench": "kitchen",
+    "name": "Marshmallow Mountain",
+    "description": "Cocoa with a mountain of fluffy marshmallow on top. Climb it with a spoon.",
+    "hint": "A cold bean and something fluffy on top.",
+    "needs": { "frost-bean": 1, "cotton": 1 },
+    "makes": { "kind": "dish", "heal": 25, "fizz": "bubbles", "seconds": 60, "warm": 180 },
+    "sprite": "frost-craft-marshmallow"
+  },
+  {
+    "id": "frost-snowman-soup",
+    "bench": "kitchen",
+    "name": "Snowman Soup",
+    "description": "A warm orange soup with two snowballs floating in it. Very silly. Very good.",
+    "hint": "A cold bean, a snowman's nose and a bit of icicle.",
+    "needs": { "frost-bean": 1, "carrot": 1, "frost-icicle": 1 },
+    "makes": { "kind": "dish", "heal": 35, "fizz": "giggle", "seconds": 60, "warm": 240 },
+    "sprite": "frost-craft-snowman-soup"
+  },
+  {
+    "id": "frost-snowglobe",
+    "bench": "workshop",
+    "name": "Snow Globe",
+    "description": "Three icicles and a berry, and a tiny snowman inside. Shake it!",
+    "hint": "Three cold sticks and a tart berry, made into a little world.",
+    "needs": { "frost-icicle": 3, "frost-snowberry": 1 },
+    "makes": { "kind": "keepsake", "keepsakeId": "frost-k-snowglobe" },
+    "sprite": "frost-craft-snowglobe"
+  }
+]

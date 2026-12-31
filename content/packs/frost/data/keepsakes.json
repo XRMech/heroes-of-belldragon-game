@@ -1,0 +1,73 @@
+[
+  {
+    "id": "frost-k-frostbell",
+    "name": "Tiny Frostbell",
+    "description": "A little bell of clear ice. It rings all by itself on snowy days.",
+    "sprite": "frost-keepsake-frostbell",
+    "place": "shelf",
+    "gift": { "questDone": "frost-q-contest" },
+    "talk": { "line": "Tinkle! The tiny bell rings once, then pretends it didn't.", "sound": "frost-tinkle", "wobble": true }
+  },
+  {
+    "id": "frost-k-snowglobe",
+    "name": "Snow Globe",
+    "description": "A tiny snowman in a tiny snowstorm. Shake it. He doesn't mind.",
+    "sprite": "frost-keepsake-snowglobe",
+    "place": "shelf",
+    "talk": { "line": "You shake it. Snow swirls round the tiny snowman. He waves. Probably.", "wobble": true }
+  },
+  {
+    "id": "frost-k-sledge",
+    "name": "Little Sledge",
+    "description": "A red sledge, just the right size for a doll. Or a very brave mouse.",
+    "sprite": "frost-keepsake-sledge",
+    "place": "floor",
+    "price": 40,
+    "talk": { "line": "Whee! The little sledge rolls a tiny way, then stops. Stopping is optional.", "sound": "bonk-pop" }
+  },
+  {
+    "id": "frost-fr-pup",
+    "name": "Slushpup's Drawing",
+    "description": "A crayon picture of a round white puppy. It is coloured in very hard.",
+    "sprite": "frost-keepsake-fr-slushpup",
+    "place": "shelf",
+    "gift": { "friend": "frost-slushpup" },
+    "talk": { "line": "Throw me! says the picture. No, wait. Don't throw the picture.", "sound": "hello", "wobble": true }
+  },
+  {
+    "id": "frost-fr-skiddle",
+    "name": "Skiddle's Drawing",
+    "description": "A crayon picture of a round blue bird, sliding. There are speed lines.",
+    "sprite": "frost-keepsake-fr-skiddle",
+    "place": "shelf",
+    "gift": { "friend": "frost-skiddle" },
+    "talk": { "line": "Tummy slide! The picture slides a little on the shelf. Wheee.", "sound": "giggle", "wobble": true }
+  },
+  {
+    "id": "frost-fr-lobsnob",
+    "name": "Lobsnob's Drawing",
+    "description": "A crayon picture of a snowman in a top hat. It drew itself a carrot nose.",
+    "sprite": "frost-keepsake-fr-lobsnob",
+    "place": "shelf",
+    "gift": { "friend": "frost-lobsnob" },
+    "talk": { "line": "Look at my NOSE. It's a very humble nose. Very.", "sound": "hello", "wobble": true }
+  },
+  {
+    "id": "frost-fr-woollump",
+    "name": "Woollump's Drawing",
+    "description": "A crayon picture of a fluffy cloud with legs. It is a sheep. A sleepy one.",
+    "sprite": "frost-keepsake-fr-woollump",
+    "place": "shelf",
+    "gift": { "friend": "frost-woollump" },
+    "talk": { "line": "Mmm. The picture is having a lie down. On the shelf.", "sound": "nap", "wobble": true }
+  },
+  {
+    "id": "frost-fr-flurrybat",
+    "name": "Flurrybat's Drawing",
+    "description": "A crayon picture of a tiny white bat with glitter glued on. Twinkly.",
+    "sprite": "frost-keepsake-fr-flurrybat",
+    "place": "shelf",
+    "gift": { "friend": "frost-flurrybat" },
+    "talk": { "line": "Flap! Look how I twinkle! LOOK! says the picture.", "sound": "giggle", "wobble": true }
+  }
+]

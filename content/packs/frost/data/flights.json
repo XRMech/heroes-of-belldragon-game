@@ -1,0 +1,51 @@
+[
+  {
+    "id": "frost-run-race",
+    "name": "Snowy Slalom",
+    "blurb": "Down the whole Sledge Run. Ring the bells, zoom under the bunting. Mind the snowmen!",
+    "areaId": "frost-run",
+    "postId": "frost-run-post",
+    "start": { "x": 384, "y": 224 },
+    "finish": { "x": 384, "y": 3520 },
+    "gates": [
+      { "kind": "bell", "x": 336, "y": 416 },
+      { "kind": "bell", "x": 400, "y": 848 },
+      { "kind": "bell", "x": 352, "y": 976 },
+      { "kind": "bell", "x": 400, "y": 1104 },
+      { "kind": "bell", "x": 352, "y": 1232 },
+      { "kind": "line", "x": 240, "y": 1504 },
+      { "kind": "bell", "x": 240, "y": 1696 },
+      { "kind": "bell", "x": 320, "y": 1920 },
+      { "kind": "bell", "x": 416, "y": 2176 },
+      { "kind": "line", "x": 416, "y": 2576 },
+      { "kind": "line", "x": 384, "y": 2768 },
+      { "kind": "bell", "x": 448, "y": 2944 }
+    ],
+    "ribbons": { "gold": 13, "silver": 17, "bronze": 26 },
+    "level": 2
+  },
+  {
+    "id": "frost-lake-loop",
+    "name": "Frosty Figure-Eight",
+    "blurb": "Twice round Glassy Lake in a big eight: over the islands, past Pim, between the rocks.",
+    "areaId": "frost-lake",
+    "postId": "frost-lake-flightpost",
+    "start": { "x": 1344, "y": 600 },
+    "gates": [
+      { "kind": "hoop", "x": 1104, "y": 400 },
+      { "kind": "hoop", "x": 720, "y": 304 },
+      { "kind": "hoop", "x": 480, "y": 400 },
+      { "kind": "line", "x": 400, "y": 624 },
+      { "kind": "hoop", "x": 560, "y": 784 },
+      { "kind": "bell", "x": 720, "y": 512 },
+      { "kind": "hoop", "x": 1008, "y": 656 },
+      { "kind": "line", "x": 1152, "y": 800 },
+      { "kind": "hoop", "x": 896, "y": 880 },
+      { "kind": "hoop", "x": 720, "y": 704 },
+      { "kind": "line", "x": 560, "y": 560 },
+      { "kind": "hoop", "x": 1152, "y": 560 }
+    ],
+    "ribbons": { "gold": 26, "silver": 35, "bronze": 47 },
+    "level": 3
+  }
+]

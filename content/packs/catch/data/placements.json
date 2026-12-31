@@ -1,0 +1,172 @@
+[
+  {
+    "id": "catch-village-pond-at",
+    "areaId": "village",
+    "kind": "furnishing",
+    "furnishingId": "catch-village-pond",
+    "pos": {
+      "x": 464,
+      "y": 592
+    }
+  },
+  {
+    "id": "catch-flower-bed-at",
+    "areaId": "village",
+    "kind": "furnishing",
+    "furnishingId": "catch-flower-bed",
+    "pos": {
+      "x": 912,
+      "y": 80
+    }
+  },
+  {
+    "id": "catch-daisy-patch-at",
+    "areaId": "meadow",
+    "kind": "furnishing",
+    "furnishingId": "catch-daisy-patch",
+    "pos": {
+      "x": 944,
+      "y": 720
+    }
+  },
+  {
+    "id": "catch-mossy-pond-at",
+    "areaId": "woods",
+    "kind": "furnishing",
+    "furnishingId": "catch-mossy-pond",
+    "pos": {
+      "x": 944,
+      "y": 720
+    }
+  },
+  {
+    "id": "catch-cabbage-row-at",
+    "areaId": "fields",
+    "kind": "furnishing",
+    "furnishingId": "catch-cabbage-row",
+    "pos": {
+      "x": 1008,
+      "y": 816
+    }
+  },
+  {
+    "id": "catch-glow-patch-at",
+    "areaId": "woods",
+    "kind": "furnishing",
+    "furnishingId": "catch-glow-patch",
+    "pos": {
+      "x": 368,
+      "y": 432
+    }
+  },
+  {
+    "id": "catch-dusty-corner-at",
+    "areaId": "fields",
+    "kind": "furnishing",
+    "furnishingId": "catch-dusty-corner",
+    "pos": {
+      "x": 400,
+      "y": 592
+    }
+  },
+  {
+    "id": "catch-brook-pool-at",
+    "areaId": "brook-bank",
+    "kind": "furnishing",
+    "furnishingId": "catch-brook-pool",
+    "pos": {
+      "x": 336,
+      "y": 304
+    }
+  },
+  {
+    "id": "catch-washtub-pond-at",
+    "areaId": "lanes-court",
+    "kind": "furnishing",
+    "furnishingId": "catch-washtub-pond",
+    "pos": {
+      "x": 624,
+      "y": 528
+    }
+  },
+  {
+    "id": "catch-big-tub-at",
+    "areaId": "lanes-bath",
+    "kind": "furnishing",
+    "furnishingId": "catch-big-tub",
+    "pos": {
+      "x": 112,
+      "y": 144
+    }
+  },
+  {
+    "id": "catch-peg-basket-at",
+    "areaId": "lanes-row",
+    "kind": "furnishing",
+    "furnishingId": "catch-peg-basket",
+    "pos": {
+      "x": 560,
+      "y": 528
+    }
+  },
+  {
+    "id": "catch-chimney-pots-at",
+    "areaId": "lanes-roofs",
+    "kind": "furnishing",
+    "furnishingId": "catch-chimney-pots",
+    "pos": {
+      "x": 688,
+      "y": 336
+    }
+  },
+  {
+    "id": "catch-damp-corner-at",
+    "areaId": "lanes-cellar",
+    "kind": "furnishing",
+    "furnishingId": "catch-damp-corner",
+    "pos": {
+      "x": 624,
+      "y": 464
+    }
+  },
+  {
+    "id": "catch-steamy-puddle-at",
+    "areaId": "dragons-trail",
+    "kind": "furnishing",
+    "furnishingId": "catch-steamy-puddle",
+    "pos": {
+      "x": 528,
+      "y": 464
+    }
+  },
+  {
+    "id": "catch-warm-rock-at",
+    "areaId": "dragons-trail",
+    "kind": "furnishing",
+    "furnishingId": "catch-warm-rock",
+    "pos": {
+      "x": 240,
+      "y": 272
+    }
+  },
+  {
+    "id": "catch-snore-moss-at",
+    "areaId": "dragons-nest",
+    "kind": "furnishing",
+    "furnishingId": "catch-snore-moss",
+    "pos": {
+      "x": 240,
+      "y": 80
+    }
+  },
+  {
+    "id": "catch-ember-moss-at",
+    "areaId": "dragons-nest",
+    "kind": "furnishing",
+    "furnishingId": "catch-ember-moss",
+    "pos": {
+      "x": 752,
+      "y": 240
+    }
+  }
+]

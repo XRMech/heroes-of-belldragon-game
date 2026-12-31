@@ -1,0 +1,21 @@
+{
+  "pack": {
+    "id": "jobs",
+    "name": "Odd Jobs",
+    "version": 1,
+    "description": "Three small errands a day on the inn's noticeboard that take spare things and pay coins.",
+    "requires": {
+      "base": 22,
+      "catch": 1
+    },
+    "enabled": true,
+    "overrides": {},
+    "renames": {}
+  },
+  "oddJobs": [
+    "data/odd-jobs.json"
+  ],
+  "credits": [
+    "data/credits.json"
+  ]
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "id": "frost-slushpup",
+    "name": "Slushpup",
+    "sprite": "frost-slushpup",
+    "maxHealth": 38,
+    "attack": 6,
+    "defense": 0,
+    "speed": 50,
+    "behavior": "chase",
+    "attackSpec": { "kind": "arc", "damageMult": 1, "range": 24, "width": 90, "windupMs": 500, "recoverMs": 900, "knockback": 12 },
+    "sightRange": 180,
+    "points": 1,
+    "drops": [
+      { "materialId": "frost-snowberry", "chance": 0.4, "min": 1, "max": 1 },
+      { "materialId": "frost-bean-seed", "chance": 0.25, "min": 1, "max": 1 }
+    ],
+    "description": "A snowball puppy covered in grey slush. It wants to be white again.",
+    "sightText": "Grrr! I'm a GRUBBY snowball! Don't look!",
+    "cleanText": "I'm WHITE again! Throw me! ...No, don't."
+  },
+  {
+    "id": "frost-skiddle",
+    "name": "Skiddle",
+    "sprite": "frost-skiddle",
+    "maxHealth": 44,
+    "attack": 7,
+    "defense": 0,
+    "speed": 55,
+    "behavior": "charge",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 170, "width": 28, "windupMs": 600, "recoverMs": 1000, "knockback": 30 },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [
+      { "materialId": "frost-icicle", "chance": 0.5, "min": 1, "max": 1 },
+      { "materialId": "frost-bean-seed", "chance": 0.2, "min": 1, "max": 1 }
+    ],
+    "description": "A round little bird who slides on its tummy. Grubby, so grumpy.",
+    "sightText": "Out of my way! Tummy coming through!",
+    "cleanText": "Ahh. Clean tummy. Best slide of my LIFE."
+  },
+  {
+    "id": "frost-lobsnob",
+    "name": "Lobsnob",
+    "sprite": "frost-lobsnob",
+    "maxHealth": 40,
+    "attack": 6,
+    "defense": 0,
+    "speed": 0,
+    "behavior": "shoot",
+    "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 210, "width": 14, "windupMs": 750, "recoverMs": 1200, "knockback": 10, "projectileSpeed": 120 },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [{ "materialId": "frost-coal", "chance": 0.6, "min": 1, "max": 1 }],
+    "description": "A small snooty snowman. Throws slushballs. Thinks it is important.",
+    "sightText": "Catch! ...You were supposed to CATCH it.",
+    "cleanText": "Oh. I'm a nice snowman. How embarrassing.",
+    "shotSprite": "fx-frost-slushball"
+  },
+  {
+    "id": "frost-woollump",
+    "name": "Woollump",
+    "sprite": "frost-woollump",
+    "maxHealth": 64,
+    "attack": 7,
+    "defense": 1,
+    "speed": 20,
+    "behavior": "chase",
+    "attackSpec": { "kind": "burst", "damageMult": 1, "range": 60, "width": 60, "windupMs": 1100, "recoverMs": 1200, "knockback": 24 },
+    "sightRange": 180,
+    "points": 1,
+    "drops": [{ "materialId": "frost-wool", "chance": 0.6, "min": 1, "max": 1 }],
+    "description": "A big woolly snow-sheep. Stamps when cross. Soft when not.",
+    "sightText": "Mmmff! Too grubby! STAMP!",
+    "cleanText": "Mmm. Fluffy again. I might have a lie down."
+  },
+  {
+    "id": "frost-flurrybat",
+    "name": "Flurrybat",
+    "sprite": "frost-flurrybat",
+    "maxHealth": 28,
+    "attack": 6,
+    "defense": 0,
+    "speed": 85,
+    "behavior": "chase",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 40, "width": 16, "windupMs": 450, "recoverMs": 1300, "knockback": 12 },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [{ "materialId": "frost-icicle", "chance": 0.5, "min": 1, "max": 1 }],
+    "description": "A tiny white bat from the caves, flapping in a slushy huff.",
+    "sightText": "Flap flap flap! Can't catch me! Flap!",
+    "cleanText": "Oh! I'm twinkly! Look how I twinkle!",
+    "aloft": true
+  },
+  {
+    "id": "frost-great-skiddle",
+    "name": "Great Skiddle",
+    "sprite": "frost-great-skiddle",
+    "maxHealth": 560,
+    "attack": 7,
+    "defense": 1,
+    "speed": 45,
+    "behavior": "boss",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 220, "width": 36, "windupMs": 700, "recoverMs": 1400, "knockback": 36 },
+    "sightRange": 240,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "thrust", "damageMult": 1.1, "range": 220, "width": 36, "windupMs": 600, "recoverMs": 1400, "knockback": 36 },
+        "summon": { "monsterId": "frost-skiddle", "count": 2 },
+        "text": "Skiddles! Line up! Tummies OUT!"
+      }
+    ],
+    "points": 4,
+    "drops": [{ "materialId": "frost-icicle", "chance": 1, "min": 2, "max": 3 }],
+    "description": "The biggest skiddle. Slides so fast it forgets to stop.",
+    "sightText": "I am the GREAT Skiddle. Watch my tummy!",
+    "cleanText": "That was the cleanest slide ever. I'm Great!"
+  },
+  {
+    "id": "frost-mount-woollump",
+    "name": "Mount Woollump",
+    "sprite": "frost-mount-woollump",
+    "maxHealth": 520,
+    "attack": 6,
+    "defense": 1,
+    "speed": 12,
+    "behavior": "boss",
+    "attackSpec": { "kind": "burst", "damageMult": 1, "range": 80, "width": 80, "windupMs": 1300, "recoverMs": 1300, "knockback": 24 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "burst", "damageMult": 1.1, "range": 88, "width": 88, "windupMs": 1300, "recoverMs": 1300, "knockback": 24 },
+        "summon": { "monsterId": "frost-woollump", "count": 2 },
+        "text": "Little lumps! Come and stamp with me!"
+      }
+    ],
+    "points": 4,
+    "drops": [{ "materialId": "frost-wool", "chance": 1, "min": 2, "max": 3 }],
+    "description": "A woolly giant as big as a hill. Very grubby, very sleepy.",
+    "sightText": "Mmmmff. Who is on my mountain? STAMP.",
+    "cleanText": "So fluffy. So clean. Goodnight, everybody."
+  },
+  {
+    "id": "frost-snow-it-all",
+    "name": "The Snow-It-All",
+    "sprite": "frost-snow-it-all",
+    "maxHealth": 1700,
+    "attack": 5,
+    "defense": 4,
+    "speed": 35,
+    "behavior": "boss",
+    "prize": "frost-t-cape",
+    "frontBlockPct": 40,
+    "attackSpec": { "kind": "arc", "damageMult": 1, "range": 80, "width": 120, "windupMs": 800, "recoverMs": 900, "knockback": 40 },
+    "sightRange": 300,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 70,
+        "attack": { "kind": "projectile", "damageMult": 1, "range": 260, "width": 20, "windupMs": 900, "recoverMs": 800, "knockback": 24, "projectileSpeed": 130 },
+        "summon": { "monsterId": "frost-lobsnob", "count": 2 },
+        "text": "Actually, snowballs are for CORRECTING people."
+      },
+      {
+        "atHealthPctBelow": 40,
+        "attack": { "kind": "burst", "damageMult": 1, "range": 110, "width": 110, "windupMs": 1200, "recoverMs": 1000, "knockback": 56 },
+        "summon": { "monsterId": "frost-slushpup", "count": 2 },
+        "text": "Actually, technically, I invented cold."
+      },
+      {
+        "atHealthPctBelow": 15,
+        "attack": { "kind": "burst", "damageMult": 1, "range": 60, "width": 60, "windupMs": 1400, "recoverMs": 1100, "knockback": 40 },
+        "summon": { "monsterId": "frost-skiddle", "count": 2 },
+        "text": "I'm not melting! I'm DRAMATICALLY DAMP!"
+      }
+    ],
+    "points": 10,
+    "drops": [{ "materialId": "frost-icicle", "chance": 1, "min": 3, "max": 5 }],
+    "description": "A huge snowman in a spiky old helmet. Knows everything. Knows nothing.",
+    "sightText": "Actually, I'm in charge of winter now. It's on my hat.",
+    "cleanText": "Actually... I don't know anything. Is that okay?",
+    "shotSprite": "fx-frost-slushball",
+    "goneWhen": { "questDone": "frost-q-summit" }
+  }
+]

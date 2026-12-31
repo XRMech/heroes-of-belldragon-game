@@ -1,0 +1,92 @@
+[
+  {
+    "id": "frost-way-in",
+    "areaId": "village",
+    "kind": "exit",
+    "rect": { "x": 32, "y": 576, "w": 32, "h": 64 },
+    "toAreaId": "frost-path",
+    "toSpawn": "from-village",
+    "requiresQuestId": "frost-q-letter"
+  },
+  { "id": "frost-way-back", "areaId": "village", "kind": "player-spawn", "name": "from-peaks", "pos": { "x": 112, "y": 576 } },
+  { "id": "frost-village-sign", "areaId": "village", "kind": "npc-spawn", "npcId": "frost-sign-village", "pos": { "x": 48, "y": 528 } },
+  { "id": "frost-village-letter", "areaId": "village", "kind": "npc-spawn", "npcId": "frost-letter", "pos": { "x": 48, "y": 688 } },
+
+  {
+    "id": "frost-evil-by-fire",
+    "areaId": "frost-inn",
+    "kind": "npc-spawn",
+    "npcId": "frost-evil",
+    "pos": { "x": 432, "y": 144 },
+    "when": { "from": { "questDone": "frost-q-letter" }, "until": { "questDone": "frost-q-contest" } }
+  },
+  {
+    "id": "frost-snowbert-yard",
+    "areaId": "frost-lodge",
+    "kind": "npc-spawn",
+    "npcId": "frost-snowbert",
+    "pos": { "x": 880, "y": 496 },
+    "when": { "from": { "questDone": "frost-q-summit" } }
+  },
+  {
+    "id": "frost-skiddle-rests",
+    "areaId": "frost-lake",
+    "kind": "npc-spawn",
+    "npcId": "frost-skiddle-calm",
+    "pos": { "x": 1200, "y": 144 },
+    "when": { "from": { "flag": "guard:frost-lake-guard" } }
+  },
+  {
+    "id": "frost-woollump-naps",
+    "areaId": "frost-caves",
+    "kind": "npc-spawn",
+    "npcId": "frost-woollump-calm",
+    "pos": { "x": 2000, "y": 176 },
+    "when": { "from": { "flag": "guard:frost-caves-guard" } }
+  },
+  { "id": "frost-rim-skiddle-spot", "areaId": "frost-summit", "kind": "npc-spawn", "npcId": "frost-rim-skiddle", "pos": { "x": 176, "y": 432 } },
+  { "id": "frost-rim-woollump-spot", "areaId": "frost-summit", "kind": "npc-spawn", "npcId": "frost-rim-woollump", "pos": { "x": 880, "y": 432 } },
+  {
+    "id": "frost-bell-grey",
+    "areaId": "frost-summit",
+    "kind": "npc-spawn",
+    "npcId": "frost-frostbell-grey",
+    "pos": { "x": 528, "y": 112 },
+    "when": { "until": { "questDone": "frost-q-summit" } }
+  },
+  {
+    "id": "frost-bell-ringing",
+    "areaId": "frost-summit",
+    "kind": "npc-spawn",
+    "npcId": "frost-frostbell",
+    "pos": { "x": 528, "y": 112 },
+    "when": { "from": { "questDone": "frost-q-summit" } }
+  },
+  {
+    "id": "frost-helmet-drift",
+    "areaId": "frost-summit",
+    "kind": "npc-spawn",
+    "npcId": "frost-helmet",
+    "pos": { "x": 560, "y": 400 },
+    "when": { "from": { "questDone": "frost-q-summit" }, "until": { "questDone": "frost-q-contest" } }
+  },
+
+  { "id": "frost-slush-path-1", "areaId": "frost-path", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 1168, "y": 272 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-slush-path-2", "areaId": "frost-path", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 240, "y": 112 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-slush-path-3", "areaId": "frost-path", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 80, "y": 656 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-slush-path-4", "areaId": "frost-path", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 1136, "y": 880 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-slush-lake-1", "areaId": "frost-lake", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 112, "y": 816 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-slush-lake-2", "areaId": "frost-lake", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 1168, "y": 912 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-slush-lake-3", "areaId": "frost-lake", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 656, "y": 912 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-slush-lodge-1", "areaId": "frost-lodge", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 272, "y": 656 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-slush-lodge-2", "areaId": "frost-lodge", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 912, "y": 656 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-slush-summit-1", "areaId": "frost-summit", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 336, "y": 304 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-slush-summit-2", "areaId": "frost-summit", "kind": "npc-spawn", "npcId": "frost-thing-slush", "pos": { "x": 720, "y": 528 }, "when": { "until": { "questDone": "frost-q-summit" } } },
+  { "id": "frost-warm-path-1", "areaId": "frost-path", "kind": "npc-spawn", "npcId": "frost-thing-brazier", "pos": { "x": 176, "y": 784 } },
+  { "id": "frost-warm-path-2", "areaId": "frost-path", "kind": "npc-spawn", "npcId": "frost-thing-brazier", "pos": { "x": 592, "y": 240 } },
+  { "id": "frost-warm-lake-1", "areaId": "frost-lake", "kind": "npc-spawn", "npcId": "frost-thing-brazier", "pos": { "x": 464, "y": 944 } },
+  { "id": "frost-warm-caves-1", "areaId": "frost-caves", "kind": "npc-spawn", "npcId": "frost-thing-glow", "pos": { "x": 176, "y": 496 } },
+  { "id": "frost-warm-caves-2", "areaId": "frost-caves", "kind": "npc-spawn", "npcId": "frost-thing-glow", "pos": { "x": 656, "y": 336 } },
+  { "id": "frost-warm-summit-2", "areaId": "frost-summit", "kind": "npc-spawn", "npcId": "frost-thing-brazier", "pos": { "x": 816, "y": 144 } },
+  { "id": "frost-warm-summit-3", "areaId": "frost-summit", "kind": "npc-spawn", "npcId": "frost-thing-brazier", "pos": { "x": 592, "y": 624 } }
+]

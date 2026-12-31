@@ -1,0 +1,14 @@
+[
+  {
+    "id": "frost-bean",
+    "name": "Frost Bean",
+    "description": "A chilly little vine from the Frostbell Peaks. Its beans taste of cocoa. Picks again.",
+    "seed": "frost-bean-seed",
+    "sprite": "frost-plant-bean",
+    "stages": [3, 4, 5],
+    "yields": [{ "materialId": "frost-bean", "min": 2, "max": 3 }],
+    "again": true,
+    "odd": { "chancePct": 20, "line": "A bean says 'brrr'. Beans cannot talk. Probably.", "coins": 3 },
+    "pick": "Chilly beans! They smell of cocoa."
+  }
+]

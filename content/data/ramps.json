@@ -1942,6 +1942,21 @@
         "id": "peach",
         "name": "Fuzzy Peach",
         "shades": ["#2c1f1f", "#5d4138", "#946955", "#cc9071", "#f8b088", "#faccb2"]
+      },
+      {
+        "id": "bellgold",
+        "name": "Bell Gold",
+        "shades": ["#2a1c10", "#6a4410", "#a8701a", "#d8a02c", "#f4cc4c", "#fff0a8"]
+      },
+      {
+        "id": "grumpcloud",
+        "name": "Grumpcloud",
+        "shades": ["#1c1824", "#3e3650", "#665c7e", "#8e84a8", "#b8aed0", "#e2dcf0"]
+      },
+      {
+        "id": "glacier",
+        "name": "Glacier",
+        "shades": ["#1c2a3a", "#2f5566", "#3f8a9e", "#7fd8e8", "#b8eef5", "#effcff"]
       }
     ]
   },
@@ -2382,6 +2397,21 @@
         "id": "peach",
         "name": "Fuzzy Peach",
         "shades": ["#2c1f1f", "#5d4138", "#946955", "#cc9071", "#f8b088", "#faccb2"]
+      },
+      {
+        "id": "bellgold",
+        "name": "Bell Gold",
+        "shades": ["#2a1c10", "#6a4410", "#a8701a", "#d8a02c", "#f4cc4c", "#fff0a8"]
+      },
+      {
+        "id": "grumpcloud",
+        "name": "Grumpcloud",
+        "shades": ["#1c1824", "#3e3650", "#665c7e", "#8e84a8", "#b8aed0", "#e2dcf0"]
+      },
+      {
+        "id": "glacier",
+        "name": "Glacier",
+        "shades": ["#1c2a3a", "#2f5566", "#3f8a9e", "#7fd8e8", "#b8eef5", "#effcff"]
       }
     ]
   },

@@ -1,0 +1,35 @@
+[
+  {
+    "npcId": "evil-home",
+    "when": { "questDone": "frost-q-contest" },
+    "lines": ["I won Most Improved. It is on my wall. I dust it hourly."]
+  },
+  {
+    "npcId": "elder",
+    "when": { "questDone": "frost-q-letter" },
+    "lines": [
+      "Hattie makes the best cocoa in Belldragon. Don't tell Gus.",
+      "Wrap up warm, dear. A hat, a scarf. Two scarves."
+    ]
+  },
+  {
+    "npcId": "cook",
+    "when": { "questDone": "frost-q-letter" },
+    "lines": ["Cocoa? Up the MOUNTAIN? Hmph. Mine is better. Probably. Bring me a frost bean."]
+  },
+  {
+    "npcId": "scout",
+    "when": { "questDone": "frost-q-letter" },
+    "lines": ["I drew a mountain on my map! It has a lodge! And a tiny me, waving!"]
+  },
+  {
+    "npcId": "pedlar",
+    "when": { "questDone": "frost-q-letter" },
+    "lines": ["Mittens! Two for the price of three! ...Wait."]
+  },
+  {
+    "npcId": "evil-home",
+    "when": { "questDone": "frost-q-letter" },
+    "lines": ["Shh. I'm not here. I'm at the Lodge. This is a very good likeness of me."]
+  }
+]

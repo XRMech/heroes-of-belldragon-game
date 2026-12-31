@@ -1,0 +1,103 @@
+[
+  {
+    "id": "frost-ab-bobble-pup",
+    "name": "Bobble-Hat Slushpup",
+    "sprite": "frost-ab-bobble-pup",
+    "maxHealth": 1100,
+    "attack": 7,
+    "defense": 1,
+    "speed": 45,
+    "behavior": "boss",
+    "attackSpec": { "kind": "arc", "damageMult": 1, "range": 56, "width": 110, "windupMs": 700, "recoverMs": 1000, "knockback": 30 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "arc", "damageMult": 1.1, "range": 64, "width": 120, "windupMs": 650, "recoverMs": 1000, "knockback": 32 },
+        "summon": { "monsterId": "frost-slushpup", "count": 2 },
+        "text": "Puppies! Pile on! It's a SNOW pile!"
+      }
+    ],
+    "points": 6,
+    "drops": [{ "materialId": "frost-snowberry", "chance": 1, "min": 2, "max": 3 }],
+    "description": "A Slushpup in a bobble hat. A very big one. The hat is also big.",
+    "sightText": "Do you like my hat? Say yes. SAY YES.",
+    "cleanText": "You liked my hat all along. I could tell."
+  },
+  {
+    "id": "frost-ab-skate-skiddle",
+    "name": "Skating Skiddle",
+    "sprite": "frost-ab-skate-skiddle",
+    "maxHealth": 1000,
+    "attack": 7,
+    "defense": 1,
+    "speed": 70,
+    "behavior": "boss",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 240, "width": 36, "windupMs": 650, "recoverMs": 1400, "knockback": 36 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "thrust", "damageMult": 1.1, "range": 260, "width": 38, "windupMs": 600, "recoverMs": 1400, "knockback": 36 },
+        "summon": { "monsterId": "frost-skiddle", "count": 2 },
+        "text": "Figure of EIGHT! Figure of NINE! Whoops!"
+      }
+    ],
+    "points": 6,
+    "drops": [{ "materialId": "frost-icicle", "chance": 1, "min": 2, "max": 3 }],
+    "description": "The Great Skiddle, now on skates. It still cannot stop.",
+    "sightText": "Skates! Now I slide on my FEET! And tummy!",
+    "cleanText": "Ten out of ten. For me. From me."
+  },
+  {
+    "id": "frost-ab-twinkle-bat",
+    "name": "Twinkle-Full Flurrybat",
+    "sprite": "frost-ab-twinkle-bat",
+    "maxHealth": 900,
+    "attack": 7,
+    "defense": 1,
+    "speed": 120,
+    "behavior": "boss",
+    "aloft": true,
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 48, "width": 24, "windupMs": 450, "recoverMs": 1500, "knockback": 16 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "thrust", "damageMult": 1.1, "range": 52, "width": 26, "windupMs": 450, "recoverMs": 1400, "knockback": 18 },
+        "summon": { "monsterId": "frost-flurrybat", "count": 2 },
+        "text": "So much twinkle! Too much twinkle! FLAP!"
+      }
+    ],
+    "points": 6,
+    "drops": [{ "materialId": "frost-icicle", "chance": 1, "min": 2, "max": 3 }],
+    "description": "A Flurrybat that ate all the twinkle in the caves. It glows. A lot.",
+    "sightText": "I ate ALL the twinkle! I regret nothing!",
+    "cleanText": "I'll give the twinkle back. Most of it."
+  },
+  {
+    "id": "frost-ab-half-snow",
+    "name": "Half Snow-It-All",
+    "sprite": "frost-ab-half-snow",
+    "maxHealth": 1000,
+    "attack": 5,
+    "defense": 3,
+    "speed": 40,
+    "behavior": "boss",
+    "attackSpec": { "kind": "arc", "damageMult": 1, "range": 60, "width": 120, "windupMs": 800, "recoverMs": 900, "knockback": 36 },
+    "sightRange": 260,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "burst", "damageMult": 1, "range": 80, "width": 80, "windupMs": 1100, "recoverMs": 1000, "knockback": 44 },
+        "summon": { "monsterId": "frost-lobsnob", "count": 1 },
+        "text": "Actually, I'm the REAL half. He's the other half."
+      }
+    ],
+    "points": 6,
+    "drops": [{ "materialId": "frost-coal", "chance": 1, "min": 2, "max": 3 }],
+    "description": "Half the size of the Snow-It-All. Twice as many of them.",
+    "sightText": "Actually, there are TWO of us now. Actually.",
+    "cleanText": "We don't know anything either. Together!"
+  }
+]

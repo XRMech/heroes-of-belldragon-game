@@ -1,0 +1,158 @@
+{
+  "catch-craft-bow": {
+    "sheet": "art/garden/catch-bow.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-craft-box": {
+    "sheet": "art/garden/catch-box.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-craft-crisps": {
+    "sheet": "art/garden/catch-crisps.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-craft-fizz": {
+    "sheet": "art/garden/catch-fizz.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-craft-jar": {
+    "sheet": "art/garden/catch-jar.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-craft-pie": {
+    "sheet": "art/garden/catch-pie.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-craft-pudding": {
+    "sheet": "art/garden/catch-pudding.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-craft-roll": {
+    "sheet": "art/garden/catch-roll.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-craft-soup": {
+    "sheet": "art/garden/catch-soup.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-craft-toast": {
+    "sheet": "art/garden/catch-toast.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-craft-wand": {
+    "sheet": "art/garden/catch-wand.png",
+    "frameW": 24,
+    "frameH": 24,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-patch": {
+    "sheet": "art/furnishings/patch.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
+  "catch-pond": {
+    "sheet": "art/furnishings/pond.png",
+    "frameW": 32,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  }
+}

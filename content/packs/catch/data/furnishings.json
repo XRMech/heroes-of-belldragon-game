@@ -1,0 +1,257 @@
+[
+  {
+    "id": "catch-village-pond",
+    "kind": "pond",
+    "name": "Village Pond",
+    "sprite": "catch-pond",
+    "line": "The village pond is round, cool and full of fish with opinions.",
+    "catch": {
+      "species": [
+        { "id": "catch-wobble-trout", "name": "Wobble Trout", "line": "It wobbles when it swims. It wobbles when it stands still too.", "materialId": "catch-bubble", "minTier": 1, "weight": 60 },
+        { "id": "catch-grumble-minnow", "name": "Grumble Minnow", "line": "It grumbles about the weather. It is always sunny. It grumbles anyway.", "materialId": "catch-reed", "minTier": 1, "weight": 50 },
+        { "id": "catch-sock-fish", "name": "Golden Sock-fish", "line": "Half fish, half sock. Entirely golden. Nobody asked it to be.", "materialId": "catch-scale", "minTier": 2, "weight": 30 },
+        { "id": "catch-moon-koi", "name": "Moon Koi", "line": "It only comes out for the very best catches. It bows politely.", "materialId": "catch-pearl", "minTier": 3, "weight": 12, "single": true }
+      ]
+    }
+  },
+  {
+    "id": "catch-flower-bed",
+    "kind": "bugpatch",
+    "name": "Flower Bed",
+    "sprite": "catch-patch",
+    "line": "The flower bed hums. Something in it is trying not to be seen.",
+    "catch": {
+      "species": [
+        { "id": "catch-bumble-buddy", "name": "Bumble Buddy", "line": "It bumps into everything and says sorry to all of it.", "materialId": "catch-honey", "minTier": 1, "weight": 60 },
+        { "id": "catch-dozy-moth", "name": "Dozy Moth", "line": "It woke up for this. It is going straight back to sleep.", "materialId": "catch-flutter", "minTier": 1, "weight": 50 },
+        { "id": "catch-fiddler-cricket", "name": "Fiddler Cricket", "line": "It plays one tune. It is very proud of that one tune.", "materialId": "catch-chirp", "minTier": 2, "weight": 30 },
+        { "id": "catch-rainbow-beetle", "name": "Rainbow Beetle", "line": "Every color, all at once. It is a bit full of itself.", "materialId": "catch-shine", "minTier": 3, "weight": 12 }
+      ]
+    }
+  },
+  {
+    "id": "catch-daisy-patch",
+    "kind": "bugpatch",
+    "name": "Daisy Patch",
+    "sprite": "catch-patch",
+    "line": "Daisies as far as you can see. Some of them are hopping.",
+    "catch": {
+      "species": [
+        { "id": "catch-daisy-hopper", "name": "Daisy Hopper", "line": "It hops from daisy to daisy. It has a favorite. It will not say.", "materialId": "catch-chirp", "minTier": 1, "weight": 60 },
+        { "id": "catch-cloud-butterfly", "name": "Cloud Butterfly", "line": "Soft and white and a little bit lost. It follows clouds.", "materialId": "catch-flutter", "minTier": 1, "weight": 50 },
+        { "id": "catch-stripe-beetle", "name": "Stripe Beetle", "line": "Stripes on the front. Stripes on the back. Stripes on its stripes.", "materialId": "catch-shine", "minTier": 2, "weight": 30 },
+        { "id": "catch-fred-firefly", "name": "Fred the Firefly", "line": "Fred glows when he is happy. Fred is very happy right now.", "materialId": "catch-glow", "minTier": 3, "weight": 12 }
+      ]
+    }
+  },
+  {
+    "id": "catch-mossy-pond",
+    "kind": "pond",
+    "name": "Mossy Pond",
+    "sprite": "catch-pond",
+    "line": "A green, quiet pond under the trees. Something watches you back.",
+    "catch": {
+      "species": [
+        { "id": "catch-moss-perch", "name": "Moss Perch", "line": "It grew a little moss hat. It will not take it off.", "materialId": "catch-reed", "minTier": 1, "weight": 60 },
+        { "id": "catch-owl-guppy", "name": "Owl-eyed Guppy", "line": "Two enormous eyes. It has seen things. Mostly tadpoles.", "materialId": "catch-bubble", "minTier": 1, "weight": 50 },
+        { "id": "catch-lantern-loach", "name": "Lantern Loach", "line": "It carries a little light so it never gets lost. Smart fish.", "materialId": "catch-frill", "minTier": 2, "weight": 30 },
+        { "id": "catch-boot-fish", "name": "Old Boot Fish", "line": "It was a boot. Then it was a fish. Now it is both and happy.", "materialId": "catch-pearl", "minTier": 3, "weight": 12, "single": true }
+      ]
+    }
+  },
+  {
+    "id": "catch-cabbage-row",
+    "kind": "bugpatch",
+    "name": "Cabbage Row",
+    "sprite": "catch-patch",
+    "line": "Fat cabbages in a tidy row. The leaves keep rustling by themselves.",
+    "catch": {
+      "species": [
+        { "id": "catch-cabbage-grub", "name": "Cabbage Grub", "line": "Very round. Very sleepy. Has eaten a lot of lunch.", "materialId": "catch-thread", "minTier": 1, "weight": 60 },
+        { "id": "catch-scarecrow-moth", "name": "Scarecrow Moth", "line": "It sits very still and pretends to be scary. Not scary.", "materialId": "catch-flutter", "minTier": 1, "weight": 50 },
+        { "id": "catch-straw-cricket", "name": "Straw Cricket", "line": "It is the color of straw and is, it says, a bit of straw.", "materialId": "catch-chirp", "minTier": 2, "weight": 30 },
+        { "id": "catch-golden-ladybird", "name": "Golden Ladybird", "line": "Gold with seven spots, all of them lucky. Do not tell the others.", "materialId": "catch-honey", "minTier": 3, "weight": 12 }
+      ]
+    }
+  },
+  {
+    "id": "catch-glow-patch",
+    "kind": "bugpatch",
+    "name": "Glow Patch",
+    "sprite": "catch-patch",
+    "line": "A patch of mossy ground that glows a little. It might be watching.",
+    "catch": {
+      "species": [
+        { "id": "catch-glowworm-gran", "name": "Glowworm Gran", "line": "Gran lights the way home for everyone. She hums while she does.", "materialId": "catch-glow", "minTier": 1, "weight": 60 },
+        { "id": "catch-glade-cricket", "name": "Glade Cricket", "line": "Its chirp sounds like three crickets. It thinks it has a band.", "materialId": "catch-chirp", "minTier": 1, "weight": 50 },
+        { "id": "catch-dripper-beetle", "name": "Dripper Beetle", "line": "Drip, drip, clack. It keeps time for the woods.", "materialId": "catch-shine", "minTier": 2, "weight": 30 },
+        { "id": "catch-lantern-spider", "name": "Lantern Spider", "line": "Eight tiny lanterns. Very polite. Only wants to say hello.", "materialId": "catch-spark", "minTier": 3, "weight": 12 }
+      ]
+    }
+  },
+  {
+    "id": "catch-dusty-corner",
+    "kind": "bugpatch",
+    "name": "Dusty Corner",
+    "sprite": "catch-patch",
+    "line": "A dusty corner at the edge of the field. The dust moves when you look away.",
+    "catch": {
+      "species": [
+        { "id": "catch-dust-moth", "name": "Dust Moth", "line": "It is made mostly of dust and a little of moth.", "materialId": "catch-flutter", "minTier": 1, "weight": 60 },
+        { "id": "catch-clocktick-beetle", "name": "Clocktick Beetle", "line": "Tick, tick, tick. It is never late and never early.", "materialId": "catch-thread", "minTier": 1, "weight": 50 },
+        { "id": "catch-chime-cricket", "name": "Chime Cricket", "line": "It chirps in tune with the village bell. Mostly in tune.", "materialId": "catch-chirp", "minTier": 2, "weight": 30 },
+        { "id": "catch-moonlit-moth", "name": "Moonlit Moth", "line": "A moth that glows like a little moon. It sneezes stardust.", "materialId": "catch-glow", "minTier": 3, "weight": 12 }
+      ]
+    }
+  },
+  {
+    "id": "catch-brook-pool",
+    "kind": "pond",
+    "name": "Brook Pool",
+    "sprite": "catch-pond",
+    "line": "A still pool at the side of the brook. The brook hums over it.",
+    "catch": {
+      "species": [
+        { "id": "catch-stickleback", "name": "Singing Stickleback", "line": "It sings along with the brook. A little flat. Very loud.", "materialId": "catch-drop", "minTier": 1, "weight": 60 },
+        { "id": "catch-tumble-trout", "name": "Tumble Trout", "line": "It swims upstream and falls down it again. It loves it.", "materialId": "catch-bubble", "minTier": 1, "weight": 50 },
+        { "id": "catch-ribbon-eel", "name": "Ribbon Eel", "line": "Long and silky. It ties itself in a bow when it is shy.", "materialId": "catch-frill", "minTier": 2, "weight": 30 },
+        { "id": "catch-shell-snapper", "name": "Shell-back Snapper", "line": "A fish with a shell. It says it is a turtle. It is not.", "materialId": "catch-pearl", "minTier": 3, "weight": 12, "single": true }
+      ]
+    }
+  },
+  {
+    "id": "catch-washtub-pond",
+    "kind": "pond",
+    "name": "Washtub Pond",
+    "sprite": "catch-pond",
+    "line": "A big washtub full of rainwater and very clean fish.",
+    "catch": {
+      "species": [
+        { "id": "catch-sudsy-sprat", "name": "Sudsy Sprat", "line": "It is covered in suds. It thinks that is fashionable.", "materialId": "catch-bubble", "minTier": 1, "weight": 60 },
+        { "id": "catch-wringer-whiting", "name": "Wringer Whiting", "line": "It has been wrung out twice. It is much flatter and very calm.", "materialId": "catch-reed", "minTier": 1, "weight": 50 },
+        { "id": "catch-starch-salmon", "name": "Starch Salmon", "line": "Crisp and stiff. It cannot bend. It is very serious about it.", "materialId": "catch-scale", "minTier": 2, "weight": 30 },
+        { "id": "catch-button-fish", "name": "Pearly Button Fish", "line": "It is one big button with a smile. It will not come undone.", "materialId": "catch-pearl", "minTier": 3, "weight": 12, "single": true }
+      ]
+    }
+  },
+  {
+    "id": "catch-big-tub",
+    "kind": "pond",
+    "name": "The Big Tub",
+    "sprite": "catch-pond",
+    "line": "A big warm tub, steaming gently. The fish in it are very relaxed.",
+    "catch": {
+      "species": [
+        { "id": "catch-bath-betta", "name": "Bath-time Betta", "line": "It loves bath time. It has opinions about the soap.", "materialId": "catch-bubble", "minTier": 1, "weight": 60 },
+        { "id": "catch-bubble-bream", "name": "Bubble Bream", "line": "It blows bubbles the size of its own head. Show-off.", "materialId": "catch-drop", "minTier": 1, "weight": 50 },
+        { "id": "catch-flannel-flounder", "name": "Flannel Flounder", "line": "Soft and square and very good at drying behind its ears.", "materialId": "catch-frill", "minTier": 2, "weight": 30 },
+        { "id": "catch-ducky-fish", "name": "Rubber Ducky Fish", "line": "Squeak! It is a fish. It is also a duck. It is sorted.", "materialId": "catch-pearl", "minTier": 3, "weight": 12, "single": true }
+      ]
+    }
+  },
+  {
+    "id": "catch-peg-basket",
+    "kind": "bugpatch",
+    "name": "Peg Basket",
+    "sprite": "catch-patch",
+    "line": "A basket of clothes pegs. A few of the pegs have legs.",
+    "catch": {
+      "species": [
+        { "id": "catch-peg-beetle", "name": "Peg Beetle", "line": "It clips onto things and will not let go. It means well.", "materialId": "catch-thread", "minTier": 1, "weight": 60 },
+        { "id": "catch-sock-moth", "name": "Sock Moth", "line": "It lives in the odd sock. It does not mind being odd.", "materialId": "catch-flutter", "minTier": 1, "weight": 50 },
+        { "id": "catch-hum-cricket", "name": "Hum Cricket", "line": "It hums while it works. It does not work. It just hums.", "materialId": "catch-chirp", "minTier": 2, "weight": 30 },
+        { "id": "catch-laundry-firefly", "name": "Laundry Firefly", "line": "It lights up the washing line at night. The washing loves it.", "materialId": "catch-glow", "minTier": 3, "weight": 12 }
+      ]
+    }
+  },
+  {
+    "id": "catch-chimney-pots",
+    "kind": "bugpatch",
+    "name": "Chimney Pots",
+    "sprite": "catch-patch",
+    "line": "A row of warm chimney pots up on the roofs. Bugs love the warmth.",
+    "catch": {
+      "species": [
+        { "id": "catch-chimney-cricket", "name": "Chimney Cricket", "line": "It chirps down the chimney to hear the echo. It likes the echo.", "materialId": "catch-chirp", "minTier": 1, "weight": 60 },
+        { "id": "catch-roof-bee", "name": "Roof Bee", "line": "It makes honey on the roof. It tastes of slate, a little.", "materialId": "catch-honey", "minTier": 1, "weight": 50 },
+        { "id": "catch-vane-moth", "name": "Weathervane Moth", "line": "It points into the wind. It is always facing the wrong way.", "materialId": "catch-flutter", "minTier": 2, "weight": 30 },
+        { "id": "catch-sparkbug", "name": "Starlight Sparkbug", "line": "It sneezes tiny sparks and says it is not sorry.", "materialId": "catch-spark", "minTier": 3, "weight": 12 }
+      ]
+    }
+  },
+  {
+    "id": "catch-damp-corner",
+    "kind": "bugpatch",
+    "name": "Damp Corner",
+    "sprite": "catch-patch",
+    "line": "A cool, damp corner of the cellar. Many small eyes blink at you.",
+    "catch": {
+      "species": [
+        { "id": "catch-damp-woodlouse", "name": "Damp Woodlouse", "line": "It rolls into a ball when it is shy. It is shy most of the time.", "materialId": "catch-shine", "minTier": 1, "weight": 60 },
+        { "id": "catch-cellar-spider", "name": "Cellar Spider", "line": "It spins very neat webs and is very sorry when you walk into them.", "materialId": "catch-thread", "minTier": 1, "weight": 50 },
+        { "id": "catch-candle-moth", "name": "Candle Moth", "line": "It loves candles. It sits very close and gets warm and happy.", "materialId": "catch-glow", "minTier": 2, "weight": 30 },
+        { "id": "catch-pickle-cricket", "name": "Pickle Cricket", "line": "It lives in a pickle jar and chirps in a sour little voice.", "materialId": "catch-honey", "minTier": 3, "weight": 12 }
+      ]
+    }
+  },
+  {
+    "id": "catch-steamy-puddle",
+    "kind": "pond",
+    "name": "Steamy Puddle",
+    "sprite": "catch-pond",
+    "line": "A warm puddle on the dragon trail. It steams and burps now and then.",
+    "catch": {
+      "species": [
+        { "id": "catch-steam-sprat", "name": "Steam Sprat", "line": "It puffs little clouds of steam out of its ears. Toot toot.", "materialId": "catch-drop", "minTier": 1, "weight": 60 },
+        { "id": "catch-toasty-tadpole", "name": "Toasty Tadpole", "line": "It likes its water warm and its toast warmer. Odd tadpole.", "materialId": "catch-bubble", "minTier": 1, "weight": 50 },
+        { "id": "catch-ember-guppy", "name": "Ember Guppy", "line": "A little orange guppy that glows like a coal. It is very kind.", "materialId": "catch-scale", "minTier": 2, "weight": 30 },
+        { "id": "catch-lava-lungfish", "name": "Lava-lamp Lungfish", "line": "It rises and falls like a lava lamp. It is so relaxed.", "materialId": "catch-pearl", "minTier": 3, "weight": 12, "single": true }
+      ]
+    }
+  },
+  {
+    "id": "catch-warm-rock",
+    "kind": "bugpatch",
+    "name": "Warm Rock",
+    "sprite": "catch-patch",
+    "line": "A big flat rock beside the trail, nice and warm. Everyone naps on it.",
+    "catch": {
+      "species": [
+        { "id": "catch-rock-beetle", "name": "Rock Beetle", "line": "It looks like a rock. It is a rock. It has legs, though.", "materialId": "catch-shine", "minTier": 1, "weight": 60 },
+        { "id": "catch-ember-moth", "name": "Ember Moth", "line": "Its wings glow like a cooling coal. It smells of toast.", "materialId": "catch-flutter", "minTier": 1, "weight": 50 },
+        { "id": "catch-cinder-bee", "name": "Cinder Bee", "line": "Makes honey that is a little bit toasty. The dragons love it.", "materialId": "catch-honey", "minTier": 2, "weight": 30 },
+        { "id": "catch-sparkler-bug", "name": "Sparkler Bug", "line": "It fizzes like a sparkler. It is not trying to. It just does.", "materialId": "catch-spark", "minTier": 3, "weight": 12 }
+      ]
+    }
+  },
+  {
+    "id": "catch-snore-moss",
+    "kind": "bugpatch",
+    "name": "Snore Moss",
+    "sprite": "catch-patch",
+    "line": "Thick moss that goes up and down. It might be snoring. Shh.",
+    "catch": {
+      "species": [
+        { "id": "catch-snore-beetle", "name": "Snore Beetle", "line": "Snores like a very small dragon. Its dreams are full of cake.", "materialId": "catch-chirp", "minTier": 1, "weight": 60 },
+        { "id": "catch-dozy-dragonfly", "name": "Dozy Dragonfly", "line": "A dragonfly that is too sleepy to fly. It is carried gently.", "materialId": "catch-flutter", "minTier": 1, "weight": 50 },
+        { "id": "catch-cinder-moth", "name": "Cinder Moth", "line": "A smoky little moth that smells of a cozy fire.", "materialId": "catch-thread", "minTier": 2, "weight": 30 },
+        { "id": "catch-glow-gnat", "name": "Glow Gnat", "line": "A tiny gnat with a big glow. It lights up when it is dreaming.", "materialId": "catch-glow", "minTier": 3, "weight": 12 }
+      ]
+    }
+  },
+  {
+    "id": "catch-ember-moss",
+    "kind": "bugpatch",
+    "name": "Ember Moss",
+    "sprite": "catch-patch",
+    "line": "Warm moss in the nest, glowing orange in the corners. Cozy.",
+    "catch": {
+      "species": [
+        { "id": "catch-ember-bee", "name": "Ember Bee", "line": "A fuzzy bee with a glowing tail. It buzzes in a low, warm hum.", "materialId": "catch-honey", "minTier": 1, "weight": 60 },
+        { "id": "catch-nest-beetle", "name": "Nest Beetle", "line": "It keeps the nest tidy. It has done it for years and nobody knows.", "materialId": "catch-shine", "minTier": 1, "weight": 50 },
+        { "id": "catch-hot-cricket", "name": "Hot Cricket", "line": "It sings very fast, because the floor is warm. Hop, hop, chirp!", "materialId": "catch-chirp", "minTier": 2, "weight": 30 },
+        { "id": "catch-spark-fly", "name": "Spark Fly", "line": "A fly made of tiny sparks. It would like to be called a star.", "materialId": "catch-spark", "minTier": 3, "weight": 12 }
+      ]
+    }
+  }
+]

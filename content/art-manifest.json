@@ -24,6 +24,10 @@
     "source": "family-tools"
   },
   {
+    "path": "art/after-bell/furnishing-bellrope.png",
+    "source": "family-ring"
+  },
+  {
     "path": "art/after-bell/keepsake-ab-strong-note.png",
     "source": "family-tools"
   },
@@ -310,6 +314,10 @@
   {
     "path": "art/booth/stickers.png",
     "source": "family-tools"
+  },
+  {
+    "path": "art/brooms/broom-bellrope.png",
+    "source": "family-brooms"
   },
   {
     "path": "art/brooms/broom-cloud.png",

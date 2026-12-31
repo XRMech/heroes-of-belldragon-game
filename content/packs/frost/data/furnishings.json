@@ -1,0 +1,30 @@
+[
+  {
+    "id": "frost-stove",
+    "kind": "stove",
+    "name": "Hattie's Stove",
+    "sprite": "furnishing-stove",
+    "line": "Hattie's stove. It is always warm. There is always cocoa nearby. Coincidence? No."
+  },
+  {
+    "id": "frost-mirror",
+    "kind": "mirror",
+    "name": "Hall Mirror",
+    "sprite": "furnishing-mirror",
+    "line": "A tall mirror with a frosty frame. You look warm. Mostly. Try a scarf!"
+  },
+  {
+    "id": "frost-bunks",
+    "kind": "bed",
+    "name": "Bunk Beds",
+    "sprite": "furnishing-bed",
+    "line": "Thick quilts, a hot water bottle and a knitted owl. You nap. All rested!"
+  },
+  {
+    "id": "frost-racepost",
+    "kind": "racepost",
+    "name": "Snowy Post",
+    "sprite": "furnishing-racepost",
+    "line": "The Lodge's green has a post of its own. Snow friends like a snack, a stroke and a race too!"
+  }
+]

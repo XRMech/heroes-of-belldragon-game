@@ -1,0 +1,10 @@
+[
+  {
+    "id": "frost-broom-icicle",
+    "name": "Icicle Sweep",
+    "description": "A broom with a head of icicles. It never melts. It drips a tiny bit when it is happy.",
+    "sprite": "frost-broom-icicle",
+    "trail": "#bfe8ff",
+    "how": { "from": "gold", "courseId": "frost-lake-loop" }
+  }
+]

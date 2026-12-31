@@ -1,0 +1,88 @@
+{
+  "pack": {
+    "id": "catch",
+    "name": "Pond and Patch",
+    "version": 1,
+    "description": "Ponds to fish in and bug patches to creep up on, in every place.",
+    "requires": {
+      "base": 22,
+      "brook": 13,
+      "dragons": 12,
+      "lanes": 10
+    },
+    "enabled": true,
+    "overrides": {},
+    "renames": {}
+  },
+  "weapons": [
+    "data/weapons.json"
+  ],
+  "forms": [
+    "data/forms.json"
+  ],
+  "skillNodes": [
+    "data/skill-nodes.json"
+  ],
+  "skills": [
+    "data/skills.json"
+  ],
+  "monsters": [
+    "data/monsters.json"
+  ],
+  "materials": [
+    "data/materials.json"
+  ],
+  "gathers": [
+    "data/gathers.json"
+  ],
+  "npcs": [
+    "data/npcs.json"
+  ],
+  "quests": [
+    "data/quests.json"
+  ],
+  "areas": [
+    "data/areas.json"
+  ],
+  "furnishings": [
+    "data/furnishings.json"
+  ],
+  "companions": [
+    "data/companions.json"
+  ],
+  "parts": [
+    "data/parts.json"
+  ],
+  "ramps": [
+    "data/ramps.json"
+  ],
+  "animals": [
+    "data/animals.json"
+  ],
+  "placements": [
+    "data/placements.json"
+  ],
+  "heroAnims": [
+    "data/hero-anims.json"
+  ],
+  "animRules": [
+    "data/anim-rules.json"
+  ],
+  "items": [
+    "data/items.json"
+  ],
+  "shops": [
+    "data/shops.json"
+  ],
+  "guards": [
+    "data/guards.json"
+  ],
+  "crafts": [
+    "data/crafts.json"
+  ],
+  "credits": [
+    "data/credits.json"
+  ],
+  "sprites": "data/sprites.json",
+  "sounds": "data/sounds.json"
+}

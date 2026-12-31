@@ -1,0 +1,438 @@
+[
+  {
+    "path": "art/brooms/broom-icicle.png",
+    "source": "family-brooms"
+  },
+  {
+    "path": "art/companions/frost-pip.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/furnishings/broompost.png",
+    "source": "family-brooms"
+  },
+  {
+    "path": "art/furnishings/flightpost.png",
+    "source": "family-brooms"
+  },
+  {
+    "path": "art/fx/frost-puff.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/fx/frost-slushball.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/garden/frost-cocoa.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/garden/frost-marshmallow.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/garden/frost-snowglobe.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/garden/frost-snowman-soup.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/garden/plant-frost-bean.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/gathers/frost-bean-pod.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/gathers/frost-snowberry-bush.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/frost-bean-seed.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/frost-bean.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/frost-coal.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/frost-icicle.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/frost-snowberry.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/frost-wool.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-snowball.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/keepsakes/fr-frost-flurrybat.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/keepsakes/fr-frost-lobsnob.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/keepsakes/fr-frost-skiddle.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/keepsakes/fr-frost-slushpup.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/keepsakes/fr-frost-woollump.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/keepsakes/frost-frostbell.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/keepsakes/frost-sledge.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/keepsakes/frost-snowglobe.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/lpc/frost-cape-l1.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/frost-cape.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/frost-hood.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/frost-scarf.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/frost-tights-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/lpc/frost-tights-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/monsters/frost-ab-bobble-pup.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-ab-half-snow.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-ab-skate-skiddle.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-ab-twinkle-bat.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-flurrybat.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-great-skiddle.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-lobsnob.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-mount-woollump.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-skiddle.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-slushpup.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-snow-it-all.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/monsters/frost-woollump.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/npcs/frost-dottie.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/frost-evil.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/npcs/frost-flurrybat-clean.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/npcs/frost-hattie.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/frost-lobsnob-clean.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/npcs/frost-pim.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/frost-skiddle-calm.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/npcs/frost-skiddle-clean.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/npcs/frost-skidsy.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/npcs/frost-slushpup-clean.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/npcs/frost-snowbert.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/npcs/frost-woollump-calm.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/npcs/frost-woollump-clean.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/rides/frost-sledge.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/show/contest-stage.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-boot.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-brazier.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-chime.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-cocoa.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-cups.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-echo.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-fish-ice.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-frostbell-grey.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-frostbell.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-glow.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-helmet.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-hole.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-hooks.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-icicle.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-letter.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-mitten-left.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-mitten-right.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-scarecrow.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-sign.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-sledges.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-slush.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-snail.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-snow-cat.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-snow-heap.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-snowman-small.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/things/frost-snowman.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/tiles/snow.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/wardrobe/frost-flakes-cape-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/frost-flakes-cape-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/frost-flakes-hood-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/frost-flakes-hood-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/frost-flakes-scarf-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/frost-flakes-scarf-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/frost-flakes-tights-female.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/wardrobe/frost-flakes-tights-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "audio/music/caves.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/lodge.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/path.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/run.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/music/summit.ogg",
+    "source": "oga-music-jrpg"
+  },
+  {
+    "path": "audio/sfx/frost-bell.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
+    "path": "audio/sfx/frost-bump.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
+    "path": "audio/sfx/frost-chatter.ogg",
+    "source": "kenney-interface"
+  },
+  {
+    "path": "audio/sfx/frost-crunch.ogg",
+    "source": "kenney-rpg-audio"
+  },
+  {
+    "path": "audio/sfx/frost-slide.ogg",
+    "source": "kenney-interface"
+  },
+  {
+    "path": "audio/sfx/frost-splat.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
+    "path": "audio/sfx/frost-tinkle.ogg",
+    "source": "rubberduck-100-cc0"
+  },
+  {
+    "path": "audio/sfx/frost-whoosh.ogg",
+    "source": "kenney-rpg-audio"
+  }
+]

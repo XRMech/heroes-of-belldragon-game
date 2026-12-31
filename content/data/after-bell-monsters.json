@@ -183,5 +183,325 @@
     "description": "Three little lights in three little grimy hoods. Always together.",
     "sightText": "Poke! Poke! POKE! (We take turns.)",
     "cleanText": "Glowing! All three of us! In a row!"
+  },
+  {
+    "id": "rg-mossblob",
+    "name": "Grumpy Mossblob",
+    "sprite": "mossblob",
+    "maxHealth": 42,
+    "attack": 7,
+    "defense": 0,
+    "speed": 50,
+    "behavior": "chase",
+    "attackSpec": { "kind": "arc", "damageMult": 1, "range": 28, "width": 120, "windupMs": 600, "recoverMs": 900, "knockback": 16 },
+    "sightRange": 160,
+    "points": 1,
+    "drops": [
+      { "materialId": "gel", "chance": 1, "min": 1, "max": 2 },
+      { "materialId": "seed-tomato", "chance": 0.15, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! Clean it and a little Mossblob Bit pops out. Bonk that too!",
+    "becomes": "rg-mossblob-bit"
+  },
+  {
+    "id": "rg-mossblob-bit",
+    "name": "Mossblob Bit",
+    "sprite": "mossblob",
+    "maxHealth": 14,
+    "attack": 4,
+    "defense": 0,
+    "speed": 70,
+    "behavior": "chase",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 22, "width": 20, "windupMs": 500, "recoverMs": 800, "knockback": 8 },
+    "sightRange": 200,
+    "points": 0,
+    "drops": [],
+    "description": "A little bit of grumpy Mossblob. Quick, but one good bonk does it."
+  },
+  {
+    "id": "rg-grubling",
+    "name": "Grumpy Grubling",
+    "sprite": "grubling",
+    "maxHealth": 56,
+    "attack": 7,
+    "defense": 0,
+    "speed": 40,
+    "behavior": "chase",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 24, "width": 24, "windupMs": 600, "recoverMs": 900, "knockback": 16 },
+    "sightRange": 120,
+    "points": 1,
+    "drops": [
+      { "materialId": "silk", "chance": 1, "min": 2, "max": 3 },
+      { "materialId": "fang", "chance": 0.5, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It curls up its front. Tap its side, or bonk it after it nibbles.",
+    "frontBlockPct": 50
+  },
+  {
+    "id": "rg-buzzer",
+    "name": "Grumpy Buzzer",
+    "sprite": "buzzer",
+    "maxHealth": 28,
+    "attack": 8,
+    "defense": 0,
+    "speed": 110,
+    "behavior": "charge",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 140, "width": 20, "windupMs": 600, "recoverMs": 1100, "knockback": 16 },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [
+      { "materialId": "stinger", "chance": 1, "min": 1, "max": 2 },
+      { "materialId": "seed-bell", "chance": 0.2, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It dives at you in a straight line. Step aside, then bonk!"
+  },
+  {
+    "id": "rg-duskwing",
+    "name": "Grumpy Duskwing",
+    "sprite": "duskwing",
+    "maxHealth": 34,
+    "attack": 8,
+    "defense": 0,
+    "speed": 100,
+    "behavior": "chase",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 22, "width": 20, "windupMs": 450, "recoverMs": 1200, "knockback": 8 },
+    "sightRange": 240,
+    "points": 1,
+    "drops": [
+      { "materialId": "wing", "chance": 1, "min": 1, "max": 2 },
+      { "materialId": "silk", "chance": 0.5, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It flies up high. Bonk it just after it swoops down.",
+    "aloft": true
+  },
+  {
+    "id": "rg-knotscale",
+    "name": "Grumpy Knotscale",
+    "sprite": "knotscale",
+    "maxHealth": 63,
+    "attack": 10,
+    "defense": 1,
+    "speed": 80,
+    "behavior": "charge",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 130, "width": 24, "windupMs": 700, "recoverMs": 1100, "knockback": 24 },
+    "sightRange": 200,
+    "points": 1,
+    "drops": [
+      { "materialId": "fang", "chance": 1, "min": 1, "max": 2 },
+      { "materialId": "seed-pepper", "chance": 0.15, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It springs at you like a spring. Step out of its line."
+  },
+  {
+    "id": "rg-snapbloom",
+    "name": "Grumpy Snapbloom",
+    "sprite": "snapbloom",
+    "maxHealth": 84,
+    "attack": 11,
+    "defense": 1,
+    "speed": 0,
+    "behavior": "shoot",
+    "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 240, "width": 10, "windupMs": 600, "recoverMs": 900, "knockback": 16, "projectileSpeed": 220 },
+    "sightRange": 260,
+    "points": 2,
+    "drops": [
+      { "materialId": "petal", "chance": 1, "min": 1, "max": 3 },
+      { "materialId": "seed-rose", "chance": 0.25, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It hides behind its leaves. Walk round and bonk its back.",
+    "frontBlockPct": 60
+  },
+  {
+    "id": "rg-peeper",
+    "name": "Grumpy Peeper",
+    "sprite": "peeper",
+    "maxHealth": 70,
+    "attack": 12,
+    "defense": 1,
+    "speed": 80,
+    "behavior": "chase",
+    "attackSpec": { "kind": "burst", "damageMult": 1, "range": 56, "width": 56, "windupMs": 800, "recoverMs": 1000, "knockback": 24 },
+    "sightRange": 280,
+    "points": 2,
+    "drops": [
+      { "materialId": "wisp", "chance": 1, "min": 1, "max": 2 },
+      { "materialId": "crystal", "chance": 0.3, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It floats close and puffs up. Back away, then bonk it."
+  },
+  {
+    "id": "rg-burrower",
+    "name": "Grumpy Burrower",
+    "sprite": "burrower",
+    "maxHealth": 126,
+    "attack": 14,
+    "defense": 2,
+    "speed": 60,
+    "behavior": "charge",
+    "attackSpec": { "kind": "thrust", "damageMult": 1.2, "range": 160, "width": 32, "windupMs": 700, "recoverMs": 1300, "knockback": 48 },
+    "sightRange": 220,
+    "points": 2,
+    "drops": [
+      { "materialId": "silk", "chance": 0.8, "min": 1, "max": 3 },
+      { "materialId": "ore", "chance": 0.3, "min": 1, "max": 2 }
+    ],
+    "description": "Grumpy! It wears a flowerpot helmet. Bonk it from behind after it rushes.",
+    "frontBlockPct": 70
+  },
+  {
+    "id": "rg-glimmer",
+    "name": "Grumpy Glimmer",
+    "sprite": "glimmer",
+    "maxHealth": 98,
+    "attack": 15,
+    "defense": 2,
+    "speed": 90,
+    "behavior": "chase",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 26, "width": 24, "windupMs": 500, "recoverMs": 800, "knockback": 16 },
+    "sightRange": 260,
+    "points": 1,
+    "drops": [
+      { "materialId": "wisp", "chance": 1, "min": 1, "max": 2 },
+      { "materialId": "crystal", "chance": 0.3, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! Clean it and a Glimmer Spark flies out. Bonk that too!",
+    "becomes": "rg-glimmer-spark"
+  },
+  {
+    "id": "rg-glimmer-spark",
+    "name": "Glimmer Spark",
+    "sprite": "glimmer",
+    "maxHealth": 24,
+    "attack": 8,
+    "defense": 0,
+    "speed": 100,
+    "behavior": "chase",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 22, "width": 20, "windupMs": 500, "recoverMs": 900, "knockback": 8 },
+    "sightRange": 220,
+    "points": 0,
+    "drops": [],
+    "description": "A spark of grumpy Glimmer. It zips about. One good bonk does it."
+  },
+  {
+    "id": "rg-gourdking",
+    "name": "Grumpy Gourd King",
+    "sprite": "gourdking",
+    "maxHealth": 1750,
+    "attack": 10,
+    "defense": 3,
+    "speed": 44,
+    "behavior": "boss",
+    "attackSpec": { "kind": "burst", "damageMult": 1, "range": 80, "width": 80, "windupMs": 800, "recoverMs": 700, "knockback": 64 },
+    "sightRange": 400,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 70,
+        "attack": { "kind": "thrust", "damageMult": 1.2, "range": 150, "width": 48, "windupMs": 900, "recoverMs": 1000, "knockback": 64 },
+        "summon": { "monsterId": "mossblob", "count": 2 },
+        "text": "Royal VINE SWIPE! Mind your toes!"
+      },
+      {
+        "atHealthPctBelow": 40,
+        "attack": { "kind": "projectile", "damageMult": 1, "range": 300, "width": 16, "windupMs": 700, "recoverMs": 700, "knockback": 32, "projectileSpeed": 240 },
+        "summon": { "monsterId": "grubling", "count": 2 },
+        "text": "More seeds! These ones are grumpy seeds!"
+      },
+      {
+        "atHealthPctBelow": 15,
+        "attack": { "kind": "burst", "damageMult": 1.3, "range": 96, "width": 96, "windupMs": 900, "recoverMs": 700, "knockback": 80 },
+        "text": "A king is ALLOWED to be grumpy!"
+      }
+    ],
+    "points": 10,
+    "drops": [
+      { "materialId": "petal", "chance": 1, "min": 2, "max": 4 },
+      { "materialId": "seed-pumpkin", "chance": 1, "min": 1, "max": 2 }
+    ],
+    "description": "The bell woke him up grumpy. Stomps first, then a long vine swipe.",
+    "sightText": "WHO rang that bell during my royal nap?!",
+    "cleanText": "Fine. FINE. Clean again. Thank you, I suppose."
+  },
+  {
+    "id": "rg-deepmaw",
+    "name": "Grumpy Deepmaw",
+    "sprite": "deepmaw",
+    "maxHealth": 1750,
+    "attack": 9,
+    "defense": 4,
+    "speed": 40,
+    "behavior": "boss",
+    "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 300, "width": 20, "windupMs": 700, "recoverMs": 700, "knockback": 32, "projectileSpeed": 220 },
+    "sightRange": 500,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 75,
+        "attack": { "kind": "thrust", "damageMult": 1.2, "range": 60, "width": 48, "windupMs": 800, "recoverMs": 600, "knockback": 64 },
+        "summon": { "monsterId": "grubling", "count": 2 },
+        "text": "*hic* Grubs! *hic* Grumpy help, please!"
+      },
+      {
+        "atHealthPctBelow": 45,
+        "attack": { "kind": "burst", "damageMult": 1.2, "range": 88, "width": 88, "windupMs": 900, "recoverMs": 700, "knockback": 64 },
+        "summon": { "monsterId": "grubling", "count": 2 },
+        "text": "*HIC* That bell gave me the hiccups AGAIN!"
+      },
+      {
+        "atHealthPctBelow": 20,
+        "attack": { "kind": "burst", "damageMult": 1.3, "range": 96, "width": 96, "windupMs": 1200, "recoverMs": 600, "knockback": 80 },
+        "text": "*hic* Here comes the big one!"
+      }
+    ],
+    "points": 10,
+    "drops": [
+      { "materialId": "crystal", "chance": 1, "min": 3, "max": 5 }
+    ],
+    "description": "Hiccupping again! It spits pebbles first, so keep moving.",
+    "sightText": "*hic* DONG. *hic* Wrong bell. *hic* DONG.",
+    "cleanText": "*BURP* ...Oh. Pardon me. Again."
+  },
+  {
+    "id": "rg-glimmer-queen",
+    "name": "Grumpy Glimmer Queen",
+    "sprite": "rg-glimmer-queen",
+    "maxHealth": 1800,
+    "attack": 9,
+    "defense": 5,
+    "speed": 50,
+    "behavior": "boss",
+    "attackSpec": { "kind": "arc", "damageMult": 1, "range": 70, "width": 160, "windupMs": 700, "recoverMs": 500, "knockback": 64 },
+    "sightRange": 600,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 80,
+        "attack": { "kind": "projectile", "damageMult": 1, "range": 360, "width": 20, "windupMs": 700, "recoverMs": 600, "knockback": 32, "projectileSpeed": 280 },
+        "summon": { "monsterId": "rg-glimmer-spark", "count": 2 },
+        "text": "Sparks! Make this belfry GRIMY again!"
+      },
+      {
+        "atHealthPctBelow": 55,
+        "attack": { "kind": "burst", "damageMult": 1.2, "range": 96, "width": 96, "windupMs": 800, "recoverMs": 600, "knockback": 64 },
+        "summon": { "monsterId": "peeper", "count": 2 },
+        "text": "Peepers! Stare at them! Harder!"
+      },
+      {
+        "atHealthPctBelow": 30,
+        "attack": { "kind": "burst", "damageMult": 1.4, "range": 110, "width": 110, "windupMs": 800, "recoverMs": 600, "knockback": 80 },
+        "summon": { "monsterId": "glimmer", "count": 2 },
+        "text": "Glimmers, to your queen!"
+      },
+      {
+        "atHealthPctBelow": 10,
+        "attack": { "kind": "burst", "damageMult": 1.5, "range": 120, "width": 120, "windupMs": 900, "recoverMs": 500, "knockback": 96 },
+        "text": "A queen does not sparkle on PURPOSE!"
+      }
+    ],
+    "points": 15,
+    "drops": [
+      { "materialId": "crystal", "chance": 1, "min": 3, "max": 5 },
+      { "materialId": "wisp", "chance": 1, "min": 2, "max": 3 }
+    ],
+    "description": "The grime Dark Lord Evil left behind, all in a crown. Calls helpers.",
+    "sightText": "The bell rang, so the belfry is MINE now!",
+    "cleanText": "Oh! I am a lovely clean lamp. How nice."
   }
 ]

@@ -8,6 +8,7 @@
   { "id": "ab-say-king", "areaId": "village", "kind": "npc-spawn", "npcId": "retired-king", "pos": { "x": 1184, "y": 304 }, "when": { "from": { "questDone": "q-bell" } } },
   { "id": "ab-say-maw", "areaId": "village", "kind": "npc-spawn", "npcId": "polish-maw", "pos": { "x": 624, "y": 304 }, "when": { "from": { "questDone": "q-bell" } } },
   { "id": "ab-helpings-board", "areaId": "village", "kind": "furnishing", "furnishingId": "helpings-board", "pos": { "x": 880, "y": 528 }, "when": { "from": { "questDone": "q-bell" } } },
+  { "id": "ab-bell-rope", "areaId": "village", "kind": "furnishing", "furnishingId": "bell-rope", "pos": { "x": 432, "y": 400 }, "when": { "from": { "questDone": "q-bell" } } },
   { "id": "ab-lost-sock", "areaId": "woods", "kind": "gather-spawn", "gatherId": "ab-lost-sock", "pos": { "x": 600, "y": 560 }, "when": { "from": { "questDone": "q-bell" } } },
 
   { "id": "ab-meadow-boss", "areaId": "meadow", "kind": "monster-spawn", "monsterId": "ab-big-blob", "pos": { "x": 1616, "y": 1232 }, "count": 1, "radius": 0, "when": { "from": { "flag": "again:meadow" } } },

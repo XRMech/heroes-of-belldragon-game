@@ -524,6 +524,18 @@
       }
     }
   },
+  "broom-bellrope": {
+    "sheet": "art/brooms/broom-bellrope.png",
+    "frameW": 64,
+    "frameH": 32,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 5,
+        "fps": 1
+      }
+    }
+  },
   "broom-cloud": {
     "sheet": "art/brooms/broom-cloud.png",
     "frameW": 64,
@@ -3011,6 +3023,18 @@
       }
     }
   },
+  "furnishing-bellrope": {
+    "sheet": "art/after-bell/furnishing-bellrope.png",
+    "frameW": 32,
+    "frameH": 48,
+    "anims": {
+      "idle": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      }
+    }
+  },
   "furnishing-bench": {
     "sheet": "art/furnishings/pals-bench.png",
     "frameW": 64,
@@ -5481,6 +5505,75 @@
         "row": 0,
         "frames": 1,
         "fps": 1
+      }
+    }
+  },
+  "rg-glimmer-queen": {
+    "sheet": "art/monsters/glimmer.png",
+    "frameW": 64,
+    "frameH": 64,
+    "scale": 2,
+    "bakedShadow": true,
+    "anims": {
+      "idle-up": {
+        "row": 0,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-up": {
+        "row": 0,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-left": {
+        "row": 1,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-left": {
+        "row": 1,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-down": {
+        "row": 2,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-down": {
+        "row": 2,
+        "frames": 3,
+        "fps": 6
+      },
+      "idle-right": {
+        "row": 3,
+        "frames": 1,
+        "fps": 1
+      },
+      "move-right": {
+        "row": 3,
+        "frames": 3,
+        "fps": 6
+      },
+      "attack-up": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-left": {
+        "row": 5,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-down": {
+        "row": 6,
+        "frames": 3,
+        "fps": 8
+      },
+      "attack-right": {
+        "row": 7,
+        "frames": 3,
+        "fps": 8
       }
     }
   },

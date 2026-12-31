@@ -46,5 +46,13 @@
     "sprite": "broom-cloud",
     "trail": "#ffffff",
     "how": { "from": "gold", "courseId": "treetop-weave" }
+  },
+  {
+    "id": "broom-bellrope",
+    "name": "Bell-Rope Broom",
+    "description": "For a world that won the Second Ring. Its tassel rings a tiny ding.",
+    "sprite": "broom-bellrope",
+    "trail": "#f4cc4c",
+    "how": { "from": "story", "when": { "flag": "ring:won" } }
   }
 ]

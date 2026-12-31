@@ -1,0 +1,106 @@
+[
+  {
+    "id": "catch-scale",
+    "name": "Shimmer Scale",
+    "icon": "art/icons/catch-scale.png",
+    "description": "A scale that glitters like a tiny mirror. The fish said you could keep it.",
+    "sell": 2,
+    "essence": "sparkly"
+  },
+  {
+    "id": "catch-bubble",
+    "name": "Bubble Jar",
+    "icon": "art/icons/catch-bubble.png",
+    "description": "A jar of bubbles that will not pop. They want to be friends.",
+    "sell": 1,
+    "essence": "gooey"
+  },
+  {
+    "id": "catch-frill",
+    "name": "Fin Frill",
+    "icon": "art/icons/catch-frill.png",
+    "description": "A soft, frilly bit of fin. It tickles when you wave it.",
+    "sell": 2,
+    "essence": "fluffy"
+  },
+  {
+    "id": "catch-reed",
+    "name": "Tickle Reed",
+    "icon": "art/icons/catch-reed.png",
+    "description": "A pond reed with a feathery top. It giggles in the breeze.",
+    "sell": 1,
+    "essence": "leafy"
+  },
+  {
+    "id": "catch-drop",
+    "name": "Splash Drop",
+    "icon": "art/icons/catch-drop.png",
+    "description": "One big drop that is still mid-splash. It fizzes a little.",
+    "sell": 1,
+    "essence": "zingy"
+  },
+  {
+    "id": "catch-pearl",
+    "name": "Pond Pearl",
+    "icon": "art/icons/catch-pearl.png",
+    "description": "A round, shiny pearl from the bottom of the pond. Rare for a pond!",
+    "sell": 4,
+    "essence": "sparkly"
+  },
+  {
+    "id": "catch-glow",
+    "name": "Glow Dust",
+    "icon": "art/icons/catch-glow.png",
+    "description": "A pinch of dust that glows softly. Keep it in a jar for a night light.",
+    "sell": 2,
+    "essence": "sparkly"
+  },
+  {
+    "id": "catch-flutter",
+    "name": "Flutter Fluff",
+    "icon": "art/icons/catch-flutter.png",
+    "description": "Fluff from a wing, as light as nothing at all.",
+    "sell": 1,
+    "essence": "fluffy"
+  },
+  {
+    "id": "catch-chirp",
+    "name": "Chirp Pip",
+    "icon": "art/icons/catch-chirp.png",
+    "description": "A tiny pip that goes chirp when you squeeze it. Crunchy too.",
+    "sell": 1,
+    "essence": "crunchy"
+  },
+  {
+    "id": "catch-shine",
+    "name": "Beetle Shine",
+    "icon": "art/icons/catch-shine.png",
+    "description": "A shiny shell flake. Beetles polish them every morning.",
+    "sell": 2,
+    "essence": "crunchy"
+  },
+  {
+    "id": "catch-honey",
+    "name": "Buzz Honey",
+    "icon": "art/icons/catch-honey.png",
+    "description": "A dab of honey that hums while you hold it.",
+    "sell": 2,
+    "essence": "gooey"
+  },
+  {
+    "id": "catch-thread",
+    "name": "Tidy Thread",
+    "icon": "art/icons/catch-thread.png",
+    "description": "A silky thread, spun neat and tidy. It ties itself in bows.",
+    "sell": 2,
+    "essence": "fluffy"
+  },
+  {
+    "id": "catch-spark",
+    "name": "Warm Spark",
+    "icon": "art/icons/catch-spark.png",
+    "description": "A little spark that is warm, not hot. It purrs.",
+    "sell": 2,
+    "essence": "zingy"
+  }
+]

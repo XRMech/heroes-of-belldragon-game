@@ -1,0 +1,30 @@
+[
+  {
+    "id": "frost-lodge-broompost",
+    "kind": "broompost",
+    "name": "Broom Post",
+    "sprite": "frost-broompost",
+    "line": "A broom post by the Lodge. Somebody has knitted it a scarf. It looks very pleased."
+  },
+  {
+    "id": "frost-summit-broompost",
+    "kind": "broompost",
+    "name": "Broom Post",
+    "sprite": "frost-broompost",
+    "line": "A broom post at the very top. Brooms land here a bit out of breath."
+  },
+  {
+    "id": "frost-run-post",
+    "kind": "flightpost",
+    "name": "Snowy Slalom",
+    "sprite": "frost-flightpost",
+    "line": "Snowy Slalom. Sit on a sledge, ring the bells, zoom under the bunting. No broom needed!"
+  },
+  {
+    "id": "frost-lake-flightpost",
+    "kind": "flightpost",
+    "name": "Frosty Figure-Eight",
+    "sprite": "frost-flightpost",
+    "line": "Frosty Figure-Eight. Twice round the lake in a big eight. Wave at Pim on the way past."
+  }
+]

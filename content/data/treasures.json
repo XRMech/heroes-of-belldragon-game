@@ -150,5 +150,19 @@
     "description": "A tall pointed hat for a hero who has brewed every potion there is.",
     "parts": ["hat-bubbly"],
     "cauldron": "all"
+  },
+  {
+    "id": "t-bell-gold",
+    "name": "Bell Gold",
+    "description": "The gold of the Great Bell, for heroes who won the Second Ring.",
+    "colours": ["bellgold"],
+    "ring": "won"
+  },
+  {
+    "id": "t-grumpcloud",
+    "name": "Grumpcloud",
+    "description": "A stormy lilac for heroes who cleaned a grumpy boss. Not grumpy at all.",
+    "colours": ["grumpcloud"],
+    "ring": "boss"
   }
 ]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "frost-path",
+    "name": "Mitten Path",
+    "view": "topdown",
+    "mapFile": "maps/path.json",
+    "music": "audio/music/path.ogg",
+    "safe": false,
+    "mapPos": { "x": 0.1, "y": 0.45 },
+    "arriveText": "Crunchy snow and grey slush. The air nips your nose. Brrr!",
+    "helping": {
+      "after": { "questDone": "frost-q-contest" },
+      "name": "Mitten Path",
+      "blurb": "A Slushpup in a bobble hat. A very big one. Admire the hat.",
+      "boss": "frost-ab-bobble-pup",
+      "firstCoins": 45,
+      "coins": 10
+    },
+    "hearts": { "amount": 10, "chancePct": 10, "hurtChancePct": 35, "hurtBelowPct": 50, "lifeMs": 15000 },
+    "cold": { "drainMs": 1500, "warm": [{ "x": 176, "y": 784 }, { "x": 592, "y": 240 }] },
+    "snow": { "cleanWhen": { "questDone": "frost-q-summit" } }
+  },
+  {
+    "id": "frost-lodge",
+    "name": "Frostbell Lodge",
+    "view": "topdown",
+    "mapFile": "maps/lodge.json",
+    "music": "audio/music/lodge.ogg",
+    "safe": true,
+    "mapPos": { "x": 0.07, "y": 0.36 },
+    "arriveText": "A warm lodge with smoke from the chimney. It smells of cocoa.",
+    "green": { "x": 64, "y": 448, "w": 384, "h": 288 },
+    "snow": { "cleanWhen": { "questDone": "frost-q-summit" } }
+  },
+  {
+    "id": "frost-inn",
+    "name": "The Lodge",
+    "view": "topdown",
+    "mapFile": "maps/inn.json",
+    "music": "audio/music/lodge.ogg",
+    "safe": true,
+    "inside": "frost-lodge",
+    "arriveText": "A fire crackles. Mittens hang on hooks. Somebody is sulking."
+  },
+  {
+    "id": "frost-run",
+    "name": "The Sledge Run",
+    "view": "topdown",
+    "mapFile": "maps/run.json",
+    "music": "audio/music/run.ogg",
+    "safe": true,
+    "arriveText": "The Sledge Run! Walk onto the track to sit down. Push up to slow down.",
+    "sledge": { "fromY": 192, "toY": 3648, "speed": 240, "sprite": "frost-sledge" },
+    "snow": { "cleanWhen": { "questDone": "frost-q-summit" } }
+  },
+  {
+    "id": "frost-lake",
+    "name": "Glassy Lake",
+    "view": "topdown",
+    "mapFile": "maps/lake.json",
+    "music": "audio/music/path.ogg",
+    "safe": false,
+    "mapPos": { "x": 0.04, "y": 0.24 },
+    "arriveText": "A huge frozen lake. Shiny! Slippy! Something is sliding on it.",
+    "helping": {
+      "after": { "questDone": "frost-q-contest" },
+      "name": "Glassy Lake",
+      "blurb": "The Great Skiddle, on skates. It still cannot stop.",
+      "boss": "frost-ab-skate-skiddle",
+      "firstCoins": 45,
+      "coins": 10
+    },
+    "hearts": { "amount": 10, "chancePct": 10, "hurtChancePct": 35, "hurtBelowPct": 50, "lifeMs": 15000 },
+    "cold": { "drainMs": 1000, "warm": [{ "x": 464, "y": 944 }] },
+    "snow": { "cleanWhen": { "questDone": "frost-q-summit" } }
+  },
+  {
+    "id": "frost-caves",
+    "name": "The Twinkle Caves",
+    "view": "strip",
+    "mapFile": "maps/caves.json",
+    "music": "audio/music/caves.ogg",
+    "safe": false,
+    "mapPos": { "x": 0.09, "y": 0.14 },
+    "arriveText": "Icicles twinkle everywhere. Drip. Drip. Flap?",
+    "helping": {
+      "after": { "questDone": "frost-q-contest" },
+      "name": "The Twinkle Caves",
+      "blurb": "A Flurrybat that ate all the twinkle. It glows a LOT.",
+      "boss": "frost-ab-twinkle-bat",
+      "firstCoins": 50,
+      "coins": 12
+    },
+    "hearts": { "amount": 10, "chancePct": 10, "hurtChancePct": 35, "hurtBelowPct": 50, "lifeMs": 15000 },
+    "cold": { "drainMs": 1000, "warm": [{ "x": 176, "y": 496 }, { "x": 656, "y": 336 }] }
+  },
+  {
+    "id": "frost-summit",
+    "name": "Frostbell Summit",
+    "view": "topdown",
+    "mapFile": "maps/summit.json",
+    "music": "audio/music/summit.ogg",
+    "safe": false,
+    "mapPos": { "x": 0.06, "y": 0.05 },
+    "arriveText": "The top of the world. A bell made of ice. And a very big snowman.",
+    "helping": {
+      "after": { "questDone": "frost-q-contest" },
+      "name": "Frostbell Summit",
+      "blurb": "Two half-size Snow-It-Alls. Both say actually.",
+      "boss": "frost-ab-half-snow",
+      "firstCoins": 55,
+      "coins": 12
+    },
+    "hearts": { "amount": 15, "chancePct": 15, "hurtChancePct": 50, "hurtBelowPct": 50, "lifeMs": 15000 },
+    "helpers": [
+      { "npcId": "frost-rim-skiddle", "pos": { "x": 176, "y": 432 }, "when": { "flag": "guard:frost-lake-guard" }, "everyMs": 20000 },
+      { "npcId": "frost-rim-woollump", "pos": { "x": 880, "y": 432 }, "when": { "flag": "guard:frost-caves-guard" }, "everyMs": 20000 }
+    ],
+    "cold": { "drainMs": 800, "warm": [{ "x": 816, "y": 144 }, { "x": 592, "y": 624 }] },
+    "snow": { "cleanWhen": { "questDone": "frost-q-summit" } }
+  }
+]

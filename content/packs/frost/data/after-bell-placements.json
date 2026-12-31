@@ -1,0 +1,17 @@
+[
+  { "id": "frost-ab-path-boss", "areaId": "frost-path", "kind": "monster-spawn", "monsterId": "frost-ab-bobble-pup", "pos": { "x": 464, "y": 432 }, "count": 1, "radius": 0, "when": { "from": { "flag": "again:frost-path" } } },
+  { "id": "frost-ab-path-pups", "areaId": "frost-path", "kind": "monster-spawn", "monsterId": "frost-slushpup", "pos": { "x": 848, "y": 336 }, "count": 3, "radius": 48, "when": { "from": { "flag": "again:frost-path" } } },
+  { "id": "frost-ab-path-snobs", "areaId": "frost-path", "kind": "monster-spawn", "monsterId": "frost-lobsnob", "pos": { "x": 208, "y": 400 }, "count": 2, "radius": 48, "when": { "from": { "flag": "again:frost-path" } } },
+
+  { "id": "frost-ab-lake-boss", "areaId": "frost-lake", "kind": "monster-spawn", "monsterId": "frost-ab-skate-skiddle", "pos": { "x": 560, "y": 400 }, "count": 1, "radius": 0, "when": { "from": { "flag": "again:frost-lake" } } },
+  { "id": "frost-ab-lake-skids", "areaId": "frost-lake", "kind": "monster-spawn", "monsterId": "frost-skiddle", "pos": { "x": 960, "y": 560 }, "count": 3, "radius": 64, "when": { "from": { "flag": "again:frost-lake" } } },
+  { "id": "frost-ab-lake-snobs", "areaId": "frost-lake", "kind": "monster-spawn", "monsterId": "frost-lobsnob", "pos": { "x": 592, "y": 272 }, "count": 2, "radius": 48, "when": { "from": { "flag": "again:frost-lake" } } },
+
+  { "id": "frost-ab-caves-boss", "areaId": "frost-caves", "kind": "monster-spawn", "monsterId": "frost-ab-twinkle-bat", "pos": { "x": 784, "y": 336 }, "count": 1, "radius": 0, "when": { "from": { "flag": "again:frost-caves" } } },
+  { "id": "frost-ab-caves-bats", "areaId": "frost-caves", "kind": "monster-spawn", "monsterId": "frost-flurrybat", "pos": { "x": 1008, "y": 336 }, "count": 3, "radius": 48, "when": { "from": { "flag": "again:frost-caves" } } },
+  { "id": "frost-ab-caves-lumps", "areaId": "frost-caves", "kind": "monster-spawn", "monsterId": "frost-woollump", "pos": { "x": 592, "y": 496 }, "count": 2, "radius": 48, "when": { "from": { "flag": "again:frost-caves" } } },
+
+  { "id": "frost-ab-summit-boss", "areaId": "frost-summit", "kind": "monster-spawn", "monsterId": "frost-ab-half-snow", "pos": { "x": 528, "y": 304 }, "count": 2, "radius": 32, "when": { "from": { "flag": "again:frost-summit" } } },
+  { "id": "frost-ab-summit-pups", "areaId": "frost-summit", "kind": "monster-spawn", "monsterId": "frost-slushpup", "pos": { "x": 784, "y": 432 }, "count": 2, "radius": 64, "when": { "from": { "flag": "again:frost-summit" } } },
+  { "id": "frost-ab-summit-skids", "areaId": "frost-summit", "kind": "monster-spawn", "monsterId": "frost-skiddle", "pos": { "x": 304, "y": 368 }, "count": 2, "radius": 64, "when": { "from": { "flag": "again:frost-summit" } } }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "frost-neck-scarf",
+    "slot": "neck",
+    "name": "Snowflake Scarf",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/frost-scarf.png",
+    "ramp": "wardrobe",
+    "z": 50,
+    "layers": [{ "sheet": "art/wardrobe/frost-flakes-scarf-{body}.png", "z": 51, "ramp": "trim", "trim": true }]
+  },
+  {
+    "id": "frost-hat-hood",
+    "slot": "hat",
+    "name": "Snowflake Hood",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/frost-hood.png",
+    "ramp": "wardrobe",
+    "z": 90,
+    "layers": [{ "sheet": "art/wardrobe/frost-flakes-hood-{body}.png", "z": 91, "ramp": "trim", "trim": true }]
+  },
+  {
+    "id": "frost-legs-tights",
+    "slot": "legs",
+    "name": "Snowflake Tights",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/frost-tights-{body}.png",
+    "ramp": "wardrobe",
+    "z": 11,
+    "layers": [{ "sheet": "art/wardrobe/frost-flakes-tights-{body}.png", "z": 11, "ramp": "trim", "trim": true }]
+  },
+  {
+    "id": "frost-cape",
+    "slot": "cape",
+    "name": "Snowflake Cape",
+    "bodies": ["female", "male"],
+    "kinds": ["human", "hybrid"],
+    "sheet": "art/lpc/frost-cape.png",
+    "ramp": "wardrobe",
+    "z": 47,
+    "layers": [
+      { "sheet": "art/lpc/frost-cape-l1.png", "z": 5, "ramp": "wardrobe" },
+      { "sheet": "art/wardrobe/frost-flakes-cape-{body}.png", "z": 48, "ramp": "trim", "trim": true }
+    ]
+  }
+]

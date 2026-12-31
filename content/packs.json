@@ -1,7 +1,10 @@
 {
   "packs": [
     "brook",
+    "catch",
     "dragons",
+    "frost",
+    "jobs",
     "lanes",
     "muddle",
     "tumble"

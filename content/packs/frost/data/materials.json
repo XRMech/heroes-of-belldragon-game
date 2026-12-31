@@ -1,0 +1,51 @@
+[
+  {
+    "id": "frost-snowberry",
+    "name": "Snowberry",
+    "icon": "frost-snowberry",
+    "description": "A cold little berry. Tart. Makes your teeth tingle.",
+    "sell": 2,
+    "buy": 6,
+    "essence": "zingy"
+  },
+  {
+    "id": "frost-icicle",
+    "name": "Icicle",
+    "icon": "frost-icicle",
+    "description": "An icicle that never melts in your bag. Probably.",
+    "sell": 3,
+    "essence": "sparkly"
+  },
+  {
+    "id": "frost-wool",
+    "name": "Snow Wool",
+    "icon": "frost-wool",
+    "description": "Soft white wool a Woollump shook off. Very warm.",
+    "sell": 3,
+    "essence": "fluffy"
+  },
+  {
+    "id": "frost-coal",
+    "name": "Coal Lump",
+    "icon": "frost-coal",
+    "description": "A lump of coal. Snowmen use them as buttons.",
+    "sell": 2,
+    "essence": "crunchy"
+  },
+  {
+    "id": "frost-bean",
+    "name": "Frost Bean",
+    "icon": "frost-bean",
+    "description": "A bean that only grows in the cold. Tastes of chocolate. Somehow.",
+    "sell": 3,
+    "buy": 9,
+    "essence": "gooey"
+  },
+  {
+    "id": "frost-bean-seed",
+    "name": "Frost Bean Seed",
+    "icon": "frost-bean-seed",
+    "description": "Plant it in the village garden. It likes it chilly.",
+    "sell": 2
+  }
+]

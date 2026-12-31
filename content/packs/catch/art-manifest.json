@@ -1,0 +1,106 @@
+[
+  {
+    "path": "art/furnishings/patch.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/furnishings/pond.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-bow.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-box.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-crisps.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-fizz.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-jar.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-pie.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-pudding.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-roll.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-soup.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-toast.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/garden/catch-wand.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-bubble.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-chirp.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-drop.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-flutter.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-frill.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-glow.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-honey.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-pearl.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-reed.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-scale.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-shine.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-spark.png",
+    "source": "family-catch"
+  },
+  {
+    "path": "art/icons/catch-thread.png",
+    "source": "family-catch"
+  }
+]

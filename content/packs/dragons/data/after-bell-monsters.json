@@ -171,5 +171,133 @@
         "Thank you. That was half nice. Fine. All nice."
       ]
     }
+  },
+  {
+    "id": "dragons-rg-sootling",
+    "name": "Grumpy Sootling",
+    "sprite": "dragons-sootling",
+    "maxHealth": 46,
+    "attack": 7,
+    "defense": 0,
+    "speed": 45,
+    "behavior": "chase",
+    "attackSpec": { "kind": "burst", "damageMult": 1, "range": 56, "width": 56, "windupMs": 900, "recoverMs": 1100, "knockback": 16 },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [
+      { "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It waddles up close and sneezes soot. Back off, then bonk."
+  },
+  {
+    "id": "dragons-rg-zoomling",
+    "name": "Grumpy Zoomling",
+    "sprite": "dragons-zoomling",
+    "maxHealth": 60,
+    "attack": 8,
+    "defense": 0,
+    "speed": 65,
+    "behavior": "charge",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 150, "width": 28, "windupMs": 600, "recoverMs": 1300, "knockback": 32 },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [
+      { "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It zooms up in the air. Bonk it just after its rush.",
+    "aloft": true
+  },
+  {
+    "id": "dragons-rg-snoozling",
+    "name": "Grumpy Snoozling",
+    "sprite": "dragons-snoozling",
+    "maxHealth": 84,
+    "attack": 8,
+    "defense": 0,
+    "speed": 22,
+    "behavior": "charge",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 120, "width": 40, "windupMs": 1100, "recoverMs": 1400, "knockback": 24 },
+    "sightRange": 180,
+    "points": 1,
+    "drops": [
+      { "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It rolls at you, very slowly. Step aside and bonk."
+  },
+  {
+    "id": "dragons-rg-lidling",
+    "name": "Grumpy Lidling",
+    "sprite": "dragons-lidling",
+    "maxHealth": 68,
+    "attack": 8,
+    "defense": 1,
+    "speed": 55,
+    "behavior": "charge",
+    "attackSpec": { "kind": "thrust", "damageMult": 1, "range": 120, "width": 28, "windupMs": 700, "recoverMs": 1200, "knockback": 24 },
+    "sightRange": 200,
+    "points": 1,
+    "drops": [
+      { "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It charges behind its lid. Step aside, bonk its back.",
+    "frontBlockPct": 60
+  },
+  {
+    "id": "dragons-rg-flitling",
+    "name": "Grumpy Flitling",
+    "sprite": "dragons-flitling",
+    "maxHealth": 38,
+    "attack": 7,
+    "defense": 0,
+    "speed": 85,
+    "behavior": "chase",
+    "attackSpec": { "kind": "burst", "damageMult": 1, "range": 48, "width": 48, "windupMs": 700, "recoverMs": 1300, "knockback": 16 },
+    "sightRange": 220,
+    "points": 1,
+    "drops": [
+      { "materialId": "dragons-scale", "chance": 0.6, "min": 1, "max": 1 }
+    ],
+    "description": "Grumpy! It flaps a gust when it is close. Bonk it after the gust.",
+    "aloft": true
+  },
+  {
+    "id": "dragons-rg-grumblesnore",
+    "name": "Grumpy Grumblesnore",
+    "sprite": "dragons-grumblesnore",
+    "maxHealth": 2400,
+    "attack": 6,
+    "defense": 4,
+    "speed": 40,
+    "behavior": "boss",
+    "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 260, "width": 20, "windupMs": 900, "recoverMs": 800, "knockback": 32, "projectileSpeed": 120 },
+    "sightRange": 300,
+    "bossPattern": [
+      {
+        "atHealthPctBelow": 75,
+        "attack": { "kind": "arc", "damageMult": 1, "range": 100, "width": 180, "windupMs": 1000, "recoverMs": 900, "knockback": 48 },
+        "summon": { "monsterId": "dragons-sootling", "count": 2 },
+        "text": "A big YAWN swipe! Out of my way!"
+      },
+      {
+        "atHealthPctBelow": 50,
+        "attack": { "kind": "burst", "damageMult": 1, "range": 110, "width": 110, "windupMs": 1200, "recoverMs": 1000, "knockback": 64 },
+        "summon": { "monsterId": "dragons-flitling", "count": 2 },
+        "text": "That bell went up my nose TWICE now!"
+      },
+      {
+        "atHealthPctBelow": 20,
+        "attack": { "kind": "burst", "damageMult": 1.1, "range": 60, "width": 60, "windupMs": 1400, "recoverMs": 1000, "knockback": 72 },
+        "summon": { "monsterId": "dragons-lidling", "count": 2 },
+        "text": "Not sleepy. NOT. *yawn* Fine, a bit."
+      }
+    ],
+    "points": 10,
+    "drops": [
+      { "materialId": "dragons-scale", "chance": 1, "min": 3, "max": 5 }
+    ],
+    "description": "Woken up AGAIN, and grumpier. Blows bubbles, then yawns a wide swipe.",
+    "sightText": "Again?! Who keeps ringing that BELL?",
+    "cleanText": "...Hanky, please. The biggest one you have.",
+    "shotSprite": "fx-dragons-bubble"
   }
 ]
