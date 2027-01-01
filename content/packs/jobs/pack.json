@@ -15,6 +15,9 @@
   "oddJobs": [
     "data/odd-jobs.json"
   ],
+  "charms": [
+    "data/charms.json"
+  ],
   "credits": [
     "data/credits.json"
   ]

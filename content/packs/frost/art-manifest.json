@@ -76,7 +76,91 @@
     "source": "family-frost"
   },
   {
+    "path": "art/icons/skill-frost-aurora-arrow.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-avalanche.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-blizzard-burst.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-chill-out.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-cold-shoulder.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-diamond-dust.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-frosty-feet.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-glacier-lance.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-ice-flurry.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-icicle-jab.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-icy-swing.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-skate-dash.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-snow-bonk.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-snow-comet.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-snow-wrap.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-snowball-shot.png",
+    "source": "family-frost"
+  },
+  {
     "path": "art/icons/skill-frost-snowball.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-snowflake-clap.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-snowflake-slash.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-snowstar-spin.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-warm-hug.png",
+    "source": "family-frost"
+  },
+  {
+    "path": "art/icons/skill-frost-winter-moon.png",
     "source": "family-frost"
   },
   {
@@ -381,6 +465,174 @@
   },
   {
     "path": "art/wardrobe/frost-flakes-tights-male.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-bow-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-bow-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-bow-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-bow-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-bow-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-bow-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-chain-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-chain-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-chain-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-chain-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-chain-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-chain-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-katana-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-katana-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-katana-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-katana-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-katana-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-katana-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sai-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sai-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sai-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sai-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sai-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sai-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-shield-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-shield-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-shield-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-shield-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-shield-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-shield-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-spear-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-spear-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-spear-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-spear-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-spear-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-spear-steel.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sword-ceramic.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sword-ceramic.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sword-silver.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sword-silver.front.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sword-steel.behind.png",
+    "source": "ulpc"
+  },
+  {
+    "path": "art/weapons/frost-sword-steel.front.png",
     "source": "ulpc"
   },
   {

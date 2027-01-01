@@ -1,1 +1,212 @@
-[]
+[
+  {
+    "id": "frost-sword-n1",
+    "weaponId": "sword",
+    "name": "Warm Mittens",
+    "description": "Cosy mittens. A lot more health.",
+    "requires": ["frost-sword-f1"],
+    "cost": { "points": 24, "materials": { "frost-snowberry": 3, "frost-icicle": 2 } },
+    "grant": { "stats": { "maxHealth": 15 } },
+    "treePos": { "col": 8, "row": 2 }
+  },
+  {
+    "id": "frost-sword-n2",
+    "weaponId": "sword",
+    "name": "Cold Shoulder",
+    "description": "Teaches Cold Shoulder.",
+    "requires": ["frost-sword-f2"],
+    "cost": { "points": 42, "materials": { "frost-wool": 3, "frost-coal": 2 } },
+    "grant": { "skillId": "frost-cold-shoulder" },
+    "treePos": { "col": 11, "row": 3 }
+  },
+  {
+    "id": "frost-sword-n3",
+    "weaponId": "sword",
+    "name": "Winter Heart",
+    "description": "A warm heart in a cold place. Tougher, and powers back sooner.",
+    "requires": ["frost-sword-f3"],
+    "cost": { "points": 54, "materials": { "frost-icicle": 5, "frost-wool": 2, "frost-coal": 2 } },
+    "grant": { "stats": { "defense": 2, "cooldownPct": 4 } },
+    "treePos": { "col": 10, "row": 5 }
+  },
+  {
+    "id": "frost-spear-n1",
+    "weaponId": "spear",
+    "name": "Snow Boots",
+    "description": "Deep, warm boots. Longer reach and a little more health.",
+    "requires": ["frost-spear-f1"],
+    "cost": { "points": 24, "materials": { "frost-snowberry": 3, "frost-icicle": 2 } },
+    "grant": { "stats": { "reach": 6, "maxHealth": 10 } },
+    "treePos": { "col": 8, "row": 2 }
+  },
+  {
+    "id": "frost-spear-n2",
+    "weaponId": "spear",
+    "name": "Skate Dash",
+    "description": "Teaches Skate Dash.",
+    "requires": ["frost-spear-f2"],
+    "cost": { "points": 42, "materials": { "frost-wool": 3, "frost-coal": 2 } },
+    "grant": { "skillId": "frost-skate-dash" },
+    "treePos": { "col": 11, "row": 3 }
+  },
+  {
+    "id": "frost-spear-n3",
+    "weaponId": "spear",
+    "name": "Long Winter",
+    "description": "A winter that never ends. Longer reach, tougher, powers back sooner.",
+    "requires": ["frost-spear-f3"],
+    "cost": { "points": 54, "materials": { "frost-icicle": 5, "frost-wool": 2, "frost-coal": 2 } },
+    "grant": { "stats": { "defense": 1, "reach": 6, "cooldownPct": 3 } },
+    "treePos": { "col": 10, "row": 5 }
+  },
+  {
+    "id": "frost-bow-n1",
+    "weaponId": "bow",
+    "name": "Wool Hat",
+    "description": "A bobble hat. Quicker feet and more health.",
+    "requires": ["frost-bow-f1"],
+    "cost": { "points": 24, "materials": { "frost-snowberry": 3, "frost-icicle": 2 } },
+    "grant": { "stats": { "speed": 10, "maxHealth": 10 } },
+    "treePos": { "col": 8, "row": 2 }
+  },
+  {
+    "id": "frost-bow-n2",
+    "weaponId": "bow",
+    "name": "Frosty Feet",
+    "description": "Teaches Frosty Feet.",
+    "requires": ["frost-bow-f2"],
+    "cost": { "points": 42, "materials": { "frost-wool": 3, "frost-coal": 2 } },
+    "grant": { "skillId": "frost-frosty-feet" },
+    "treePos": { "col": 11, "row": 3 }
+  },
+  {
+    "id": "frost-bow-n3",
+    "weaponId": "bow",
+    "name": "Starry Sky",
+    "description": "A clear, starry night. Quicker feet, tougher, powers back sooner.",
+    "requires": ["frost-bow-f3"],
+    "cost": { "points": 54, "materials": { "frost-icicle": 5, "frost-wool": 2, "frost-coal": 2 } },
+    "grant": { "stats": { "defense": 1, "speed": 10, "cooldownPct": 4 } },
+    "treePos": { "col": 10, "row": 5 }
+  },
+  {
+    "id": "frost-shield-n1",
+    "weaponId": "shield",
+    "name": "Fluffy Socks",
+    "description": "Thick fluffy socks. Tougher and more health.",
+    "requires": ["frost-shield-f1"],
+    "cost": { "points": 24, "materials": { "frost-snowberry": 3, "frost-icicle": 2 } },
+    "grant": { "stats": { "defense": 2, "maxHealth": 15 } },
+    "treePos": { "col": 8, "row": 2 }
+  },
+  {
+    "id": "frost-shield-n2",
+    "weaponId": "shield",
+    "name": "Warm Hug",
+    "description": "Teaches Warm Hug.",
+    "requires": ["frost-shield-f2"],
+    "cost": { "points": 42, "materials": { "frost-wool": 3, "frost-coal": 2 } },
+    "grant": { "skillId": "frost-warm-hug" },
+    "treePos": { "col": 11, "row": 3 }
+  },
+  {
+    "id": "frost-shield-n3",
+    "weaponId": "shield",
+    "name": "Deep Freeze",
+    "description": "Frozen solid. Much tougher and lots more health.",
+    "requires": ["frost-shield-f3"],
+    "cost": { "points": 54, "materials": { "frost-icicle": 5, "frost-wool": 2, "frost-coal": 2 } },
+    "grant": { "stats": { "defense": 4, "maxHealth": 25 } },
+    "treePos": { "col": 10, "row": 5 }
+  },
+  {
+    "id": "frost-katana-n1",
+    "weaponId": "katana",
+    "name": "Scarf Wrap",
+    "description": "A long wrapped scarf. Quicker feet and more health.",
+    "requires": ["frost-katana-f1"],
+    "cost": { "points": 24, "materials": { "frost-snowberry": 3, "frost-icicle": 2 } },
+    "grant": { "stats": { "maxHealth": 10, "speed": 15 } },
+    "treePos": { "col": 8, "row": 2 }
+  },
+  {
+    "id": "frost-katana-n2",
+    "weaponId": "katana",
+    "name": "Chill Out",
+    "description": "Teaches Chill Out.",
+    "requires": ["frost-katana-f2"],
+    "cost": { "points": 42, "materials": { "frost-wool": 3, "frost-coal": 2 } },
+    "grant": { "skillId": "frost-chill-out" },
+    "treePos": { "col": 11, "row": 3 }
+  },
+  {
+    "id": "frost-katana-n3",
+    "weaponId": "katana",
+    "name": "Still Snow",
+    "description": "Snow falling without a sound. Tougher and powers back sooner.",
+    "requires": ["frost-katana-f3"],
+    "cost": { "points": 54, "materials": { "frost-icicle": 5, "frost-wool": 2, "frost-coal": 2 } },
+    "grant": { "stats": { "defense": 1, "cooldownPct": 5, "speed": 5 } },
+    "treePos": { "col": 10, "row": 5 }
+  },
+  {
+    "id": "frost-sai-n1",
+    "weaponId": "sai",
+    "name": "Ear Muffs",
+    "description": "Fluffy ear muffs. More health and powers back a little sooner.",
+    "requires": ["frost-sai-f1"],
+    "cost": { "points": 24, "materials": { "frost-snowberry": 3, "frost-icicle": 2 } },
+    "grant": { "stats": { "maxHealth": 10, "cooldownPct": 3 } },
+    "treePos": { "col": 8, "row": 2 }
+  },
+  {
+    "id": "frost-sai-n2",
+    "weaponId": "sai",
+    "name": "Snowflake Clap",
+    "description": "Teaches Snowflake Clap.",
+    "requires": ["frost-sai-f2"],
+    "cost": { "points": 42, "materials": { "frost-wool": 3, "frost-coal": 2 } },
+    "grant": { "skillId": "frost-snowflake-clap" },
+    "treePos": { "col": 11, "row": 3 }
+  },
+  {
+    "id": "frost-sai-n3",
+    "weaponId": "sai",
+    "name": "Frost Fever",
+    "description": "So excited you cannot stop! Tougher and powers back much sooner.",
+    "requires": ["frost-sai-f3"],
+    "cost": { "points": 54, "materials": { "frost-icicle": 5, "frost-wool": 2, "frost-coal": 2 } },
+    "grant": { "stats": { "defense": 1, "cooldownPct": 5 } },
+    "treePos": { "col": 10, "row": 5 }
+  },
+  {
+    "id": "frost-chain-n1",
+    "weaponId": "chain",
+    "name": "Snow Goggles",
+    "description": "Goggles for the glare. Longer reach and a bit more health.",
+    "requires": ["frost-chain-f1"],
+    "cost": { "points": 24, "materials": { "frost-snowberry": 3, "frost-icicle": 2 } },
+    "grant": { "stats": { "reach": 6, "maxHealth": 5 } },
+    "treePos": { "col": 8, "row": 2 }
+  },
+  {
+    "id": "frost-chain-n2",
+    "weaponId": "chain",
+    "name": "Snow Wrap",
+    "description": "Teaches Snow Wrap.",
+    "requires": ["frost-chain-f2"],
+    "cost": { "points": 42, "materials": { "frost-wool": 3, "frost-coal": 2 } },
+    "grant": { "skillId": "frost-snow-wrap" },
+    "treePos": { "col": 11, "row": 3 }
+  },
+  {
+    "id": "frost-chain-n3",
+    "weaponId": "chain",
+    "name": "Frozen Links",
+    "description": "Links frozen tight. Longer reach and more health.",
+    "requires": ["frost-chain-f3"],
+    "cost": { "points": 54, "materials": { "frost-icicle": 5, "frost-wool": 2, "frost-coal": 2 } },
+    "grant": { "stats": { "reach": 6, "maxHealth": 20 } },
+    "treePos": { "col": 10, "row": 5 }
+  }
+]

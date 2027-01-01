@@ -1,0 +1,30 @@
+[
+  {
+    "id": "catch-charm-bubble",
+    "name": "Bubble Charm",
+    "description": "Bubbles float up behind you as you walk.",
+    "twist": { "kind": "trail", "look": "bubble" },
+    "from": { "kind": "catch", "spotId": "catch-village-pond", "tier": 1 }
+  },
+  {
+    "id": "catch-charm-blossom",
+    "name": "Blossom Charm",
+    "description": "A soft pink glow shines under your feet.",
+    "twist": { "kind": "glow", "look": "petal" },
+    "from": { "kind": "catch", "spotId": "catch-flower-bed", "tier": 1 }
+  },
+  {
+    "id": "catch-charm-firefly",
+    "name": "Firefly Charm",
+    "description": "A gentle green glow shines under your feet.",
+    "twist": { "kind": "glow", "look": "leaf" },
+    "from": { "kind": "catch", "spotId": "catch-daisy-patch", "tier": 3 }
+  },
+  {
+    "id": "catch-charm-pearl",
+    "name": "Pearl Charm",
+    "description": "When you get coins, bubbles jump out of you.",
+    "twist": { "kind": "coins", "look": "bubble" },
+    "from": { "kind": "catch", "spotId": "catch-brook-pool", "tier": 2 }
+  }
+]

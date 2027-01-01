@@ -1,0 +1,132 @@
+[
+  {
+    "id": "feat-clean",
+    "name": "Creature Cleaner",
+    "line": "Clean creatures with your weapon.",
+    "counter": "clean",
+    "badge": "star",
+    "tiers": [
+      { "count": 10, "points": 4, "coins": 10, "materials": { "herb": 2 } },
+      { "count": 40, "points": 8, "coins": 20, "materials": { "ore": 2 } },
+      { "count": 100, "points": 12, "coins": 30, "materials": { "crystal": 1 } }
+    ],
+    "then": { "every": 100, "points": 12, "coins": 30, "materials": { "crystal": 1 } }
+  },
+  {
+    "id": "feat-boss",
+    "name": "Boss Buster",
+    "line": "Be there when a boss is cleaned.",
+    "counter": "boss",
+    "badge": "sun",
+    "tiers": [
+      { "count": 1, "points": 6, "coins": 20, "materials": { "fang": 2 } },
+      { "count": 3, "points": 10, "coins": 30, "materials": { "crystal": 1 } },
+      { "count": 6, "points": 14, "coins": 40, "materials": { "crystal": 2 } }
+    ],
+    "then": { "every": 3, "points": 14, "coins": 40, "materials": { "crystal": 2 } }
+  },
+  {
+    "id": "feat-standing",
+    "name": "Still Standing",
+    "line": "Clean a boss without falling down.",
+    "counter": "bossUp",
+    "badge": "leaf",
+    "tiers": [
+      { "count": 1, "points": 6, "coins": 20, "materials": { "herb": 3 } },
+      { "count": 3, "points": 10, "coins": 30, "materials": { "wisp": 2 } },
+      { "count": 6, "points": 14, "coins": 40, "materials": { "crystal": 2 } }
+    ],
+    "then": { "every": 3, "points": 14, "coins": 40, "materials": { "crystal": 2 } }
+  },
+  {
+    "id": "feat-scratch",
+    "name": "Not a Scratch",
+    "line": "Clean a boss with no bumps in the last 20 seconds.",
+    "counter": "bossNoBump",
+    "badge": "moon",
+    "tiers": [
+      { "count": 1, "points": 8, "coins": 25, "materials": { "wisp": 2 } },
+      { "count": 2, "points": 12, "coins": 35, "materials": { "crystal": 1 } },
+      { "count": 4, "points": 16, "coins": 45, "materials": { "crystal": 2 } }
+    ],
+    "then": { "every": 2, "points": 16, "coins": 45, "materials": { "crystal": 2 } }
+  },
+  {
+    "id": "feat-ribbon",
+    "name": "Ribbon Runner",
+    "line": "Finish a race in the first three.",
+    "counter": "ribbon",
+    "badge": "leaf",
+    "tiers": [
+      { "count": 1, "points": 4, "coins": 15, "materials": { "petal": 2 } },
+      { "count": 3, "points": 8, "coins": 25, "materials": { "silk": 2 } },
+      { "count": 8, "points": 12, "coins": 35, "materials": { "wing": 2 } }
+    ],
+    "then": { "every": 5, "points": 12, "coins": 35, "materials": { "wing": 2 } }
+  },
+  {
+    "id": "feat-show",
+    "name": "Festival Star",
+    "line": "Play a festival game.",
+    "counter": "show",
+    "badge": "star",
+    "tiers": [
+      { "count": 1, "points": 4, "coins": 15, "materials": { "petal": 2 } },
+      { "count": 3, "points": 8, "coins": 25, "materials": { "gel": 2 } },
+      { "count": 8, "points": 12, "coins": 35, "materials": { "crystal": 1 } }
+    ],
+    "then": { "every": 5, "points": 12, "coins": 35, "materials": { "crystal": 1 } }
+  },
+  {
+    "id": "feat-catch",
+    "name": "Good Catch",
+    "line": "Catch a fish or a bug.",
+    "counter": "catch",
+    "badge": "drop",
+    "tiers": [
+      { "count": 1, "points": 3, "coins": 10, "materials": { "gel": 1 } },
+      { "count": 5, "points": 6, "coins": 20, "materials": { "silk": 2 } },
+      { "count": 15, "points": 10, "coins": 30, "materials": { "crystal": 1 } }
+    ],
+    "then": { "every": 10, "points": 10, "coins": 30, "materials": { "crystal": 1 } }
+  },
+  {
+    "id": "feat-help",
+    "name": "Helping Hand",
+    "line": "Finish a villager's request.",
+    "counter": "request",
+    "badge": "heart",
+    "tiers": [
+      { "count": 3, "points": 4, "coins": 15, "materials": { "herb": 2 } },
+      { "count": 8, "points": 8, "coins": 25, "materials": { "wood": 2 } },
+      { "count": 15, "points": 12, "coins": 35, "materials": { "crystal": 1 } }
+    ],
+    "then": { "every": 10, "points": 12, "coins": 35, "materials": { "crystal": 1 } }
+  },
+  {
+    "id": "feat-dodge",
+    "name": "Quick Feet",
+    "line": "Hop out of the way of an attack.",
+    "counter": "dodge",
+    "badge": "moon",
+    "tiers": [
+      { "count": 5, "points": 3, "coins": 10, "materials": { "wood": 2 } },
+      { "count": 20, "points": 6, "coins": 20, "materials": { "wing": 2 } },
+      { "count": 50, "points": 10, "coins": 30, "materials": { "crystal": 1 } }
+    ],
+    "then": { "every": 50, "points": 10, "coins": 30, "materials": { "crystal": 1 } }
+  },
+  {
+    "id": "feat-odd",
+    "name": "Odd Jobber",
+    "line": "Finish an odd job from the board.",
+    "counter": "oddJob",
+    "badge": "sun",
+    "tiers": [
+      { "count": 1, "points": 3, "coins": 10, "materials": { "wood": 1 } },
+      { "count": 5, "points": 6, "coins": 20, "materials": { "herb": 2 } },
+      { "count": 15, "points": 10, "coins": 30, "materials": { "crystal": 1 } }
+    ],
+    "then": { "every": 10, "points": 10, "coins": 30, "materials": { "crystal": 1 } }
+  }
+]

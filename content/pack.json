@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "startAreaId": "village",
   "weapons": ["data/weapons.json"],
   "forms": ["data/forms-first.json", "data/forms-made.json"],
@@ -59,6 +59,86 @@
   "festivals": ["data/festivals.json"],
   "instruments": ["data/band-instruments.json"],
   "tunes": ["data/band-tunes.json"],
+  "feats": ["data/feats.json"],
+  "charms": [
+    {
+      "id": "charm-petal",
+      "name": "Petal Charm",
+      "description": "Pink petals puff out when you bonk a monster.",
+      "twist": { "kind": "puff", "look": "petal" },
+      "from": { "kind": "quest", "questId": "q-herbs" }
+    },
+    {
+      "id": "charm-leaf",
+      "name": "Leaf Charm",
+      "description": "Little leaves twirl behind you as you walk.",
+      "twist": { "kind": "trail", "look": "leaf" },
+      "from": { "kind": "chest", "guardId": "mossblob-guard" }
+    },
+    {
+      "id": "charm-cheer",
+      "name": "Cheer Charm",
+      "description": "Your companion shouts Yay! when a monster near you is cleaned.",
+      "twist": { "kind": "cheer" },
+      "from": { "kind": "quest", "questId": "q-roadbell" }
+    },
+    {
+      "id": "charm-heart",
+      "name": "Heart Charm",
+      "description": "You can grab hearts from a little further away.",
+      "twist": { "kind": "heartReach", "px": 24 },
+      "from": { "kind": "boss", "monsterId": "gourdking" }
+    },
+    {
+      "id": "charm-cozy",
+      "name": "Cozy Charm",
+      "description": "Rest spots fill you up a bit faster.",
+      "twist": { "kind": "restQuick", "pct": 34 },
+      "from": { "kind": "chest", "guardId": "knotscale-guard" }
+    },
+    {
+      "id": "charm-star",
+      "name": "Star Charm",
+      "description": "Gold stars burst out when you bonk a monster.",
+      "twist": { "kind": "puff", "look": "star" },
+      "from": { "kind": "boss", "monsterId": "neverbeast" }
+    },
+    {
+      "id": "charm-bell",
+      "name": "Bell Charm",
+      "description": "A soft gold glow shines under your feet.",
+      "twist": { "kind": "glow", "look": "star" },
+      "from": { "kind": "ringWon" }
+    },
+    {
+      "id": "charm-grumpy",
+      "name": "Grumpy Charm",
+      "description": "Music notes pop out when you bonk a monster.",
+      "twist": { "kind": "puff", "look": "note" },
+      "from": { "kind": "boss", "monsterId": "rg-glimmer-queen" }
+    },
+    {
+      "id": "charm-lantern",
+      "name": "Lantern Charm",
+      "description": "A warm orange glow shines under your feet.",
+      "twist": { "kind": "glow", "look": "spark" },
+      "from": { "kind": "festival", "festivalId": "lantern", "stars": 2 }
+    },
+    {
+      "id": "charm-suds",
+      "name": "Suds Charm",
+      "description": "Soap bubbles pop out when you bonk a monster.",
+      "twist": { "kind": "puff", "look": "bubble" },
+      "from": { "kind": "festival", "festivalId": "wash", "stars": 2 }
+    },
+    {
+      "id": "charm-pudding",
+      "name": "Pudding Charm",
+      "description": "When you get coins, stars jump out of you.",
+      "twist": { "kind": "coins", "look": "star" },
+      "from": { "kind": "festival", "festivalId": "pudding", "stars": 2 }
+    }
+  ],
   "credits": ["data/credits.json", "data/credits-lpc.json", "data/credits-assets.json"],
   "sprites": "data/sprites.json",
   "sounds": "data/sounds.json"

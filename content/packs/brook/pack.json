@@ -2,7 +2,7 @@
   "pack": {
     "id": "brook",
     "name": "The Singing Brook",
-    "version": 13,
+    "version": 14,
     "description": "",
     "requires": {
       "base": 15
@@ -105,6 +105,9 @@
   ],
   "crafts": [
     "data/crafts.json"
+  ],
+  "charms": [
+    "data/charms.json"
   ],
   "credits": [
     "data/credits.json"

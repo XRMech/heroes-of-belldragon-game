@@ -6,5 +6,173 @@
     "icon": "art/icons/skill-frost-snowball.png",
     "cooldownMs": 8000,
     "effect": { "kind": "stun", "radius": 140, "durationMs": 1400, "nearestOnly": true, "damageMult": 0.4 }
+  },
+  {
+    "id": "frost-snowflake-slash",
+    "name": "Snowflake Slash",
+    "description": "A sparkly sweeping cut. Hits every monster in front of you.",
+    "icon": "art/icons/skill-frost-snowflake-slash.png",
+    "cooldownMs": 6500,
+    "effect": { "kind": "arc", "damageMult": 1.8, "range": 64, "width": 110, "windupMs": 200, "recoverMs": 300, "knockback": 60 }
+  },
+  {
+    "id": "frost-blizzard-burst",
+    "name": "Blizzard Burst",
+    "description": "A whirl of snow all around you. Big, loud and very white.",
+    "icon": "art/icons/skill-frost-blizzard-burst.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "burst", "damageMult": 2.6, "range": 104, "width": 104, "windupMs": 400, "recoverMs": 500, "knockback": 130 }
+  },
+  {
+    "id": "frost-cold-shoulder",
+    "name": "Cold Shoulder",
+    "description": "Turn a cold shoulder: hits hurt far less for a moment.",
+    "icon": "art/icons/skill-frost-cold-shoulder.png",
+    "cooldownMs": 9000,
+    "effect": { "kind": "guard", "durationMs": 2000, "reductionPct": 75 }
+  },
+  {
+    "id": "frost-icicle-jab",
+    "name": "Icicle Jab",
+    "description": "A quick poke with a long icicle. Hits everything in a line.",
+    "icon": "art/icons/skill-frost-icicle-jab.png",
+    "cooldownMs": 6000,
+    "effect": { "kind": "thrust", "damageMult": 1.9, "range": 120, "width": 20, "windupMs": 200, "recoverMs": 300, "knockback": 50 }
+  },
+  {
+    "id": "frost-glacier-lance",
+    "name": "Glacier Lance",
+    "description": "A huge lance of ice. Reaches very far and pushes monsters back.",
+    "icon": "art/icons/skill-frost-glacier-lance.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "thrust", "damageMult": 2.7, "range": 170, "width": 36, "windupMs": 400, "recoverMs": 500, "knockback": 120 }
+  },
+  {
+    "id": "frost-skate-dash",
+    "name": "Skate Dash",
+    "description": "Skate a long way the way you face. Whee!",
+    "icon": "art/icons/skill-frost-skate-dash.png",
+    "cooldownMs": 4500,
+    "effect": { "kind": "dash", "distance": 130 }
+  },
+  {
+    "id": "frost-snowball-shot",
+    "name": "Snowball Shot",
+    "description": "A fat snowball arrow that flies far. Easy to hit with.",
+    "icon": "art/icons/skill-frost-snowball-shot.png",
+    "cooldownMs": 5000,
+    "effect": { "kind": "projectile", "damageMult": 1.6, "range": 360, "width": 18, "windupMs": 300, "recoverMs": 300, "knockback": 50, "projectileSpeed": 520 }
+  },
+  {
+    "id": "frost-aurora-arrow",
+    "name": "Aurora Arrow",
+    "description": "A glowing arrow with a rainbow tail. Flies right across the screen.",
+    "icon": "art/icons/skill-frost-aurora-arrow.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "projectile", "damageMult": 2.7, "range": 500, "width": 30, "windupMs": 400, "recoverMs": 400, "knockback": 100, "projectileSpeed": 720 }
+  },
+  {
+    "id": "frost-frosty-feet",
+    "name": "Frosty Feet",
+    "description": "Slide away with extra fast feet for a few seconds.",
+    "icon": "art/icons/skill-frost-frosty-feet.png",
+    "cooldownMs": 10000,
+    "effect": { "kind": "buff", "what": "speed", "pct": 35, "durationMs": 4000 }
+  },
+  {
+    "id": "frost-snow-bonk",
+    "name": "Snow Bonk",
+    "description": "A big snowy bonk that stops the nearest monster for a bit.",
+    "icon": "art/icons/skill-frost-snow-bonk.png",
+    "cooldownMs": 7000,
+    "effect": { "kind": "stun", "radius": 56, "durationMs": 2200, "nearestOnly": true, "damageMult": 1.6 }
+  },
+  {
+    "id": "frost-avalanche",
+    "name": "Avalanche",
+    "description": "A heavy rush of snow all around you. Shoves everyone far away.",
+    "icon": "art/icons/skill-frost-avalanche.png",
+    "cooldownMs": 13000,
+    "effect": { "kind": "burst", "damageMult": 2.3, "range": 110, "width": 110, "windupMs": 450, "recoverMs": 500, "knockback": 170 }
+  },
+  {
+    "id": "frost-warm-hug",
+    "name": "Warm Hug",
+    "description": "A big warm hug! You and friends close by get health back.",
+    "icon": "art/icons/skill-frost-warm-hug.png",
+    "cooldownMs": 14000,
+    "effect": { "kind": "heal", "amount": 35, "radius": 120 }
+  },
+  {
+    "id": "frost-winter-moon",
+    "name": "Winter Moon",
+    "description": "A fast, wide cut like a winter moon. Easy to land.",
+    "icon": "art/icons/skill-frost-winter-moon.png",
+    "cooldownMs": 6000,
+    "effect": { "kind": "arc", "damageMult": 2, "range": 66, "width": 150, "windupMs": 120, "recoverMs": 280, "knockback": 40 }
+  },
+  {
+    "id": "frost-diamond-dust",
+    "name": "Diamond Dust",
+    "description": "A huge sparkling sweep of ice dust all the way around you.",
+    "icon": "art/icons/skill-frost-diamond-dust.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "arc", "damageMult": 2.7, "range": 92, "width": 220, "windupMs": 300, "recoverMs": 450, "knockback": 100 }
+  },
+  {
+    "id": "frost-chill-out",
+    "name": "Chill Out",
+    "description": "Monsters in front of you chill out and hit much softer for a while.",
+    "icon": "art/icons/skill-frost-chill-out.png",
+    "cooldownMs": 10000,
+    "effect": { "kind": "weaken", "range": 120, "arcDeg": 160, "pct": 35, "durationMs": 4500 }
+  },
+  {
+    "id": "frost-ice-flurry",
+    "name": "Ice Flurry",
+    "description": "A flurry of tiny icy jabs, super fast.",
+    "icon": "art/icons/skill-frost-ice-flurry.png",
+    "cooldownMs": 3000,
+    "effect": { "kind": "thrust", "damageMult": 1.4, "range": 38, "width": 20, "windupMs": 33, "recoverMs": 133, "knockback": 10 }
+  },
+  {
+    "id": "frost-snowstar-spin",
+    "name": "Snowstar Spin",
+    "description": "Two snow stars whirl around you and hit everything near.",
+    "icon": "art/icons/skill-frost-snowstar-spin.png",
+    "cooldownMs": 11000,
+    "effect": { "kind": "burst", "damageMult": 2.4, "range": 80, "width": 80, "windupMs": 200, "recoverMs": 350, "knockback": 90 }
+  },
+  {
+    "id": "frost-snowflake-clap",
+    "name": "Snowflake Clap",
+    "description": "A crackly clap that stops every monster near you.",
+    "icon": "art/icons/skill-frost-snowflake-clap.png",
+    "cooldownMs": 10000,
+    "effect": { "kind": "stun", "radius": 80, "durationMs": 1600, "nearestOnly": false, "damageMult": 1.2 }
+  },
+  {
+    "id": "frost-icy-swing",
+    "name": "Icy Swing",
+    "description": "A long icy swing that catches a whole crowd.",
+    "icon": "art/icons/skill-frost-icy-swing.png",
+    "cooldownMs": 6000,
+    "effect": { "kind": "arc", "damageMult": 1.6, "range": 112, "width": 230, "windupMs": 250, "recoverMs": 400, "knockback": 70 }
+  },
+  {
+    "id": "frost-snow-comet",
+    "name": "Snow Comet",
+    "description": "A snow comet whirls around you. The biggest chain move of all.",
+    "icon": "art/icons/skill-frost-snow-comet.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "burst", "damageMult": 2.5, "range": 130, "width": 130, "windupMs": 400, "recoverMs": 500, "knockback": 120 }
+  },
+  {
+    "id": "frost-snow-wrap",
+    "name": "Snow Wrap",
+    "description": "Wind up! Your next hit lands twice as hard.",
+    "icon": "art/icons/skill-frost-snow-wrap.png",
+    "cooldownMs": 12000,
+    "effect": { "kind": "buff", "what": "nextAttack", "pct": 100, "durationMs": 5000 }
   }
 ]

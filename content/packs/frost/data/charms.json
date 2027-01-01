@@ -1,0 +1,23 @@
+[
+  {
+    "id": "frost-charm-snow",
+    "name": "Snowflake Charm",
+    "description": "Snowflakes puff out when you bonk a monster.",
+    "twist": { "kind": "puff", "look": "snow" },
+    "from": { "kind": "chest", "guardId": "frost-lake-guard" }
+  },
+  {
+    "id": "frost-charm-mitten",
+    "name": "Mitten Charm",
+    "description": "The cold creeps up on you more slowly.",
+    "twist": { "kind": "warm", "pct": 25 },
+    "from": { "kind": "quest", "questId": "frost-q-welcome" }
+  },
+  {
+    "id": "frost-charm-drift",
+    "name": "Snowdrift Charm",
+    "description": "Snowflakes drift behind you as you walk.",
+    "twist": { "kind": "trail", "look": "snow" },
+    "from": { "kind": "boss", "monsterId": "frost-snow-it-all" }
+  }
+]

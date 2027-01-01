@@ -42,6 +42,12 @@
     "url": ""
   },
   {
+    "item": "[ulpc] The frost weapon looks (art/weapons/frost-*): the base weapon looks recolored to ice by tools/frost-weapons.ts",
+    "author": "The authors of the [ulpc] weapon layers credited in the base credits",
+    "licence": "CC-BY-SA 3.0, GPL 3.0",
+    "url": ""
+  },
+  {
     "item": "[ulpc] Villager pictures (art/npcs): each is a stack of the body, head, hair and clothing layers credited in the main game's credits, recoloured and put together by this project",
     "author": "The authors of the [ulpc] character layers named in the main game's credits",
     "licence": "CC-BY-SA 3.0, GPL 3.0",

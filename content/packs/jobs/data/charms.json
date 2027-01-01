@@ -1,0 +1,23 @@
+[
+  {
+    "id": "jobs-charm-thanks",
+    "name": "Thank-You Charm",
+    "description": "When you get coins, sparks jump out of you.",
+    "twist": { "kind": "coins", "look": "spark" },
+    "from": { "kind": "board" }
+  },
+  {
+    "id": "jobs-charm-bee",
+    "name": "Busy Bee Charm",
+    "description": "Little sparks zip behind you as you walk.",
+    "twist": { "kind": "trail", "look": "spark" },
+    "from": { "kind": "board" }
+  },
+  {
+    "id": "jobs-charm-hands",
+    "name": "Helping Hands Charm",
+    "description": "You can grab hearts from a bit further away.",
+    "twist": { "kind": "heartReach", "px": 16 },
+    "from": { "kind": "board" }
+  }
+]

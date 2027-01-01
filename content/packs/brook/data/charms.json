@@ -1,0 +1,9 @@
+[
+  {
+    "id": "brook-charm-shell",
+    "name": "Singing Shell Charm",
+    "description": "Little music notes pop out when you bonk a monster.",
+    "twist": { "kind": "puff", "look": "note" },
+    "from": { "kind": "quest", "questId": "brook-q-shells" }
+  }
+]
