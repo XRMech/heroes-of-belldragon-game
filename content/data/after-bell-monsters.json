@@ -394,7 +394,7 @@
     "grown": {
       "fromPoints": 240,
       "fullPoints": 504,
-      "healthPct": 45,
+      "healthPct": 35,
       "move": {
         "attack": { "kind": "arc", "damageMult": 1.2, "range": 130, "width": 200, "windupMs": 1100, "recoverMs": 900, "knockback": 64 },
         "every": 3,

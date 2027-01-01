@@ -533,7 +533,7 @@
     "grown": {
       "fromPoints": 240,
       "fullPoints": 504,
-      "healthPct": 45,
+      "healthPct": 25,
       "move": {
         "attack": {
           "kind": "burst",
