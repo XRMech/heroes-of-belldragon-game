@@ -153,6 +153,16 @@
     "behavior": "boss",
     "prize": "frost-t-cape",
     "frontBlockPct": 40,
+    "grown": {
+      "fromPoints": 240,
+      "fullPoints": 504,
+      "healthPct": 100,
+      "move": {
+        "attack": { "kind": "burst", "damageMult": 1.2, "range": 140, "width": 140, "windupMs": 1500, "recoverMs": 1100, "knockback": 56 },
+        "every": 3,
+        "fromPct": 50
+      }
+    },
     "attackSpec": { "kind": "arc", "damageMult": 1, "range": 80, "width": 120, "windupMs": 800, "recoverMs": 900, "knockback": 40 },
     "sightRange": 300,
     "bossPattern": [

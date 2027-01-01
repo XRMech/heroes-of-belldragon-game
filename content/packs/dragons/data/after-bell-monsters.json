@@ -269,6 +269,16 @@
     "defense": 4,
     "speed": 40,
     "behavior": "boss",
+    "grown": {
+      "fromPoints": 240,
+      "fullPoints": 504,
+      "healthPct": 45,
+      "move": {
+        "attack": { "kind": "burst", "damageMult": 1.2, "range": 150, "width": 150, "windupMs": 1600, "recoverMs": 1100, "knockback": 72 },
+        "every": 3,
+        "fromPct": 50
+      }
+    },
     "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 260, "width": 20, "windupMs": 900, "recoverMs": 800, "knockback": 32, "projectileSpeed": 120 },
     "sightRange": 300,
     "bossPattern": [

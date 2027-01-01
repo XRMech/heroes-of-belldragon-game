@@ -391,6 +391,16 @@
     "defense": 3,
     "speed": 44,
     "behavior": "boss",
+    "grown": {
+      "fromPoints": 240,
+      "fullPoints": 504,
+      "healthPct": 45,
+      "move": {
+        "attack": { "kind": "arc", "damageMult": 1.2, "range": 130, "width": 200, "windupMs": 1100, "recoverMs": 900, "knockback": 64 },
+        "every": 3,
+        "fromPct": 50
+      }
+    },
     "attackSpec": { "kind": "burst", "damageMult": 1, "range": 80, "width": 80, "windupMs": 800, "recoverMs": 700, "knockback": 64 },
     "sightRange": 400,
     "bossPattern": [
@@ -430,6 +440,16 @@
     "defense": 4,
     "speed": 40,
     "behavior": "boss",
+    "grown": {
+      "fromPoints": 240,
+      "fullPoints": 504,
+      "healthPct": 45,
+      "move": {
+        "attack": { "kind": "burst", "damageMult": 1.2, "range": 130, "width": 130, "windupMs": 1300, "recoverMs": 900, "knockback": 72 },
+        "every": 3,
+        "fromPct": 50
+      }
+    },
     "attackSpec": { "kind": "projectile", "damageMult": 1, "range": 300, "width": 20, "windupMs": 700, "recoverMs": 700, "knockback": 32, "projectileSpeed": 220 },
     "sightRange": 500,
     "bossPattern": [
@@ -468,6 +488,16 @@
     "defense": 5,
     "speed": 50,
     "behavior": "boss",
+    "grown": {
+      "fromPoints": 240,
+      "fullPoints": 504,
+      "healthPct": 45,
+      "move": {
+        "attack": { "kind": "burst", "damageMult": 1.3, "range": 130, "width": 130, "windupMs": 1100, "recoverMs": 900, "knockback": 80 },
+        "every": 3,
+        "fromPct": 50
+      }
+    },
     "attackSpec": { "kind": "arc", "damageMult": 1, "range": 70, "width": 160, "windupMs": 700, "recoverMs": 500, "knockback": 64 },
     "sightRange": 600,
     "bossPattern": [

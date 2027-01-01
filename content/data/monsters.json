@@ -530,6 +530,24 @@
     "speed": 40,
     "behavior": "boss",
     "prize": "t-pearl",
+    "grown": {
+      "fromPoints": 240,
+      "fullPoints": 504,
+      "healthPct": 45,
+      "move": {
+        "attack": {
+          "kind": "burst",
+          "damageMult": 1.6,
+          "range": 130,
+          "width": 130,
+          "windupMs": 1100,
+          "recoverMs": 900,
+          "knockback": 96
+        },
+        "every": 3,
+        "fromPct": 50
+      }
+    },
     "attackSpec": {
       "kind": "arc",
       "damageMult": 1,

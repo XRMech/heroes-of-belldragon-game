@@ -248,6 +248,16 @@
     "speed": 40,
     "behavior": "boss",
     "prize": "dragons-t-scale-cape",
+    "grown": {
+      "fromPoints": 240,
+      "fullPoints": 504,
+      "healthPct": 80,
+      "move": {
+        "attack": { "kind": "burst", "damageMult": 1.2, "range": 150, "width": 150, "windupMs": 1600, "recoverMs": 1100, "knockback": 72 },
+        "every": 3,
+        "fromPct": 50
+      }
+    },
     "attackSpec": { "kind": "arc", "damageMult": 1, "range": 90, "width": 140, "windupMs": 800, "recoverMs": 900, "knockback": 48 },
     "sightRange": 300,
     "bossPattern": [

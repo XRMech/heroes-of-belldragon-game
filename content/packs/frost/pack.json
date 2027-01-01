@@ -2,7 +2,7 @@
   "pack": {
     "id": "frost",
     "name": "The Frostbell Peaks",
-    "version": 3,
+    "version": 4,
     "description": "After the bell: Mitten Path, Frostbell Lodge, the Sledge Run, Glassy Lake, the Twinkle Caves and Frostbell Summit, up through the west gate, and a snowman contest.",
     "requires": {
       "base": 22

@@ -19,13 +19,14 @@
     <meta name="robots" content="noindex, nofollow" />
     <meta name="theme-color" content="#1E2430" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="keep-version" content="720f45d6e5ab" />
+    <meta name="keep-version" content="722262957488" />
     <link rel="manifest" href="/heroes-of-belldragon-game/manifest.webmanifest" />
     <link rel="icon" type="image/png" sizes="192x192" href="/heroes-of-belldragon-game/icons/icon-192.png" />
     <title>Game</title>
-    <script type="module" crossorigin src="/heroes-of-belldragon-game/assets/index-MV4ERs-H.js"></script>
-    <link rel="modulepreload" crossorigin href="/heroes-of-belldragon-game/assets/phaser-eL7LpAS9.js">
-    <link rel="stylesheet" crossorigin href="/heroes-of-belldragon-game/assets/index-D3ALI_8e.css">
+    <script type="module" crossorigin src="/heroes-of-belldragon-game/assets/index-DK6tLZWB.js"></script>
+    <link rel="modulepreload" crossorigin href="/heroes-of-belldragon-game/assets/protocol-Batp_y3t.js">
+    <link rel="modulepreload" crossorigin href="/heroes-of-belldragon-game/assets/sim-CbRPqmfv.js">
+    <link rel="stylesheet" crossorigin href="/heroes-of-belldragon-game/assets/index-Cz9wltev.css">
   </head>
   <body>
     <div id="game"></div>
@@ -63,6 +64,12 @@
     </div>
 
     <button id="fullscreen" type="button" hidden>Full screen</button>
+
+    <div id="piece" role="status" aria-live="polite" hidden>
+      <span class="piece-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <p id="piece-line"></p>
+      <button id="piece-retry" type="button" hidden></button>
+    </div>
 
   </body>
 </html>
